@@ -10,6 +10,6 @@ Wait for at least 7 confirmations, you will be able to spend zerocoin back to ZC
 
 After 7 confirmations, you can click spend zerocoin or type "spendzerocoin 1" following below pictures.
 
-![Spend Zerocoin with Command](http://i.imgur.com/IaAQj9o.png)
+![Spend Zerocoin with Command](http://i.imgur.com/HaPdtfb.png)
 
 ![Spend Zerocoin with GUI](http://i.imgur.com/P0ftbEb.png)
