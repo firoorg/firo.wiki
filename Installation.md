@@ -33,3 +33,6 @@ Daemon
     put "rpcuser=YOURUSERNAMEEVERUWANT
 	 rpcpassword=YOURPASSWORDEVERYOUWANT" in ~/.zcoin/zcoin.conf
 
+
+
+Another link you also can follow for Ubuntu 14.04 https://gist.github.com/marsmensch/70fb2642bfac22a36c115425da720ef6
