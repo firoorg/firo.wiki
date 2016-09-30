@@ -4,5 +4,8 @@ In order to use Zerocoin feature, you have to mint from ZCoin to zercoin first w
 
 ![Mint Zerocoin with GUI](https://i.imgur.com/QM81chc.png)
 
+Wait for at least 7 confirmations, you will be able to spend zerocoin back to ZCoin following picture.
+
+![Wait for 7 confirming](http://i.imgur.com/rneJsKV.png)
 
 
