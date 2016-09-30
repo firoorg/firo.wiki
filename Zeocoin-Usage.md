@@ -17,3 +17,25 @@ Spend Zerocoin with Command
 
 Spend Zerocoin with GUI
 ![Spend Zerocoin with GUI](http://i.imgur.com/P0ftbEb.png)
+
+Now after you get ZCoin back from spending zerocoin, you can use that fully untraceable coin to other people or destinations. In order to use the coin, you have to enable Coin Control Features in the wallet software following pictures. 
+
+Settings -> Options -> Display
+![Enabled Coin Control](http://i.imgur.com/fpJHHSU.png)
+
+After you have enabled Coin Control, The UI in wallet will change to following picture.
+![After enabled coin control](http://i.imgur.com/c08Wr4v.png)
+
+Click Inputs... butoon
+![Select Input](http://i.imgur.com/VIc1DR0.png)
+
+After that select ZCoin that comes from the spend zerocoin transaction.
+![Select ZCoin from spend zerocoin transaction](http://i.imgur.com/nEw9zWy.png)
+
+For cross reference, below picture is in transaction list, the coin address aDUGA5D33JMbtTkSaqzYPNr59KL7bqwgAk is ZCoin from spend zerocoin transaction. 
+
+![Cross reference](http://i.imgur.com/yqMf6jk.png)
+
+I send to aB8BhaB3syNJB6SCiKtmZ7SRtBLKnHdfjQ for testing purpose, following the below picture.
+![Sending ZCoin](http://i.imgur.com/tSxfr4G.png)
+
