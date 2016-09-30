@@ -1,5 +1,5 @@
-
-The following instructions are for running on Mainnet based on Ubuntu 16.04
+We provide binary files on Windows and Mac platform following https://github.com/zcoinofficial/zcoin/releases
+In case you want to compile the program from sourcode, the following instructions are for running on Mainnet based on Ubuntu 16.04
 
 GUI
 
