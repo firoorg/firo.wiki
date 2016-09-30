@@ -1,1 +1,10 @@
 Usage
+
+In order to use Zerocoin feature, you have to mint from ZCoin to zercoin first with command line mintzerocoin <1,10,25,50> or with GUI that support only 1 ZCoin at moment, you can click Mint Zerocoin following the below picture. 
+
+![Mint Zerocoin with Command Line](https://i.imgur.com/iFWwNse.png)
+
+![Mint Zerocoin with GUI](https://i.imgur.com/QM81chc.png)
+
+
+
