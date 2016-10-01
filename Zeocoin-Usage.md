@@ -39,3 +39,22 @@ For cross reference, below picture is in transaction list, the coin address aDUG
 I send to aB8BhaB3syNJB6SCiKtmZ7SRtBLKnHdfjQ for testing purpose, following the below picture.
 ![Sending ZCoin](http://i.imgur.com/tSxfr4G.png)
 
+After clicked "Send", in Transactions page will show the transaction as below picture.
+![Send ZCoin to destination](http://i.imgur.com/9Rus6AL.png)
+
+Here you just send ZCoin to destination with a coin with untraceable. 
+
+So, we go though the ABE explorer to verify transaction 08886c279e44f34b6af9cde36fa376aeb7ec3bbd538db71abe0327a709d2d77b
+from below picture.
+![Getting TX id for checking in ABE explorer](http://i.imgur.com/pr2icbr.png)
+
+Putting the txid in the ABE explorer, and Search 
+![Insert tx id in the ABE explorer](http://i.imgur.com/uJQy9AU.png)
+
+You will see Inputs tx in the result page, following picture.
+![Checking Input TX](http://i.imgur.com/XfyufSf.png)
+
+Click at "Previous Output" section. It will show following picture.
+![Spend Zerocoin Tx](http://i.imgur.com/3RPO96k.png)
+
+As you can see, it shows in "From address" is Unknown, including ScriptSig that indicates meaningless contents - spend zerocoin proof actually. 
