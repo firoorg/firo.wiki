@@ -3,6 +3,7 @@ Windows 10 64bit version guide to running Zcoin natively on Bash
 Install Windows 10 anniversary edition.
 
 Enable Bash for Windows:http://www.omgubuntu.co.uk/2016/08/enable-bash-windows-10-anniversary-update
+
 Now Do this in the in the Bash window
 
 	sudo apt-get install software-properties-common
