@@ -1,10 +1,10 @@
-In order to mine with ZCoin, currently you have 2 options 
+Currently you can mine ZCoin with only CPU. It can achieve in following ways,
 
-GUI
+### GUI
 Help > Debug Window -> Console
 then type "setgenerate true or (# of cores)"
 
-Daemon
+### Daemon
 ./zcoind –daemon
 Then, run:
 ./zcoind setgenerate true (# of cores)
