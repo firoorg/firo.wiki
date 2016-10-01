@@ -1,8 +1,8 @@
-### Reindex issue
+### Reindex Issue
 
 ### Balloon Hash
 
-### Verification Block Header improvement
+### Verification Block Header Improvement
 
 ### EVM
 
