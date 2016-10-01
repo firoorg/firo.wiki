@@ -1,3 +1,2 @@
 - re-index wallet
 - my wallet take long to sync why in first running program
-- 
