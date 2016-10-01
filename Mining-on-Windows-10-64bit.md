@@ -1,6 +1,7 @@
 Windows 10 64bit version guide to running Zcoin natively on Bash
 :(There are issues with IPv6 sockets with WSL, so you must disable it. Use this zcash.conf file)
 Install Windows 10 anniversary edition.
+
 Enable Bash for Windows:http://www.omgubuntu.co.uk/2016/08/enable-bash-windows-10-anniversary-update
 Now Do this in the in the Bash window
 
