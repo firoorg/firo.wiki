@@ -1,0 +1,1 @@
+Zerocoin Mint and Zerocoin Spend Data Structure in ZCoin
