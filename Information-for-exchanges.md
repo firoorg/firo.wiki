@@ -17,6 +17,10 @@ Default RPC Port :
 - Testnet 18888
 - Mainnet 8888
 
+Default Port :
+- Testnet 18168
+- Mainnet 8168
+
 Exchange : 
 - novaexchange.com
 
