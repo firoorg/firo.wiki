@@ -21,6 +21,9 @@ Default Port :
 - Testnet 18168
 - Mainnet 8168
 
+Explorer : 
+- http://zcoin.rocks/chain/ZCoin
+
 Exchange : 
 - novaexchange.com
 
