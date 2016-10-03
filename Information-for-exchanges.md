@@ -13,7 +13,7 @@ DNS Seed Node :
 - singapore.zcoin.tech
 - nyc.zcoin.tech
 
-Exchange :+1: 
+Exchange : 
 - novaexchange.com
 
 Contact Info : 
