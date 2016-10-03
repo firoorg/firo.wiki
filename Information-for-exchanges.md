@@ -13,6 +13,10 @@ DNS Seed Node :
 - singapore.zcoin.tech
 - nyc.zcoin.tech
 
+Default RPC Port : 
+- Testnet 18888
+- Mainnet 8888
+
 Exchange : 
 - novaexchange.com
 
