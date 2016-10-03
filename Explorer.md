@@ -1,1 +1,0 @@
-http://zcoin.rocks/chain/ZCoin?count=2016&hi=2015
