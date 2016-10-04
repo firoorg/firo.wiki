@@ -1,1 +1,1 @@
-RSA 2048
+RSA 2048 from [RSA Factoring Challenge](https://en.wikipedia.org/wiki/RSA_Factoring_Challenge)
