@@ -2,7 +2,7 @@ You can export the private key that belongs to a specific address in wallet with
 
 ![Export private key](http://i.imgur.com/5VdgGmM.png)
 
-You can import a private key into the wallet with the command "importprivkey" followed by the target private key.
+You can import a private key into the wallet with the command `importprivkey` followed by the target private key.
 
 ![Import key](http://i.imgur.com/CkysZIC.png)
 
