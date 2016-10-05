@@ -1,9 +1,12 @@
-We provide binary files on Windows and Mac platform following https://github.com/zcoinofficial/zcoin/releases
-In case you want to compile the program from sourcode, the following instructions are for running on Mainnet based on Ubuntu 16.04
+Binary files for Windows and Mac can be found on the Releases page here:
+
+https://github.com/zcoinofficial/zcoin/releases
+
+If you want to compile the program from source, the following instructions are for running on Mainnet based on Ubuntu 16.04.
 
 GUI
 
-    sudo apt-get install software-properties-common
+    `sudo apt-get install software-properties-common
     sudo add-apt-repository ppa:bitcoin/bitcoin
     sudo apt-get update
     sudo apt-get install libdb4.8-dev libdb4.8++-dev
@@ -15,11 +18,11 @@ GUI
     cd zcoin
     qmake -spec /usr/share/qt4/mkspecs/linux-g++-64 -o Makefile zcoin.pro
     make -f Makefile
-    ./zcoin-qt
+    ./zcoin-qt`
     
 Daemon
 
-    sudo apt-get install software-properties-common
+    `sudo apt-get install software-properties-common
     sudo add-apt-repository ppa:bitcoin/bitcoin
     sudo apt-get update
     sudo apt-get install libdb4.8-dev libdb4.8++-dev
@@ -31,8 +34,8 @@ Daemon
     make -f makefile.unix
     ./zcoind --daemon
     put "rpcuser=YOURUSERNAMEEVERUWANT
-	 rpcpassword=YOURPASSWORDEVERYOUWANT" in ~/.zcoin/zcoin.conf
+	 rpcpassword=YOURPASSWORDEVERYOUWANT" in ~/.zcoin/zcoin.conf`
 
+Installation instructions for Ubuntu 14.04: 
 
-
-Another link you also can follow for Ubuntu 14.04 https://gist.github.com/marsmensch/70fb2642bfac22a36c115425da720ef6
+https://gist.github.com/marsmensch/70fb2642bfac22a36c115425da720ef6
