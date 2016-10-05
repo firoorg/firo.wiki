@@ -6,7 +6,7 @@ If you want to compile the program from source, the following instructions are f
 
 GUI
 
-    `sudo apt-get install software-properties-common
+    sudo apt-get install software-properties-common
     sudo add-apt-repository ppa:bitcoin/bitcoin
     sudo apt-get update
     sudo apt-get install libdb4.8-dev libdb4.8++-dev
@@ -18,11 +18,11 @@ GUI
     cd zcoin
     qmake -spec /usr/share/qt4/mkspecs/linux-g++-64 -o Makefile zcoin.pro
     make -f Makefile
-    ./zcoin-qt`
+    ./zcoin-qt
     
 Daemon
 
-    `sudo apt-get install software-properties-common
+    sudo apt-get install software-properties-common
     sudo add-apt-repository ppa:bitcoin/bitcoin
     sudo apt-get update
     sudo apt-get install libdb4.8-dev libdb4.8++-dev
@@ -34,7 +34,7 @@ Daemon
     make -f makefile.unix
     ./zcoind --daemon
     put "rpcuser=YOURUSERNAMEEVERUWANT
-	 rpcpassword=YOURPASSWORDEVERYOUWANT" in ~/.zcoin/zcoin.conf`
+	 rpcpassword=YOURPASSWORDEVERYOUWANT" in ~/.zcoin/zcoin.conf
 
 Installation instructions for Ubuntu 14.04: 
 
