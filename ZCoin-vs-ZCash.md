@@ -1,1 +1,1 @@
-ZCoin vs ZCash
+See [this post](http://blog.zcoin.tech/zcoin-and-zcash/) on the Zcoin blog.
