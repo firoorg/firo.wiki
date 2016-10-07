@@ -1,4 +1,4 @@
-##Windows 10 64bit version guide to running Zcoin natively on Bash  
+###Windows 10 64bit version guide to running Zcoin natively on Bash  
 
 Note: There are issues with IPv6 sockets with WSL, so you must disable it. Use the zcash.conf file below.
 
