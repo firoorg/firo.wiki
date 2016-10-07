@@ -22,7 +22,7 @@ Spend Zerocoin with the GUI:
  
 ![Spend Zerocoin with GUI](http://i.imgur.com/P0ftbEb.png)
 
-After you get ZCoin back from spending zerocoin, you can use that fully untraceable coin to other people or destinations. In order to use the coin, you have to enable Coin Control Features in the wallet software following pictures.  
+After you get ZCoin back from spending zerocoin, you can send that fully untraceable coin to another address. In order to use the coin, you have to enable Coin Control Features in the wallet software following pictures.  
 
 Menu -> Settings -> Options -> Display  
 
