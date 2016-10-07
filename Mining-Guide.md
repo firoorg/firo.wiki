@@ -7,9 +7,11 @@ Then type `setgenerate true (# of cores)`
 ![GUI](http://i.imgur.com/3Z86S3N.png)  
 
 To stop the miner, type `setgenerate false`  
+
 ![Stop mining](http://i.imgur.com/Uw8mthj.png)  
 
 To see your hashrate, type `gethashespersec`  
+
 ![gethashspersec](http://i.imgur.com/ywoahCp.png)  
 
 ### Daemon  
