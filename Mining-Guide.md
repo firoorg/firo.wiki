@@ -2,7 +2,7 @@ Currently you can only mine ZCoin with a CPU. Instructions for mining:
 
 ### GUI  
 Menu -> Help -> Debug Window -> Console  
-Then type `setgenerate true or (# of cores)`
+Then type `setgenerate true (# of cores)`
 
 ![GUI](http://i.imgur.com/3Z86S3N.png)  
 
