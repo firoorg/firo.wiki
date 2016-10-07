@@ -40,7 +40,7 @@ Enter the following in the file:
 
 Then save the file (within nano you do this via CTRL+X then Y).  
 
-Commands to mine and stop and others  
+##Zcoin Bash commands
 
 To begin mining, run:  
 
