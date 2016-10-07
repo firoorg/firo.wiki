@@ -1,4 +1,4 @@
-In order to use the Zerocoin feature, you have to mint from ZCoin to Zerocoin first with CLI command `mintzerocoin <1,10,25,50>` or with the `Mint Zerocoin` button in the GUI (the GUI wallet only supports minting one zerocoin at a time right now).  
+In order to use the Zerocoin feature, you have to mint from ZCoin to Zerocoin first with CLI command `mintzerocoin <1,10,25,50>` or with the `Mint Zerocoin` button in the GUI (the GUI wallet only supports minting one Zerocoin at a time right now).  
 
 Mint Zerocoin with the CLI:  
 
@@ -22,7 +22,7 @@ Spend Zerocoin with the GUI:
  
 ![Spend Zerocoin with GUI](http://i.imgur.com/P0ftbEb.png)
 
-After you get ZCoin back from spending zerocoin, you can send that fully untraceable coin to another address. In order to use the coin, you have to enable Coin Control Features in the wallet software following pictures.  
+After you get ZCoin back from spending Zerocoin, you can send that fully untraceable coin to another address. In order to use the coin, you have to enable Coin Control Features in the wallet software following pictures.  
 
 Menu -> Settings -> Options -> Display  
 
@@ -36,7 +36,7 @@ Click the `Inputs` button:
 
 ![Select Input](http://i.imgur.com/VIc1DR0.png)
 
-Select ZCoin that comes from the zerocoin spend transaction:  
+Select ZCoin that comes from the Zerocoin spend transaction:  
 
 ![Select ZCoin from spend zerocoin transaction](http://i.imgur.com/nEw9zWy.png)
 
@@ -53,11 +53,13 @@ After we click `Send`, the transaction will show up on the Transactions page:
 
 Now to prove that we just sent ZCoin to a destination address with a coin that is untraceable. 
 
-Go to the ABE explorer to verify the ZCoin transaction 08886c279e44f34b6af9cde36fa376aeb7ec3bbd538db71abe0327a709d2d77b:  
+Go to a Zcoin block explorer to verify the example ZCoin transaction 08886c279e44f34b6af9cde36fa376aeb7ec3bbd538db71abe0327a709d2d77b:  
 
 ![Getting TX id for checking in ABE explorer](http://i.imgur.com/pr2icbr.png)
 
-Enter the txid in the ABE explorer:  
+You can find an example ZCoin block explorer here: http://zcoin.rocks/chain/ZCoin
+
+Enter the txid in the ZCoin block explorer:  
 
 ![Insert tx id in the ABE explorer](http://i.imgur.com/uJQy9AU.png)
 
