@@ -2,14 +2,21 @@
 
 This guide assumes you already have a wallet running for you to receive your mining payouts. If not, refer to the [installation guide](https://github.com/zcoinofficial/zcoin/wiki/Installation) first.
 
-##Registering for a Pool
+##Registering for a Pool and Creating a Worker
 
-There are two pools currently available:
-1. [Suprnova](https://xzc.suprnova.cc/)
-2. [xzc.POOL.MN](https://pool.mn/xzc/)
-Head to the top right of the page of either pool and click on Sign-up
+1. There are two pools currently available so pick one! [Suprnova](https://xzc.suprnova.cc/) or [xzc.POOL.MN](https://pool.mn/xzc/)
 
+1. Head to the top right of the page of either pool and click on Sign-up
 
+    ![Sign-up](http://i.imgur.com/X7DHzN0.png)
+
+1. Enter in your details to sign-up and don't forget your PIN! Take note of your **username** as you will need it later! 
+
+1. Sign-in to your new account and go to My Account > My Workers in the left pane and give your worker a name and any password.
+
+    ![Add a Worker](http://i.imgur.com/ajivsTM.png)
+
+1. Once you've added a worker, it should now show on the right hand side at the Worker Configuration. Just leave it at the default values it automatically entered. You should now have a **username.worker** and a **password** which you will use later in your miner.
 
 ##Getting the Miner
 
@@ -17,8 +24,22 @@ To mine on a pool, currently the only available software is [ocminer's custom cp
 
 ### Windows 
 1. Download the [latest Windows compiled binary](https://github.com/ocminer/cpuminer-xzc/releases).
-2. Extract the zip file's into any folder where you wish to run the miner from.
-3. Open up Notepad and cut 
+2. **Extract the zip file's** into any folder where you wish to run the miner from.
+3. Open up **Notepad** and cut and paste the following line corresponding to your selected pool into it after replacing **username.worker** and **password** with the entries you created earlier.
+    
+    For suprnova: `cpuminer.exe -a lyra2rev2 -o stratum+tcp://xzc.suprnova.cc:5595 -u username.worker -p password`
+    
+    For pool.mn: `cpuminer.exe -a lyra2rev2 -o stratum+tcp://xzc.pool.mn:2428 -u username.worker -p password`
+4. Click **File **and **Save As**
+5. Select **Save as Type** as **All Files (*.*)** and then browse inside the folder where you extracted the zip and which contains cpuminer.exe and **save it as cpuminer.bat**
+
+   ![Save As](http://i.imgur.com/r10BmlH.png)
+
+6. Now before you double click cpuminer.bat note that some antiviruses classify the miner's actions as dangerous and deletes it. **Add the relevant exclusions** to your Antivirus software before running it.
+
+7. Double click cpuminer.bat and you should see something like this which means you are mining!
+
+   ![Windows mining](http://i.imgur.com/uselujy.png)   
 
 
 ### Linux
