@@ -2,7 +2,7 @@
 
 ![http://i.imgur.com/hylykjd.png](http://i.imgur.com/hylykjd.png)
 
-Here is our premine in Zerovert. 84000 in first block is for Gary. another 84000 is for me, and 42000 is for bounty, marketing, translation, website, community, giveaway and other marketing and development stuff. 
+Here is the premine in Zerovert. 84000 in first block is for Gary. another 84000 is for me, and 42000 is for bounty, marketing, translation, website, community, giveaway and other marketing and development stuff. 
 
 ![http://i.imgur.com/PcaWX5j.png](http://i.imgur.com/PcaWX5j.png)
 
