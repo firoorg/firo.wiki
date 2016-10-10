@@ -41,8 +41,34 @@ To mine on a pool, currently the only available software is [ocminer's custom cp
 
    ![Windows mining](http://i.imgur.com/uselujy.png)   
 
-
 ### Linux
+1. We will be using Ubuntu 16.04 LTS as the basis of our guide here but installation should be similar with other distributions. Open up a terminal window.
+2. Run the following in a terminal window:
 
+    `sudo apt-get update`
 
-##Picking a Pool
+    `sudo apt-get install automake autoconf pkg-config libcurl4-openssl-dev libjansson-dev libssl-dev libgmp-dev gcc g++ git`
+
+3. Once that is done type this:
+
+    `git clone https://github.com/ocminer/cpuminer-xzc`
+
+    `cd cpuminer-xzc/`
+
+    `nano cpuminer.sh`
+
+4.  From within nano type the relevant line depending on your pool and replacing **username.worker** and **password** with the entries you created earlier when signing up for the pool.
+
+    For suprnova: `screen -S zcoin ./cpuminer -a lyra2rev2 -o stratum+tcp://xzc.suprnova.cc:5595 -u username.worker -p password`
+    
+    For pool.mn: `screen -S zcoin ./cpuminer -a lyra2rev2 -o stratum+tcp://xzc.pool.mn:2428 -u username.worker -p password`
+
+5. Press **Ctrl-X** and **press Y** to accept the changes.
+
+6. Type `chmod + x cpuminer.sh` to make the file executable
+
+7. Type `./cpuminer.sh` to launch the miner and you should see the following to show you're mining.
+
+    ![Linux mining](http://i.imgur.com/XOaeKFG.png)
+
+8. Press **Ctrl-a-d** to detach and you can then exit and have the miner running in the background. To resume the view of the miner type `screen -r` from the terminal.
