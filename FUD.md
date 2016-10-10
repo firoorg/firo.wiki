@@ -1,5 +1,7 @@
 # 1. They created Zerovert coin back in late 2014 and just when it hit some major exchanges a huge premine dumping took place and the devs never replied in that thread ever again. 
 
+You can following the explorer in http://104.236.208.91/chain/Bitcoin
+
 ![http://i.imgur.com/hylykjd.png](http://i.imgur.com/hylykjd.png)
 
 Here is the premine in Zerovert. 84000 in first block and another 84000 is for founders, and 42000 is for bounty, marketing, translation, website, community, giveaway and other marketing and development stuff. 
