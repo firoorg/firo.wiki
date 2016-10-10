@@ -41,8 +41,6 @@ Gary answer the interview following quote :
 
 We never launched Moneta, and then we change to new name because we used Zerocoin technology, and we choose ZCoin. It also happen with Dash is rebrading from DarkCoin, or Monero from Bitmonero. 
 
-# 3. Gary has had some other serious accusations thrown at him to which he never gave a clear reply.
-I will let Gary answered on this part. 
 
 
 
