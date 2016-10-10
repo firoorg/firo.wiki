@@ -21,7 +21,7 @@ We didn't touch the bounty yet.
 Looking at transaction bcd083b0d4c24282418e4e5e1426ba8ce8f6c257f1a394294e907adeef5522dd
 We didn't redeem it yet. So as you can see, we didn't touch the premine coin like someone tried hard to claim.
 
-Another evident that shows, someone tried hard to FUD and "TheCoinFinder" had an comment on that. 
+Another evident that shows, someone tried hard to FUD and "TheCoinFinder" had a comment on that. 
 **"There is no volume on c-cex to support such a dump though, so that statement is meaningless, regardless of whether or not you trust the known developer."**
 
 ![http://i.imgur.com/ujZzl3t.png](http://i.imgur.com/ujZzl3t.png)
