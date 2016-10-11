@@ -55,7 +55,9 @@ To mine on a pool, currently the only available software is [ocminer's custom cp
 
     `cd cpuminer-xzc/`
 
-    `nano cpuminer.sh`
+    `./build.sh` # This builds the cpuminer binary and will take a few minutes.
+
+    `nano cpuminer.sh` # This creates the script to start mining.
 
 4.  From within nano type the relevant line depending on your pool and replacing **username.worker** and **password** with the entries you created earlier when signing up for the pool.
 
