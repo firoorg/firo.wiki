@@ -1,6 +1,6 @@
-# 1. They created Zerovert coin back in late 2014 and just when it hit some major exchanges a huge premine dumping took place and the devs never replied in that thread ever again. 
+# 1. They created Zerovert coin back in late 2014 and just when it hit some major exchanges, they dumped their huge premine and the devs never replied in that thread ever again. 
 
-You can following the explorer in http://104.236.208.91/chain/Bitcoin
+You can investigate the block explorer in http://104.236.208.91/chain/Bitcoin
 
 ![http://i.imgur.com/hylykjd.png](http://i.imgur.com/hylykjd.png)
 
@@ -8,22 +8,22 @@ Here is the premine in Zerovert. 84000 in first block and another 84000 is for f
 
 ![http://i.imgur.com/PcaWX5j.png](http://i.imgur.com/PcaWX5j.png)
 
-So, the first 8400 was sent in block 123 as you can see.
+The first 84000 from block 1 was sent in block 123 as you can see.
 
 ![http://i.imgur.com/LKDTPk0.png](http://i.imgur.com/LKDTPk0.png)
 
-Also the second block was sent at the same transaction bcd083b0d4c24282418e4e5e1426ba8ce8f6c257f1a394294e907adeef5522dd.
+The second 84000 from block 2 was sent at the same transaction in block 123 bcd083b0d4c24282418e4e5e1426ba8ce8f6c257f1a394294e907adeef5522dd.
  
 ![http://i.imgur.com/PEMVbxs.png](http://i.imgur.com/PEMVbxs.png)
 
-We didn't touch the bounty yet.
+The bounty of 42000 was left untouched
 
 ![http://i.imgur.com/uFfcHSf.png](http://i.imgur.com/uFfcHSf.png)
 
-Looking at transaction bcd083b0d4c24282418e4e5e1426ba8ce8f6c257f1a394294e907adeef5522dd
-We didn't redeem it yet. So as you can see, we didn't touch the premine coin like someone tried hard to claim.
+Examining transaction bcd083b0d4c24282418e4e5e1426ba8ce8f6c257f1a394294e907adeef5522dd
+it is clear that both the 84000 from Block 1 and the 84000 from Block 2 remain untouched. Therefore the premined coins were not touched despite these false claims.
 
-Another evident that shows, someone tried hard to FUD and "TheCoinFinder" had a comment on that. 
+Another evidence of someone trying hard to FUD our coin is shown below and "TheCoinFinder" raised the point that c-cex's volume did not show any evidence of any dump. 
 **"There is no volume on c-cex to support such a dump though, so that statement is meaningless, regardless of whether or not you trust the known developer."**
 
 ![http://i.imgur.com/ujZzl3t.png](http://i.imgur.com/ujZzl3t.png)
@@ -39,9 +39,4 @@ Gary answer the interview following quote :
 
 > GL: **This will be finalized and announced on a future date, when we release the genesis block for the realnet.**
 
-We never launched Moneta, and then we change to new name because we used Zerocoin technology, and we choose ZCoin. It also happen with Dash is rebrading from DarkCoin, or Monero from Bitmonero. 
-
-
-
-
-
+Moneta was never launched and we decided to rename ourselves to Zcoin because of our usage of Zerocoin technology. These rebrandings are common and have happened with other prominent coins such as Dash is rebranding from DarkCoin, and Monero from Bitmonero.
