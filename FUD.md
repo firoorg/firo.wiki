@@ -1,5 +1,6 @@
 # 1. They created Zerovert coin back in late 2014 and just when it hit some major exchanges, they dumped their huge premine and the devs never replied in that thread ever again. 
 
+## Proof that the Premine was not Dumped
 You can investigate the block explorer in http://104.236.208.91/chain/Bitcoin
 
 ![http://i.imgur.com/hylykjd.png](http://i.imgur.com/hylykjd.png)
@@ -28,7 +29,13 @@ Another evidence of someone trying hard to FUD our coin is shown below and "TheC
 
 ![http://i.imgur.com/ujZzl3t.png](http://i.imgur.com/ujZzl3t.png)
  
+##Why Zerovert was abandoned
 
+When Zerovert was launched in November 2014, we didn't have any investor backing. To protect our work, our only choice at that time was to make Zerovert closed source so that it could not be copied. However we also realized that in the cryptocurrency world, closed source software made it almost impossible for our project to be vetted and hence taken seriously so we were in a quandary.
+
+At the time, Zerovert was an experiment that was originally intended to be part of Vertcoin's ecosystem but Vertcoin's community were not keen on it. Zerovert's also suffered from very poor performance and had huge scalability issues and therefore the project went silent while we figured out how to solve many of the challenges we faced with Zerovert.
+
+We subsequently managed to fix many scalability issues and these changes are incorporated in Zcoin. Starting afresh with Zcoin allowed strong investor backing from the likes of Roger Ver and allowed us to dedicate ourselves fully to this project rather than a mere experiment. With investor backing we also could finally make our code open source while still protecting our efforts. These considerations were what prompted us to wipe the slate clean with Zcoin instead of continuing with Zerovert which was never intended to be a serious project.
 
 # 2. Zcoin is just rebranding for their other project by the name of Moneta.
 It is the same project, following the link that they claimed, https://news.bitcoin.com/first-implementation-zerocoin-released-introducing-moneta/
