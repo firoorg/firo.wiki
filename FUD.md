@@ -37,13 +37,18 @@ Zerovert was originally intended to be part of Vertcoin's ecosystem however Vert
 
 We subsequently managed to fix many scalability issues and these changes have been incorporated into Zcoin. Starting afresh with Zcoin allowed strong investor backing from the likes of Roger Ver and allowed us to dedicate ourselves fully to this project rather than a mere experiment. With investor backing we also could finally make our code open source while still protecting our efforts. These considerations were what prompted us to wipe the slate clean with Zcoin instead of continuing with Zerovert which was never intended to be a serious project.
 
-# 2. Zcoin is just rebranding for their other project by the name of Moneta.
-It is the same project, following the link that they claimed, https://news.bitcoin.com/first-implementation-zerocoin-released-introducing-moneta/
+# 2. Zcoin is just a rebrand of the founders' other project Moneta
 
-Gary answer the interview following quote : 
+Zcoin is indeed Moneta. However, Moneta was never launched as can be seen in this [article](https://news.bitcoin.com/first-implementation-zerocoin-released-introducing-moneta/)
+
+In that interview, Gary was very clear: 
 
 > BC: What are Moneta’s specs, as in mining type, coin production rate, production cap, hashing algorithm(s), etc?
 
 > GL: **This will be finalized and announced on a future date, when we release the genesis block for the realnet.**
 
-Moneta was never launched and we decided to rename ourselves to Zcoin because of our usage of Zerocoin technology. These rebrandings are common and have happened with other prominent coins such as Dash is rebranding from DarkCoin, and Monero from Bitmonero.
+Moneta as a name not only had a lot of competition (as a quick Google search will show) but there are other coins with the name Moneta as well thus creating potential confusion.
+* [Moneta (MNTA)](https://bitcointalk.org/index.php?topic=737548.0)
+* [Moneta Verde (MCN)](https://bitcointalk.org/index.php?topic=653141.0)
+
+We have never hid who we are and as our coin's key feature was the implementation of the Zerocoin protocol, when we were ready to launch, we felt it apt to call it ZCoin to also distinguish it from the Zerocoin protocol. These rebrandings are common and have happened with other prominent coins such as Dash rebranding from DarkCoin, and Monero from Bitmonero.
