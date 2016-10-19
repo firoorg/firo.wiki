@@ -50,6 +50,7 @@ In that interview, Gary was very clear:
 Moneta as a name not only had a lot of competition (as a quick Google search will show) but there are other coins with the name Moneta as well thus creating potential confusion.
 * [Moneta (MNTA)](https://bitcointalk.org/index.php?topic=737548.0)
 * [Moneta Verde (MCN)](https://bitcointalk.org/index.php?topic=653141.0)
+
 These coins are not connected or affiliated to us in anyway.
 
 We have never hid who we are and as our coin's key feature was the implementation of the Zerocoin protocol, when we were ready to launch, we felt it apt to call it ZCoin to also distinguish it from the Zerocoin protocol. These rebrandings are common and have happened with other prominent coins such as Dash rebranding from DarkCoin, and Monero from Bitmonero.
