@@ -6,3 +6,5 @@ The Lyra2 algorithm:
 The memory requirements for Zcoin's implementation of Lyra2 will increase as time goes on to account for increases in processing speed according to [Moore's law](https://en.wikipedia.org/wiki/Moore%27s_law). 
 
 ZCoin is not _ASIC-proof_, but rather _ASIC-resistant_. For example, if the network is at block 65536, and ASIC miners want to calculate the hash in memory-free mode, they have to have 65536 x 65536 = 4,294,967,296 times more processing power than a CPU in order to gain the same hash output as one CPU.
+
+The developers of ZCoin are currently exploring alternative algorithms to use to secure the ZCoin blockchain.
