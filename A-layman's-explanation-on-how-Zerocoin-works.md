@@ -4,7 +4,7 @@ Although the ownership of addresses are not known, through advances in statistic
 
 As the blockchain form a permanent record, they can be endlessly analyzed and once the identity is revealed, all the history of the coin is also tied to the identity. 
 
-This can be problematic for example if someone used Bitcoin to do some illegal activity and that particular Bitcoin somehow ended up in your hands, you may be implicated just by virtue of being in possession of that Bitcoin.
+This can be problematic for example if someone used Bitcoin to do some illegal activity and that particular Bitcoin somehow ended up in your hands, you may be implicated just by virtue of being in possession of that Bitcoin. On the other hand, if you are company or merchant, obviously you don't want competitors to know your transactions. In this case with Bitcoin blockchain you cannot archived that.  
 
 Some have tried to make it harder to do this by using coin mixers/tumblers. However, this involves trusting that the mixer/tumbler will not steal your money and also is not secretly recording how the coins are being mixed. 
 
