@@ -5,6 +5,7 @@ Admittedly, the RSA has not been a great company in recent years, with [revelati
 Furthermore, there is a strong mitigating factor in the unlikely scenario of a compromised Zcoin setup: because output values are unencrypted by default, everybody can still audit the full Zcoin money supply to ensure that no one is secretly creating coins.
 
 Below is an explanation of how these RSA 2048 parameters were generated:
+
 The RSA challenge numbers were generated using a secure process that guarantees that the factors of each number cannot be obtained by any method other than factoring the published value. No one, not even RSA Laboratories, knows the factors of any of the challenge numbers.
 
 The generation took place on a Compaq laptop PC with no network connection of any kind. The process proceeded as follows:
