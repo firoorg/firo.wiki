@@ -25,7 +25,9 @@ Explorers:
 - http://zcoin.rocks/chain/ZCoin
 
 Exchanges: 
-- novaexchange.com
+* Bittrex: https://bittrex.com/Market/Index?MarketName=BTC-XZC
+* Nova Exchange: https://novaexchange.com/market/BTC_XZC/
+* Cryptopia: https://www.cryptopia.co.nz/Exchange?market=XZC_BTC
 
 Contact Info: 
 - poramin in zcoin.slack.com, poramin.insom@gmail.com
