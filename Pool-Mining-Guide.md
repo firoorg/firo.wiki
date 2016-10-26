@@ -20,7 +20,7 @@ This guide assumes you already have a wallet running for you to receive your min
 
 ##Getting the Miner
 
-To mine on a pool, currently the only available software is [ocminer's custom cpuminer-xzc](https://github.com/ocminer/cpuminer-xzc).
+To mine on a pool, currently there are only two publicly available miner programs, [ocminer's custom cpuminer-xzc](https://github.com/ocminer/cpuminer-xzc) and [optminer's cpuminer-xzc](https://github.com/Optiminer/cpuminer-xzc) which is a slightly optimized version of OCMiner's. For the purposes of this guide we will use ocminer's version but can be applicable to optminer's as well.
 
 ### Windows 
 1. Download the [latest Windows compiled binary](https://github.com/ocminer/cpuminer-xzc/releases).
