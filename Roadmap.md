@@ -13,7 +13,7 @@ We believe MTP is the way to prevent botnets from mining while allowing normal l
 
 ## Implementing TOR and i2p on wallet clients 1 - 2 months
 
-## Fixed Zerocoin Performance Problem 2 - 4 months
+## Further performance improvements to Zerocoin 2 - 4 months
 Currently, our implementation doesn't do parallel verification on spending Zerocoin transaction. Once implemented, Zerocoin spend transactionss can be sped fast and there can be more than one spending tx per block.
 
 ## Implementing trustless setup in Zerocoin Protocol 6 - 12 months
