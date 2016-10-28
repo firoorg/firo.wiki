@@ -1,6 +1,5 @@
 ## Fixed reindex and implemented MTP ( 4 - 5 months )
-### Reindex Issue
-checkpoint
+### Reindex Issue - Done
 
 ### Implement MTP: Merkle-tree based Proof-of-Work
 paper: https://arxiv.org/pdf/1606.03588v1.pdf
