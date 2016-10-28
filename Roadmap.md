@@ -17,7 +17,7 @@ We believe MTP is the way to prevent botnets from mining while allowing normal l
 Currently, our implementation doesn't do parallel verification on Zerocoin spend transactions. Once implemented, Zerocoin spend transactions can be sped up and there can be more than one spending transaction per block.
 
 ## Implementing trustless setup in Zerocoin Protocol 6 - 12 months
-Based on the academic paper, it may be possible to implement the Zerocoin protocol without a trusted setup phase. We will do further research into this, and will implement it, if it is possible.
+Based on an academic paper, it may be possible to implement the Zerocoin protocol without a trusted setup phase. We will do further research into this, and will implement it if it is possible.
 
 ## Crosschain or using ZCoin on other platforms such as Ethereum 3 - 6 months
 Looking for details.
