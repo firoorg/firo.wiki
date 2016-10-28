@@ -11,9 +11,9 @@ MTP is the way to prevent botnet from mining while allow normal legitimate CPU t
 
 ## Update Code Base to Bitcoin Core Lasted Version 1 - 2 months
 
-## Implementing TOR and i2p on wallet clients 3 - 6 months
+## Implementing TOR and i2p on wallet clients 1 - 2 months
 
-## Fixed Zerocoin Performance Problem 1 - 2 months
+## Fixed Zerocoin Performance Problem 2 - 4 months
 Currently, it doesn't do parallel verification on spending zerocoin transaction. It can take less time if we can parallel verification spending txs. As a result, it can include more than one spending tx per block.
 
 ## Implementing trustless setup in Zerocoin Protocol 6 - 12 months
