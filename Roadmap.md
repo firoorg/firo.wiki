@@ -18,3 +18,5 @@ Currently, our implementation doesn't do parallel verification on Zerocoin spend
 
 ## Implementing trustless setup in Zerocoin Protocol 6 - 12 months
 Based on an academic paper, it may be possible to implement the Zerocoin protocol without a trusted setup phase. We will do further research into this, and will implement it if it is possible.
+
+## Distributed Market - If no darkmarkets accept ZCoin at that time 6 - 12 months
