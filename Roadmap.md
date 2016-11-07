@@ -1,4 +1,8 @@
+## Launch own Zcoin mining pool (1 month)
+To remove reliance on third party pools and give options to miners.
+
 ## Fixed reindex and implemented MTP ( 4 - 5 months )
+The roadmap below should be read sequentially.
 ### Reindex Issue - Done
 
 ### Implement MTP: Merkle-tree based Proof-of-Work
