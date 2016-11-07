@@ -1,9 +1,11 @@
+The roadmap should be read sequentially.
+
 ## Launch own Zcoin mining pool (1 month)
 To remove reliance on third party pools and give options to miners.
 
-## Fixed reindex and implemented MTP ( 4 - 5 months )
-The roadmap below should be read sequentially.
-### Reindex Issue - Done
+## Fix reindex and implement MTP ( 4 - 5 months )
+
+### Reindex Issue - Fixed on 18 October 2016
 
 ### Implement MTP: Merkle-tree based Proof-of-Work
 
@@ -14,6 +16,8 @@ We believe MTP is the way to prevent botnets from mining while allowing normal l
 ![http://i.imgur.com/wIOdIF1.png](http://i.imgur.com/wIOdIF1.png)
 
 ## Update Code Base to Bitcoin Core Latest Version 1 - 2 months
+
+## Improve minting/spending process to make it more user-friendly to have auto selection to denominations to mint/spend. 1 month
 
 ## Implementing TOR and i2p on wallet clients 1 - 2 months
 
