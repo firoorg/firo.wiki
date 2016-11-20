@@ -60,9 +60,7 @@ To mine on a pool, currently there are only two publicly available miner program
 
 4.  From within nano type the relevant line depending on your pool and replacing **username.worker** and **password** with the entries you created earlier when signing up for the pool.
 
-    For suprnova: `screen -S zcoin ./cpuminer -a lyra2rev2 -o stratum+tcp://xzc.suprnova.cc:5595 -u username.worker -p password`
-    
-    For pool.mn: `screen -S zcoin ./cpuminer -a lyra2rev2 -o stratum+tcp://xzc.pool.mn:2428 -u username.worker -p password`
+    For suprnova: `screen -S zcoin ./cpuminer -a lyra2rev2 -o stratum+tcp://xzc.suprnova.cc:5596 -u username.worker -p password`
 
 5. Press **Ctrl-X** and **press Y** to accept the changes.
 
