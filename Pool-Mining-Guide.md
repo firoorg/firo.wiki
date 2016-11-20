@@ -4,7 +4,7 @@ This guide assumes you already have a wallet running for you to receive your min
 
 ##Registering for a Pool and Creating a Worker
 
-1. There are two pools currently available so pick one! [Suprnova](https://xzc.suprnova.cc/) or [xzc.POOL.MN](https://pool.mn/xzc/)
+1. The most popular pool is [Suprnova](https://xzc.suprnova.cc/)
 
 1. Head to the top right of the page of either pool and click on Sign-up
 
@@ -27,9 +27,8 @@ To mine on a pool, currently there are only two publicly available miner program
 2. **Extract the zip file's** into any folder where you wish to run the miner from.
 3. Open up **Notepad** and cut and paste the following line corresponding to your selected pool into it after replacing **username.worker** and **password** with the entries you created earlier.
     
-    For suprnova: `cpuminer.exe -a lyra2rev2 -o stratum+tcp://xzc.suprnova.cc:5595 -u username.worker -p password`
+    For suprnova: `cpuminer.exe -a lyra2rev2 -o stratum+tcp://xzc.suprnova.cc:5596 -u username.worker -p password`
     
-    For pool.mn: `cpuminer.exe -a lyra2rev2 -o stratum+tcp://xzc.pool.mn:2428 -u username.worker -p password`
 4. Click **File **and **Save As**
 5. Select **Save as Type** as **All Files (*.*)** and then browse inside the folder where you extracted the zip and which contains cpuminer.exe and **save it as cpuminer.bat**
 
