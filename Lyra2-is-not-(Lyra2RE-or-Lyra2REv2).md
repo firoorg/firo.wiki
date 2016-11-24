@@ -1,1 +1,0 @@
-Lyra2 is not (Lyra2RE or Lyra2REv2)
