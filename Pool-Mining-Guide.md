@@ -4,7 +4,7 @@ This guide assumes you already have a wallet running for you to receive your min
 
 ##Registering for a Pool and Creating a Worker
 
-1. The most popular pool is [Suprnova](https://xzc.suprnova.cc/)
+1. Two pools to use [Pool.mn](https://pool.mn/xzc/) or [Suprnova](https://xzc.suprnova.cc/)
 
 1. Head to the top right of the page of either pool and click on Sign-up
 
@@ -61,6 +61,8 @@ To mine on a pool, currently there are only two publicly available miner program
 4.  From within nano type the relevant line depending on your pool and replacing **username.worker** and **password** with the entries you created earlier when signing up for the pool.
 
     For suprnova: `screen -S zcoin ./cpuminer -a lyra2rev2 -o stratum+tcp://xzc.suprnova.cc:5596 -u username.worker -p password`
+
+    For pool.mn: `screen -S zcoin ./cpuminer -a lyra2rev2 -o stratum+tcp://xzc.pool.mn:2428 -u username.worker -p password`
 
 5. Press **Ctrl-X** and **press Y** to accept the changes.
 
