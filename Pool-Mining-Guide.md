@@ -29,6 +29,8 @@ To mine on a pool, currently there are only two publicly available miner program
     
     For suprnova: `cpuminer.exe -a lyra2rev2 -o stratum+tcp://xzc.suprnova.cc:5596 -u username.worker -p password`
     
+    For pool.mn:  `cpuminer.exe -a lyra2rev2 -o stratum+tcp://xzc.pool.mn:2428 -u username.worker -p password`
+    
 4. Click **File **and **Save As**
 5. Select **Save as Type** as **All Files (*.*)** and then browse inside the folder where you extracted the zip and which contains cpuminer.exe and **save it as cpuminer.bat**
 
