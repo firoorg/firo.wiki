@@ -4,7 +4,7 @@ Currency name: ZCoin
 
 Block time: 10 mins
 
-Proof-of-Work algorithm: Lyra2 (T=2, C=Block_Height, R=256)
+Proof-of-Work algorithm: Lyra2 (T=2, C=8192, R=256)
 
 DNS Seed Nodes: 
 - sf1.zcoin.tech
@@ -22,7 +22,7 @@ Default Ports:
 - Mainnet 8168
 
 Explorers: 
-- http://zcoin.rocks/chain/ZCoin
+- https://chainz.cryptoid.info/xzc/
 
 Exchanges: 
 * Bittrex: https://bittrex.com/Market/Index?MarketName=BTC-XZC
