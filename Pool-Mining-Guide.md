@@ -4,7 +4,7 @@ This guide assumes you already have a wallet running for you to receive your min
 
 ##Registering for a Pool and Creating a Worker
 
-1. Two pools to use [Pool.mn](https://pool.mn/xzc/) or [Suprnova](https://xzc.suprnova.cc/)
+1. There are currently 3 mining pools to use [Pool.mn](https://pool.mn/xzc/), [Suprnova](https://xzc.suprnova.cc/) and [MaxMiners](https://xzc.maxminers.net/).
 
 1. Head to the top right of the page of either pool and click on Sign-up
 
@@ -20,16 +20,18 @@ This guide assumes you already have a wallet running for you to receive your min
 
 ##Getting the Miner
 
-To mine on a pool, currently there are only two publicly available miner programs, [ocminer's custom cpuminer-xzc](https://github.com/ocminer/cpuminer-xzc) and [optminer's cpuminer-xzc](https://github.com/Optiminer/cpuminer-xzc) which is a slightly optimized version of OCMiner's. For the purposes of this guide we will use ocminer's version but can be applicable to optminer's as well.
+To mine on a pool, currently there are only two publicly available miner programs, [ocminer's custom cpuminer-xzc](https://github.com/ocminer/cpuminer-xzc) and [optiminer's cpuminer-xzc](https://github.com/Optiminer/cpuminer-xzc) which is a slightly optimized version of OCMiner's. For the purposes of this guide we will use Optiminer's version but can be applicable to ocminer's as well.
 
 ### Windows 
-1. Download the [latest Windows compiled binary](https://github.com/ocminer/cpuminer-xzc/releases).
+1. Download the the Windows binary [here](https://mega.nz/#!9g5ykDAA!5R3w1t4JJ_WCpDOYoerPWABjFbqm_qvXYX3KlOTvGyc).
 2. **Extract the zip file's** into any folder where you wish to run the miner from.
 3. Open up **Notepad** and cut and paste the following line corresponding to your selected pool into it after replacing **username.worker** and **password** with the entries you created earlier.
     
     For suprnova: `cpuminer.exe -a lyra2rev2 -o stratum+tcp://xzc.suprnova.cc:5596 -u username.worker -p password`
     
     For pool.mn:  `cpuminer.exe -a lyra2rev2 -o stratum+tcp://xzc.pool.mn:2428 -u username.worker -p password`
+
+    For MaxMiners:  `cpuminer.exe -a lyra2rev2 -o stratum+tcp://stratum0.maxminers.net:3756 -u username.worker -p password`
     
 4. Click **File **and **Save As**
 5. Select **Save as Type** as **All Files (*.*)** and then browse inside the folder where you extracted the zip and which contains cpuminer.exe and **save it as cpuminer.bat**
@@ -48,11 +50,11 @@ To mine on a pool, currently there are only two publicly available miner program
 
     `sudo apt-get update`
 
-    `sudo apt-get install automake autoconf pkg-config libcurl4-openssl-dev libjansson-dev libssl-dev libgmp-dev gcc g++ git`
+    `sudo apt-get install automake autoconf pkg-config libcurl4-openssl-dev libjansson-dev libssl-dev libgmp-dev gcc g++ git screen`
 
 3. Once that is done type this:
 
-    `git clone https://github.com/ocminer/cpuminer-xzc`
+    `git clone https://github.com/optiminer/cpuminer-xzc`
 
     `cd cpuminer-xzc/`
 
@@ -66,9 +68,11 @@ To mine on a pool, currently there are only two publicly available miner program
 
     For pool.mn: `screen -S zcoin ./cpuminer -a lyra2rev2 -o stratum+tcp://xzc.pool.mn:2428 -u username.worker -p password`
 
+    For MaxMiner: `screen -S zcoin ./cpuminer -a lyra2rev2 -o stratum+tcp://stratum0.maxminers.net:3756 -u username.worker -p password`
+
 5. Press **Ctrl-X** and **press Y** to accept the changes.
 
-6. Type `chmod + x cpuminer.sh` to make the file executable
+6. Type `chmod +x cpuminer.sh` to make the file executable
 
 7. Type `./cpuminer.sh` to launch the miner and you should see the following to show you're mining.
 
