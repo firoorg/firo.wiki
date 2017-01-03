@@ -15,8 +15,9 @@ However, there is a strong mitigating factor in the unlikely scenario of a compr
 Total supply of coins that should exist = (block number x block reward)
 OP_ZEROCOINMINT function shows all mints + 0.1 mint fee
 OP_ZEROCOINSPEND shows all spends of Zerocoin
+Total supply >= all circular money - (#zerocoin_mint_tx + 0.1 for each tx) + #zerocoin_spend_tx
+
 So you know exactly how many Zerocoins have entered the Zerocoin pool and how many Zerocoins have exited the Zerocoin pool.
-total supply >= all circular money - (#zerocoin_mint_tx + 0.1 for each tx) + #zerocoin_spend_tx
 
 Below is an explanation of how these RSA 2048 parameters were generated:
 
