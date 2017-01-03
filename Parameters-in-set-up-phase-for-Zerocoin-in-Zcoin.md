@@ -13,8 +13,11 @@ It is noted that in the event of someone knowing the initial parameters, anonymi
 However, there is a strong mitigating factor in the unlikely scenario of a compromised Zcoin setup: because output values are unencrypted by default, everybody can still audit the full Zcoin money supply to ensure that no one is secretly creating coins so if the total supply doesn't check out, we are alerted that something is amiss as elaborated below:
 
 Total supply of coins that should exist = (block number x block reward)
+
 OP_ZEROCOINMINT function shows all mints + 0.1 mint fee
+
 OP_ZEROCOINSPEND shows all spends of Zerocoin
+
 Total supply >= all circular money - (#zerocoin_mint_tx + 0.1 for each tx) + #zerocoin_spend_tx
 
 So you know exactly how many Zerocoins have entered the Zerocoin pool and how many Zerocoins have exited the Zerocoin pool.
