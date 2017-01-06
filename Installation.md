@@ -19,6 +19,9 @@ GUI
     qmake -spec /usr/share/qt4/mkspecs/linux-g++-64 -o Makefile zcoin.pro
     make -f Makefile
     ./zcoin-qt
+
+With some installations of Ubuntu, there appears to be a bug with Unity that results in missing application menus as documented [here](https://bugs.launchpad.net/ubuntu/+source/bamf/+bug/1532226). This can be resolved for the current session by waiting for the wallet to load, and once it is loaded, open up a terminal window and type this:
+`initctl restart unity-panel-service` which should restore your menu.
     
 Daemon
 
@@ -35,6 +38,8 @@ Daemon
     ./zcoind --daemon
     put "rpcuser=YOURUSERNAMEEVERUWANT
 	 rpcpassword=YOURPASSWORDEVERYOUWANT" in ~/.zcoin/zcoin.conf
+
+If you're behind a firewall, please open/forward port 8168 for the daemon.
 
 Community-provided installation instructions for Ubuntu 14.04: 
 
