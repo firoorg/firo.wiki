@@ -4,7 +4,7 @@ This guide assumes you already have a wallet running for you to receive your min
 
 ##Registering for a Pool and Creating a Worker
 
-1. There are currently 4 mining pools to use [MiningPoolHub](https://zcoin.miningpoolhub.com/), [Pool.mn](https://pool.mn/xzc/), [Suprnova](https://xzc.suprnova.cc/) and [MaxMiners](https://xzc.maxminers.net/).
+1. There are currently 4 mining pools to use [MiningPoolHub](https://zcoin.miningpoolhub.com/), [Pool.mn](https://pool.mn/xzc/), [Suprnova](https://xzc.suprnova.cc/) and [MaxMiners](https://xzc.maxminers.net/). Instructions for signing-up and registering a worker may differ slightly from pool to pool but the basic principles are the same.
 
 1. Head to the top right of the page of either pool and click on Sign-up
 
