@@ -26,6 +26,7 @@ To mine on a pool, currently there are only two publicly available miner program
 1. Download the the Windows binary [here](https://mega.nz/#!9g5ykDAA!5R3w1t4JJ_WCpDOYoerPWABjFbqm_qvXYX3KlOTvGyc).
 2. **Extract the zip file's** into any folder where you wish to run the miner from.
 3. Open up **Notepad** and cut and paste the following line corresponding to your selected pool into it after replacing **username.worker** and **password** with the entries you created earlier.
+
     For MiningPoolHub: `cpuminer.exe -a lyra2rev2 -o stratum+tcp://test.zcoin.miningpoolhub.com:20581 -u username.worker -p password`
 
     For suprnova: `cpuminer.exe -a lyra2rev2 -o stratum+tcp://xzc.suprnova.cc:5596 -u username.worker -p password`
