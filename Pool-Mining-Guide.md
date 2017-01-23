@@ -12,7 +12,7 @@ This guide assumes you already have a wallet running for you to receive your min
 
 1. Enter in your details to sign-up and don't forget your PIN! Take note of your **username** as you will need it later! 
 
-1.  Sign-in to your new account and go to My Account > My Workers in the left pane and give your worker a name and any password. _Note: this step isn't necessary for MiningPoolHub as workers are added automatically._
+1.  Sign-in to your new account and go to My Account > My Workers in the left pane and give your worker a name and any password. _**Note: this step isn't necessary for MiningPoolHub as workers are added automatically.**_
 
     ![Add a Worker](http://i.imgur.com/ajivsTM.png)
 
