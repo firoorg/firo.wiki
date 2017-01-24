@@ -1,1 +1,1 @@
-See [this post](http://blog.zcoin.tech/zcoin-and-zcash/) on the Zcoin blog.
+See [this post](http://zcoin.finance/language/en/zcoin-and-zcash/) on the Zcoin blog.
