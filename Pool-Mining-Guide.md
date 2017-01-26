@@ -27,7 +27,14 @@ To mine on a pool, currently there are only two publicly available miner program
 2. **Extract the zip file's** into any folder where you wish to run the miner from.
 3. Open up **Notepad** and cut and paste the following line corresponding to your selected pool into it after replacing **username.worker** and **password** with the entries you created earlier.
 
-    For MiningPoolHub: `cpuminer.exe -a lyra2rev2 -o stratum+tcp://test.zcoin.miningpoolhub.com:20581 -u username.worker -p password`
+    For MiningPoolHub: `cpuminer.exe -a lyra2rev2 -o stratum+tcp://zcoin.miningpoolhub.com:20581 -u username.worker -p password`
+    Or replace the stratum url to a server that is closest to you:
+    U.S.     :   us-east.lyra2re2z-hub.miningpoolhub.com:20581
+                 us-east.zcoin.miningpoolhub.com:20581
+    Europe   :   europe.lyra2re2z-hub.miningpoolhub.com:20581
+                 europe.zcoin.miningpoolhub.com:20581
+    Asia     :   asia.lyra2re2z-hub.miningpoolhub.com:20581
+                 asia.zcoin.miningpoolhub.com:20581
 
     For suprnova: `cpuminer.exe -a lyra2rev2 -o stratum+tcp://xzc.suprnova.cc:5596 -u username.worker -p password`
     
@@ -67,6 +74,14 @@ To mine on a pool, currently there are only two publicly available miner program
 4.  From within nano type the relevant line depending on your pool and replacing **username.worker** and **password** with the entries you created earlier when signing up for the pool.
 
     For MiningPoolHub: `screen -S zcoin ./cpuminer -a lyra2rev2 -o stratum+tcp://test.zcoin.miningpoolhub.com:20581 -u username.worker -p password`
+
+    Or replace the stratum url to a server that is closest to you:
+    U.S.     :   us-east.lyra2re2z-hub.miningpoolhub.com:20581
+                 us-east.zcoin.miningpoolhub.com:20581
+    Europe   :   europe.lyra2re2z-hub.miningpoolhub.com:20581
+                 europe.zcoin.miningpoolhub.com:20581
+    Asia     :   asia.lyra2re2z-hub.miningpoolhub.com:20581
+                 asia.zcoin.miningpoolhub.com:20581
 
     For suprnova: `screen -S zcoin ./cpuminer -a lyra2rev2 -o stratum+tcp://xzc.suprnova.cc:5596 -u username.worker -p password`
 
