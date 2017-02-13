@@ -20,7 +20,13 @@ This guide assumes you already have a wallet running for you to receive your min
 
 ##Getting the Miner
 
-To mine on a pool, currently there are only two publicly available miner programs, [ocminer's custom cpuminer-xzc](https://github.com/ocminer/cpuminer-xzc) and [optiminer's cpuminer-xzc](https://github.com/Optiminer/cpuminer-xzc) which is a slightly optimized version of OCMiner's. For the purposes of this guide we will use Optiminer's version but can be applicable to ocminer's as well.
+Our mining algorithm Lyra2z supports both CPU mining and GPU mining! Download the binary that matches your setup:
+
+[cpuminer-opt (for CPUs)](https://github.com/zcoinofficial/cpuminer-xzc). Wolf0 has released a cpuminer binary here for Windows here 
+[ccminer (for Nvidia GPUs)](https://github.com/djm34/ccminer-msvc2015/releases/)  
+[sgminer (for AMD GPUs)](https://github.com/djm34/sgminer-msvc2015/releases)  
+
+There may be other third party optimized miners out there too.
 
 ### Windows 
 1. Download the the Windows binary [here](https://mega.nz/#!9g5ykDAA!5R3w1t4JJ_WCpDOYoerPWABjFbqm_qvXYX3KlOTvGyc).
