@@ -1,30 +1,57 @@
-The roadmap should be read sequentially.
+# 2017
 
-## Launch own Zcoin mining pool (1 month)
-To remove reliance on third party pools and give options to miners.
+## MTP (Merkle tree proof of work)
 
-## Fix reindex and implement MTP ( 4 - 5 months )
+We believe [MTP](https://zcoin.io/what-is-mtp-merkle-tree-proof-and-why-it-is-important-to-zcoin/) is a way to prevent botnets from mining while allowing normal legitimate CPUs to perform proof of work. It allows a memory hard proof of work to be used while remaining very lightweight and quick for nodes and miners to verify. We are on track to be the first cryptocurrency to implement MTP.
 
-### Reindex Issue - Fixed on 18 October 2016
+## Znodes: Incentivized Nodes for Zerocoin processing
 
-### Implement MTP: Merkle-tree based Proof-of-Work
+Zerocoin anonymous transactions are computationally intensive and hosting high performance nodes cost money. In order to scale Zerocoin transactions and maintain a healthy node network, it is important to have an incentivized node layer to process Zerocoin transactions and provides a secondary layer to build on services (such as a distributed marketplace).
 
-Paper: https://arxiv.org/pdf/1606.03588v1.pdf
+## Sigma Protocol (trustless setup)
 
-We believe MTP is the way to prevent botnets from mining while allowing normal legitimate CPUs to perform proof of work. On the verification end, it will take less time to process compared with finding proof. It is better than Equihash in term of verification speed following the below table, excerpt from https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_biryukov.pdf
+One of the drawbacks of current zero-knowledge proof systems which offer the best anonymity currently is that it requires a trusted setup in that you need to trust people to destroy some initial generated parameters. If the parameters are somehow not destroyed, Zerocoins can be counterfeited. The Sigma protocol not only removes the need for trusted setup but also reduces Zerocoin proof sizes from 25 kb to about 1 kb allowing much greater scalability and security.
 
-![http://i.imgur.com/wIOdIF1.png](http://i.imgur.com/wIOdIF1.png)
+### Bitcoin Core Upgrade to 0.13
 
-## Update Code Base to Bitcoin Core Latest Version 1 - 2 months
+We will upgrade Bitcoin Core to 0.13 first to enjoy the many improvements that the newer Bitcoin base has and simplifies integration with other Bitcoin services.
 
-## Improve minting/spending process to make it more user-friendly to have auto selection to denominations to mint/spend. 1 month
+### Tor/I2P integration for greater anonymity
 
-## Implementing TOR and i2p on wallet clients 1 - 2 months
+TOR/I2P integration will hide your wallet or nodes true IP further protecting your identity when doing transactions.
 
-## Further performance improvements to Zerocoin 2 - 4 months
-Currently, our implementation doesn't do parallel verification on Zerocoin spend transactions. Once implemented, Zerocoin spend transactions can be sped up and there can be more than one spending transaction per block.
+### Stealth Addresses / Payment Codes
 
-## Implementing trustless setup in Zerocoin Protocol 6 - 12 months
-Based on an academic paper, it may be possible to implement the Zerocoin protocol without a trusted setup phase. We will do further research into this, and will implement it if it is possible.
+Stealth addresses or payment codes allow you to give out a permanent special Zcoin address in which you cannot trace the history of that address. This is useful in giving out a address for payment without revealing how much you are receiving or paying out. 
 
-## Distributed Market - If no darkmarkets accept ZCoin at that time 6 - 12 months
+# 2018
+
+## Sigma Protocol
+
+Development of Sigma protocol might spill over to 2018 as we further optimize it.
+
+## Decentralized marketplace
+
+To create a decentralized marketplace where users can trade items or even Zcoin without being reliant on centralized marketplaces or exchanges.
+
+### Alternate wallet
+
+Explore porting over Parity Bitcoin alternate wallet implementation for Zcoin
+
+### Encrypted communication between node peers
+
+Currently, communications between nodes in most cryptocurrencies are sent in the clear. Encrypted communication will make it harder to analyze transactions on the Zcoin network.
+
+### Begin Zcoin scalability research
+
+To look into blockchain scalability solutions.
+
+### Explore Ethereum port and also interledger connectivity
+
+# 2019
+
+## Decentralized and anonymized voting system using Zerocoin tech
+
+## Blind auction system
+
+
