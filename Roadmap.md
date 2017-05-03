@@ -16,6 +16,10 @@ One of the drawbacks of current zero-knowledge proof systems which offer the bes
 
 We will upgrade Bitcoin Core to 0.13 first to enjoy the many improvements that the newer Bitcoin base has and simplifies integration with other Bitcoin services.
 
+### Zerocoin spend to third party
+
+Zerocoin spends currently can only be sent to an address you own. We can allow Zerocoin spends directly to third party addresses.
+
 ### Tor/I2P integration for greater anonymity
 
 TOR/I2P integration will hide your wallet or nodes true IP further protecting your identity when doing transactions.
@@ -59,3 +63,7 @@ To look into blockchain scalability solutions.
 ## Zcoin Labs
 
 ## Zcoin Foundation
+
+**Disclaimer:**
+
+The roadmap information above is being shared in order to outline some of our current plans for Zcoin, but like everything else in life, things can change even the best laid plans. We are hopeful that the following can shed some light on our roadmap, but it is important to understand that it is being shared for INFORMATIONAL PURPOSES ONLY, and not as a binding commitment. Please do not rely on this information in making purchasing decisions because ultimately, the development, release, and timing of any features or functionality remains at the sole discretion of the Zcoin team, and is subject to change.
