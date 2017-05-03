@@ -48,15 +48,15 @@ Currently, communications between nodes in most cryptocurrencies are sent in the
 
 ### Begin Zcoin scalability research
 
-To look into blockchain scalability solutions.
+To evaluate blockchain scalability solutions such as Lightning Network, Moonbeam, Extension blocks and Bitcoin Unlimited. 
 
 ### Ethereum port and also interledger connectivity
 
-Implement Zerocoin spending verifications on smart contracts with the goal of creating a decentralized (and in the future trustless) coin mixer for Ether.
+Implement Zerocoin spending verifications on smart contracts with the goal of creating a decentralized (and in the future trustless) coin mixer for Ether. Will only be possible once Metropolis is released.
 
 # 2019
 
-## Implementation of blockchain scalability solutions
+## Implementation of blockchain scalability solution
 
 ## Decentralized and anonymized voting system using Zerocoin tech
 
