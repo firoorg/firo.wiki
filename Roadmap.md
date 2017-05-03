@@ -46,12 +46,16 @@ Currently, communications between nodes in most cryptocurrencies are sent in the
 
 To look into blockchain scalability solutions.
 
-### Explore Ethereum port and also interledger connectivity
+### Ethereum port and also interledger connectivity
 
 # 2019
+
+## Implementation of blockchain scalability solutions
 
 ## Decentralized and anonymized voting system using Zerocoin tech
 
 ## Blind auction system
 
+## Zcoin Labs
 
+## Zcoin Foundation
