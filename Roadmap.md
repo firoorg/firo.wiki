@@ -60,6 +60,8 @@ Implement Zerocoin spending verifications on smart contracts with the goal of cr
 
 ## Decentralized and anonymized voting system using Zerocoin tech
 
+## Inter-blockchain transactions
+
 ## Blind auction system
 
 ## Zcoin Labs
