@@ -1,3 +1,5 @@
+For a [graphic version](https://imgur.com/Vad2DG7)
+
 # 2017
 
 ## MTP (Merkle tree proof of work)
