@@ -29,7 +29,7 @@ Another evidence of someone trying hard to FUD our coin is shown below and "TheC
 
 ![http://i.imgur.com/ujZzl3t.png](http://i.imgur.com/ujZzl3t.png)
  
-##Why Zerovert was abandoned
+## Why Zerovert was abandoned
 
 When Zerovert was launched in November 2014, it was primarily an experiment and we didn't have any investor backing. We still wanted to protect our work and thus our only choice at that time was to make Zerovert closed source so that it could not be copied. However we quickly realized that in the cryptocurrency world, closed source software made it almost impossible for our project to be vetted and hence taken seriously so we were in a quandary.
 
