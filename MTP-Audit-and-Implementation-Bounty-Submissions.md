@@ -2,9 +2,7 @@ This Wiki is to publish the submissions to the MTP Audit and Implementation Boun
 
 Further details on this bounty can be found on our [blog post](https://zcoin.io/mtp-audit-and-implementation-bounty/)
 
-# **MTP Audit Bounty (10,000 USD)**
-
-## Submission 1 by mbevand with fix (Under verification)
+## Submission 1 by mbevand with fix (Under verification and classification)
 
 > MTP as described in its paper https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_biryukov.pdf is flawed. Algorithm 2 (verifier's algorithm), step 2, verifies the opening but not the *location* of the Argon2 blocks in the tree. Their location is not part of the proof. Their location can only be computed at the next step, step 3, when Y_j is calculated. As a result, the prover can pretend the blocks selected through each of the L=70 steps are always X[3] (MTP does not allow to select X[1] or X[2]) and he can effectively run algorithm 1 (prover's algorithm) by storing only 3 kB. I'll explain later how to further reduce memory usage down to 1 kB.
 
@@ -34,6 +32,10 @@ Further details on this bounty can be found on our [blog post](https://zcoin.io/
 > In the Zcoin implementation, it stores 21*3 hashes per opening (parent, left, right) so verifying the location of the block would consist of verifying the hash is at the expected place (either left or right) instead of freely allowing it to be at either the left or right: https://github.com/zcoinofficial/zcoin/blob/dfb9a0b57ebcc706ae0278b5698792a02d1b66f6/src/libmerkletree/merkletree.cpp#L79
 
 > The memory usage of this attack against MTP can be reduced from 3 kB to 1 kB. Because the verifier's algorithm allows any value for X[1] and X[2], the prover can actually assume they are all zeros and not even store them in memory.
+
+# **MTP Audit Bounty (10,000 USD)**
+
+
 
 # **MTP Implementation Bounty (2,500 USD)**
 
