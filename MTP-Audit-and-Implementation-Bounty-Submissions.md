@@ -4,7 +4,24 @@ Further details on this bounty can be found on our [blog post](https://zcoin.io/
 
 # **Submissions under Verification/Classification**
 
-## Submission 1 by mbevand with fix (Under verification and classification)
+
+
+# **MTP Audit Bounty (10,000 USD)**
+
+For verified MTP Audit Bounty submissions
+
+# **MTP Implementation Bounty (2,500 USD)**
+
+## Submission 1 by mbevand with fix (Accepted)
+> https://github.com/zcoinofficial/zcoin/blob/dfb9a0b57ebcc706ae0278b5698792a02d1b66f6/src/mtp.cpp#L609
+"i < L * 2" should be replaced with "i < L * 3" or else the verifier will only verify the opening of 2/3rds of the blocks in the merkle tree. Failing to verify the remaining 1/3rd means a malicious prover would have to spend the expected computing resources (2GB) only once to compute 1 potential PoW solution. Then he would simply "grind" one block in the remaining 1/3rd by spending minimal resources, completely defeating the memory-hardness of MTP. For example he would calculate Y_j = H(Y_(j−1), X[i_j]) for L-1 blocks, then would grind the last block, potentially on many machines in parallel, by sending the Y_(L-1) value to the machines, each grinding unique random last blocks, and each needing to allocate only 1kB to hold this block.
+
+## Submission 2 by mbevand with fix (Accepted)
+
+**Judge's comments:**
+Although this was submitted under the MTP Audit bounty classification, this particular submission arose from Alex Biryukov's (one of MTP's co-authors) explanation to mbevand in an e-mail on the 10 July 2017 on how Merkle tree openings should be validated when mbevand was discussing MTP with them. MTP's authors had assumed that this need not be described in the paper and do not see it as a flaw in the paper itself, rather a point that was left silent. We had also sought the opinion of our Cryptography advisor Tim Ruffing who came to the same conclusion who did not see the issue was a fundamental problem of MTP rather an issue of documentation.
+
+Zcoin's implementation of merkle tree validation however did not address this and therefore we are accepting this submission as an implementation bug.
 
 > MTP as described in its paper https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_biryukov.pdf is flawed. Algorithm 2 (verifier's algorithm), step 2, verifies the opening but not the *location* of the Argon2 blocks in the tree. Their location is not part of the proof. Their location can only be computed at the next step, step 3, when Y_j is calculated. As a result, the prover can pretend the blocks selected through each of the L=70 steps are always X[3] (MTP does not allow to select X[1] or X[2]) and he can effectively run algorithm 1 (prover's algorithm) by storing only 3 kB. I'll explain later how to further reduce memory usage down to 1 kB.
 
@@ -34,13 +51,3 @@ Further details on this bounty can be found on our [blog post](https://zcoin.io/
 > In the Zcoin implementation, it stores 21*3 hashes per opening (parent, left, right) so verifying the location of the block would consist of verifying the hash is at the expected place (either left or right) instead of freely allowing it to be at either the left or right: https://github.com/zcoinofficial/zcoin/blob/dfb9a0b57ebcc706ae0278b5698792a02d1b66f6/src/libmerkletree/merkletree.cpp#L79
 
 > The memory usage of this attack against MTP can be reduced from 3 kB to 1 kB. Because the verifier's algorithm allows any value for X[1] and X[2], the prover can actually assume they are all zeros and not even store them in memory.
-
-# **MTP Audit Bounty (10,000 USD)**
-
-For verified MTP Audit Bounty submissions
-
-# **MTP Implementation Bounty (2,500 USD)**
-
-## Submission 1 by mbevand with fix (Accepted)
-> https://github.com/zcoinofficial/zcoin/blob/dfb9a0b57ebcc706ae0278b5698792a02d1b66f6/src/mtp.cpp#L609
-"i < L * 2" should be replaced with "i < L * 3" or else the verifier will only verify the opening of 2/3rds of the blocks in the merkle tree. Failing to verify the remaining 1/3rd means a malicious prover would have to spend the expected computing resources (2GB) only once to compute 1 potential PoW solution. Then he would simply "grind" one block in the remaining 1/3rd by spending minimal resources, completely defeating the memory-hardness of MTP. For example he would calculate Y_j = H(Y_(j−1), X[i_j]) for L-1 blocks, then would grind the last block, potentially on many machines in parallel, by sending the Y_(L-1) value to the machines, each grinding unique random last blocks, and each needing to allocate only 1kB to hold this block.
