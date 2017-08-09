@@ -19,7 +19,7 @@ For verified MTP Audit Bounty submissions
 ## Submission 2 by mbevand with fix (Accepted)
 
 **Judge's comments:**
-Although this was submitted under the MTP Audit bounty classification, this particular submission arose from Alex Biryukov's (one of MTP's co-authors) explanation to mbevand in an e-mail on the 10 July 2017 on how Merkle tree openings should be validated when mbevand was discussing MTP with them. MTP's authors had assumed that this need not be described in the paper and do not see it as a flaw in the paper itself, rather a point that was left silent. We had also sought the opinion of our Cryptography advisor Tim Ruffing who came to the same conclusion who did not see the issue was a fundamental problem of MTP rather an issue of documentation.
+Although this was submitted under the MTP Audit bounty classification, this particular submission arose from Alex Biryukov's (one of MTP's co-authors) explanation to mbevand in an e-mail on the 10 July 2017 on how Merkle tree openings should be validated when mbevand was discussing MTP with them. MTP's authors had assumed that this would not need to be described in the paper and do not see it as a flaw in the paper itself, rather a point that was left silent. We had also sought the opinion of our cryptography advisor Tim Ruffing who came to the same conclusion who did not see the issue as a fundamental problem of MTP but more an issue of documentation.
 
 Zcoin's implementation of merkle tree validation however did not address this and therefore we are accepting this submission as an implementation bug.
 
