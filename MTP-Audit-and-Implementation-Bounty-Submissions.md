@@ -6,7 +6,7 @@ Further details on this bounty can be found on our [blog post](https://zcoin.io/
 
 ## Submission by mbevand 
 
-Attack 4: Time-memory trade-off with 1/16th the memory, 2.88× the time
+**Time-memory trade-off with 1/16th the memory, 2.88× the time**
 
 I found a time-memory trade-off attack against MTP-Argon2 that requires approximately 1/16th the memory, increases the time complexity by only ~2.88×, while requiring negligible precomputation work. The overall cost for a cheating prover, measured in ASIC area-time complexity, is hence reduced by a factor ~5.5×.
 
@@ -36,6 +36,8 @@ Overall, this time-memory trade-off attack is quite attractive: it requires litt
 There is no easy and cheap way to detect the attack. The only viable fix that I see is to use Argon2 with 1 lane instead of 4. This forces the reference set R of blocks to change from block to block, so a given block X[i] will generate a block X[i+1] that varies depending on the exact value of the index i.
 
 ## Submission by mbevand
+
+**Argon2 Segment Sharing**
 
 MTP-Argon2 suggests parameters designed to force provers to use 2048 MiB of RAM. However a flaw allows a malicious prover to reduce his RAM usage by 18.75% down to 1664 MiB by sharing Argon2 segments amongst lanes.
 
