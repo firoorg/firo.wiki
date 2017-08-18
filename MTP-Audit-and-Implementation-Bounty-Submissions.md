@@ -4,7 +4,12 @@ Further details on this bounty can be found on our [blog post](https://zcoin.io/
 
 # **Submissions under Verification/Classification**
 
-## Submission by mbevand 
+None currently
+
+
+# **MTP Audit Bounty (10,000 USD)**
+
+## Verified Submission by mbevand
 
 **Time-memory trade-off with 1/16th the memory, 2.88× the time**
 
@@ -35,7 +40,7 @@ Overall, this time-memory trade-off attack is quite attractive: it requires litt
 
 There is no easy and cheap way to detect the attack. The only viable fix that I see is to use Argon2 with 1 lane instead of 4. This forces the reference set R of blocks to change from block to block, so a given block X[i] will generate a block X[i+1] that varies depending on the exact value of the index i.
 
-## Submission by mbevand
+## Verified submission by mbevand
 
 **Argon2 Segment Sharing**
 
@@ -52,10 +57,6 @@ One pragmatic fix for MTP is to simply allow, even encourage, the use of this me
 However a cleaner fix is to use Argon2 with 1 lane instead of 4. This would also fix the more serious attack 4.
 
 One might think that an alternative fix would be to require provers to include the first 2 blocks of each lane (and their openings) in the proof, and to require verifiers to ensure that these blocks are unique. However fundamentally MTP allows some inconsistent blocks, so the prover could supply 8 unique blocks, and break the consistency of Argon2 by sharing the same remaining blocks amongst lanes.
-
-# **MTP Audit Bounty (10,000 USD)**
-
-For verified MTP Audit Bounty submissions
 
 # **MTP Implementation Bounty (2,500 USD)**
 
