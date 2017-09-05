@@ -22,6 +22,7 @@ GUI
     ./autogen.sh
     ./configure
     make
+    cd src/qt
     ./zcoin-qt
 
 With some installations of Ubuntu, there appears to be a bug with Unity that results in missing application menus as documented [here](https://bugs.launchpad.net/ubuntu/+source/bamf/+bug/1532226). This can be resolved for the current session by waiting for the wallet to load, and once it is loaded, open up a terminal window and type this:
