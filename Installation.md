@@ -42,6 +42,7 @@ Daemon
     ./autogen.sh
     ./configure
     make
+    cd src
     ./zcoind
 
 Make sure to set your rpcuser and password in ~/.zcoin/zcoin.conf
