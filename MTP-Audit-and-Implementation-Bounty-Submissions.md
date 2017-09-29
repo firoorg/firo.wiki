@@ -4,8 +4,9 @@ Further details on this bounty can be found on our [blog post](https://zcoin.io/
 
 # **Submissions under Verification/Classification**
 
-None currently
-
+Verifying Fabien Coelho and Doubloon Skunworks joint submission: 
+Evaluation of the MTP-Argon2 PoW Scheme
+Submitted on 28 September 2017.
 
 # **MTP Audit Bounty (10,000 USD)**
 
