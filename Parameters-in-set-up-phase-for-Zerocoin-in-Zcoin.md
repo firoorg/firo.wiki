@@ -33,4 +33,4 @@ The generation took place on a Compaq laptop PC with no network connection of an
 * The moduli were extracted from the DER files and converted to decimal for posting on the Web page.
 * The laptop's hard drive was destroyed.
 
-It is in Zcoin's roadmap to explore implementing a trustless setup for Zerocoin in the next 6-12 months from the time of writing.
+It is in Zcoin's roadmap to explore implementing a trustless setup for Zerocoin through the Sigma protocol. https://zcoin.io/zcoin-moving-beyond-trusted-setup-in-zerocoin/
