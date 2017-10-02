@@ -61,7 +61,7 @@ Submitted on 28 September 2017.
 
 # **MTP Implementation Bounty (2,500 USD)**
 
-Bounty paid to Marc Bevand: https://blockchain.info/tx/1fa33b6e2cf801e45dc37f1a0ac092229b0f8d37f43051d45b9dfd12a578e5df
+2500 USD in BTC Bounty paid to Marc Bevand https://blockchain.info/tx/1fa33b6e2cf801e45dc37f1a0ac092229b0f8d37f43051d45b9dfd12a578e5df
 
 ## Submission 1 by mbevand with fix (Accepted)
 > https://github.com/zcoinofficial/zcoin/blob/dfb9a0b57ebcc706ae0278b5698792a02d1b66f6/src/mtp.cpp#L609
