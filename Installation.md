@@ -41,7 +41,6 @@ Daemon
     sudo apt-get install libqrencode-dev
     git clone https://github.com/zcoinofficial/zcoin.git
     cd zcoin
-    git checkout core_upgrade
     ./autogen.sh
     ./configure
     make
