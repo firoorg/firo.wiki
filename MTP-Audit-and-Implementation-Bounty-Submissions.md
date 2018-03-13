@@ -2,6 +2,8 @@ This Wiki is to publish the submissions to the MTP Audit and Implementation Boun
 
 Further details on this bounty can be found on our [blog post](https://zcoin.io/mtp-audit-and-implementation-bounty/)
 
+The bounty was concluded which led to the publication of [MTPv1.2](https://arxiv.org/pdf/1606.03588.pdf) on January 2018.
+
 # **Submissions under Verification/Classification**
 
 Verifying Fabien Coelho and Doubloon Skunworks joint submission: 
