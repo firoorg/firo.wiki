@@ -9,6 +9,14 @@ An operational Znode will look something like this:
   "status": "Znode successfully started"
 }
 ```
+During startup, it will look like this for a while:
+```
+{
+  "vin": "CTxIn(COutPoint(0000000000000000000000000000000000000000000000000000000000000000, 4394866294), coinbase )",
+  "service": "[::]:0",
+  "status": "Node just started, not yet activated"
+}
+```
 
 ***
 
