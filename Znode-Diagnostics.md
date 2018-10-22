@@ -1,7 +1,7 @@
 ## Verify your Znode is working correctly
 The main command to check your Znode's status is `zcoin-cli znode status`
 An operational Znode will look something like this:
-```
+```json
 {
   "vin": "CTxIn(COutPoint(<yourTIXD>, <yourTXIndex>), scriptSig=)",
   "service": "<yourIP>:8168",
@@ -10,7 +10,7 @@ An operational Znode will look something like this:
 }
 ```
 During startup, it will look like this for a while:
-```
+```json
 {
   "vin": "CTxIn(COutPoint(0000000000000000000000000000000000000000000000000000000000000000, 4394866294), coinbase )",
   "service": "[::]:0",
@@ -21,7 +21,7 @@ During startup, it will look like this for a while:
 ***
 
 `zcoin-cli getinfo` is another option. It provides different details
-```
+```json
 {
   "version": 130609,
   "protocolversion": 90025,
@@ -59,7 +59,7 @@ We increase `protocolversion` with some major upgrades. You might see a discrepa
 
 To get more insights into the syncing process, use `zcoin-cli znsync status`
 A synced Znode's output of this command looks something like this:
-```
+```json
 {
   "AssetID": 999,
   "AssetName": "ZNODE_SYNC_FINISHED",
@@ -78,7 +78,7 @@ A synced Znode's output of this command looks something like this:
 
 If your Znode is
 * successfully started (as per `zcoin-cli znode status`)
-* in sync (as per `zcoin znsync status)
+* in sync (as per `zcoin znsync status`)
 * and shows `ENABLED` status in your wallet
 you're all good!
 
