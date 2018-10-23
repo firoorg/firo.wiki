@@ -72,7 +72,19 @@ A synced Znode's output of this command looks something like this:
 }
 ```
 
-`AssetName` is the status. `ZNODE_SYNC_FINISHED` occurs when all boolean values below are `true` except for `IsFailed` (makes sense, right?). As long as `IsWinnersListSynced` is `false`, the status/`AssetName` will be `ZNODE_SYNC_MNW`. MNW stands for "masternode winners" and indicates that the list of Znode winners isn't yet synced. This sync occurs after the blockchain sync so you just have to wait for it to finish.
+`AssetName` is the status. `ZNODE_SYNC_FINISHED` occurs when all boolean values below are `true` except for `IsFailed` (makes sense, right?). As long as `IsWinnersListSynced` is `false`, the status/`AssetName` will be `ZNODE_SYNC_MNW`. MNW stands for "masternode winners" and indicates that the list of Znode winners isn't yet synced. This sync occurs after the blockchain sync so you just have to wait for it to finish. The corresponding status looks like this:
+```json
+{
+  "AssetID": 3,
+  "AssetName": "ZNODE_SYNC_MNW",
+  "Attempt": 8,
+  "IsBlockchainSynced": true,
+  "IsZnodeListSynced": true,
+  "IsWinnersListSynced": false,
+  "IsSynced": false,
+  "IsFailed": false
+}
+```
 
 ***
 
