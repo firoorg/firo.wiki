@@ -1,8 +1,8 @@
 This wiki page documents all the additional supply in Zcoin created from Zerocoin forgeries:
 
-There is a total of 446,667 additional Zcoins created (~2% of total supply). Do note that some blocks had Znode payments excluded or had miners burning their fees and therefore the Znode reward / fees were effectively burnt. The total of this burn is 4,203.6702221 coins.
+There is a total of 446,667 additional Zcoins created (~2% of total supply). Do note that some blocks had Znode payments excluded or had miners burning their fees and therefore the Znode reward / fees were effectively burnt. The total of this burn is 4,178.6702221 coins.
 
-Therefore there is an additional 442,463.329779 XZC in circulation than theoretical.
+Therefore there is an additional 442,488.329779 XZC in circulation than theoretical.
 
 Our total supply number has been adjusted from 21 million to 21.4 million in light of this. The remaining coins will be taken from the tail-end distribution.
 
