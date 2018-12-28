@@ -4,7 +4,7 @@ There is a total of 446,667 additional Zcoins created (~2% of total supply). Do 
 
 Therefore there is an additional 442,488.329779 XZC in circulation than theoretical.
 
-Our total supply number has been adjusted from 21 million to 21.4 million in light of this. The remaining coins will be taken from the tail-end distribution.
+Our total supply number has been adjusted from 21 million to 21.4 million in light of this. The remaining coins (~42,488 coins) will be taken from the tail-end distribution.
 
 All forged coins are honored and form part of supply. Due to the private nature of Zerocoin transactions, it is impossible to blacklist transactions and those that weren't Zerocoined have been liquidated on exchanges.
 
