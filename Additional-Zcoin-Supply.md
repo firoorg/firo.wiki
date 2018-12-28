@@ -13,10 +13,10 @@ https://zcoin.io/zcoins-zerocoin-bug-explained-in-detail/
 
 Other Zerocoin incidents happened as follows:
 
-October 10, 2017 - November 13, 2017  - 18,171 coins
+October 10, 2017 - November 13, 2017  - 18,171 coins (Fixed in v0.13.3.2)
 
-March 8, 2018 - March 12, 2018 (Zerocoin serial flaw during Zerocoin recode) - 14,646 coins
+March 8, 2018 - March 12, 2018 (Zerocoin serial flaw during Zerocoin recode) - 14,646 coins (Fixed in v.0.13.5.7)
 
-December 18, 2018 (Multi Input Spend flaw)- 10,800 coins
+December 18, 2018 (Multi Input Spend flaw)- 10,800 coins (Fixed in v.0.13.7.6)
 
 Live circulating supply numbers are available [here](https://explorer.zcoin.io/api/zerocoin/getrealsupply).
