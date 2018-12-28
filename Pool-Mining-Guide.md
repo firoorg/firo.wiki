@@ -1,3 +1,3 @@
-#Mining Zcoin on Lyra2z
+#Mining Zcoin on MTP
 
-Please refer to our [Zcoin mining guide](https://zcoin.io/language/en/guide-on-how-to-mine-zcoin-xzc/)!
+Please refer to our [Zcoin mining guide](https://zcoin.io/guide-on-how-to-mine-zcoin-xzc/)!
