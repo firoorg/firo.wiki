@@ -1,12 +1,12 @@
-Currency code: XZC
+Currency Code: XZC
 
-Currency name: Zcoin
+Currency Name: Zcoin
 
-Block time: 10 mins
+Block Time: 5 mins
 
-Proof-of-Work algorithm: Lyra2z: Blake256 first round and Lyra2 (timecost = 8, r=c=8)
+Proof-of-Work Algorithm: MTP
 
-DNS Seed Nodes: 
+DNS Seed Nodes 
 - amsterdam.zcoin.io
 - australia.zcoin.io
 - frankfurt.zcoin.io
@@ -17,26 +17,30 @@ DNS Seed Nodes:
 - london.zcoin.io
 - singapore.zcoin.io
 
-Default RPC Ports: 
-- Testnet 18888
-- Mainnet 8888
+A current list of seed nodes can be found in [chainparams.cpp](https://github.com/zcoinofficial/zcoin/blob/4fcc47ecef85da295c2cd3a7e293143c1b651eee/src/chainparams.cpp#L199)
 
-Default Ports:
-- Testnet 18168
-- Mainnet 8168
+Default RPC Ports 
+- Testnet: 18888
+- Mainnet: 8888
 
-Explorers: 
-- https://insight.zcoin.io
+Default Ports
+- Testnet: 18168
+- Mainnet: 8168
 
-Exchanges: 
+Explorers 
+- https://explorer.zcoin.io
+
+Exchanges 
 * Binance: https://www.binance.com/en/trade/XZC_BTC
 * Bittrex: https://bittrex.com/Market/Index?MarketName=BTC-XZC
+* Huobi Global: https://www.hbg.com/en-us/exchange/?s=xzc_btc
+* Satang Pro: https://satang.pro/exchange/market/XZC-THB
 * BTC38: http://www.btc38.com/trade_en.html?mk_type=btc&btc38_trade_coin_name=xzc
 * Nova Exchange: https://novaexchange.com/market/BTC_XZC/
 * Cryptopia: https://www.cryptopia.co.nz/Exchange?market=XZC_BTC
 * Bitsquare: https://market.bitsquare.io/?market=xzc_btc
 * Tradesatoshi: https://tradesatoshi.com/Exchange?market=XZC_BTC
 
-Contact Info: 
+Contact Info
 - poramin@zcoin.io
 - reuben@zcoin.io
