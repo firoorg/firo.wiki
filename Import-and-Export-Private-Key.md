@@ -1,3 +1,5 @@
+**Note: As `dumpwallet` and `dumpprivkey` have been used by scammers, we have introduced a safety net to these commands. Please refer to the relevant [Pull Request](https://github.com/zcoinofficial/zcoin/pull/291).**
+
 You can export the private key that belongs to a specific address in wallet with the command `dumpprivkey` followed by the target address.
 
 ![Export private key](http://i.imgur.com/5VdgGmM.png)
