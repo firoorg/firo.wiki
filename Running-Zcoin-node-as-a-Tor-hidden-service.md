@@ -15,7 +15,7 @@ You can install it with the following commands:
     apt-get update
     apt-get install tor deb.torproject.org-keyring
 
-**Configure TOR**
+**Configure Tor**
 
 username@host:~$ sudo nano /usr/share/tor/tor-service-defaults-torrc
 
@@ -25,7 +25,7 @@ username@host:~$ sudo nano /usr/share/tor/tor-service-defaults-torrc
 
 Make sure these are all in the file. Mine was missing the ControlPort
 
-**Restart TOR:**
+**Restart Tor:**
 
     sudo /etc/init.d/tor restart
 
