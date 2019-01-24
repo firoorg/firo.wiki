@@ -34,16 +34,11 @@
 **Circulating supply:** [click here](https://insight.zcoin.io/richlist)
 
 **Block reward:** 25 XZC
-
-**Miners:** 14 XZC
-
-**Znodes:** 7.5 XZC
-
-**Team & Bounty wallet:** 1.5 XZC
-
-**Seed Investors:** 1.5 XZC
-
-**Founder’s reward:** 0.5 XZC
+* **Miners:** 14 XZC
+* **Znodes:** 7.5 XZC
+* **Team & bounty wallet:** 1.5 XZC
+* **Seed investors:** 1.5 XZC
+* **Founder’s reward:** 0.5 XZC
 
 **Reward halving:** Every 4 years (next: September 2020)
 
