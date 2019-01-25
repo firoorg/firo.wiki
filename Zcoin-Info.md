@@ -40,7 +40,7 @@
 * **Seed investors:** 1.5 XZC
 * **Founder’s reward:** 0.5 XZC
 
-**Reward halving:** Every 4 years (next: September 2020)
+**Reward halving:** Every 4 years (roughly in September 2020, at block no. 305,000)
 
 Cessation of founders rewards in September 2020
 
