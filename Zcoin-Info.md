@@ -15,7 +15,7 @@
 
 **Anonymity set size:** ~10,000
 
-**Trusted setup:** Yes (based on RSA2048 factoring challenge)
+**Trusted setup:** Yes (based on RSA2048 factoring challenge, soon to be removed with Sigma Protocol)
 
 **Proof size:** ~25 kB
 
