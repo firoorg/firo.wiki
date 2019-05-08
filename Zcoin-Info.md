@@ -11,17 +11,17 @@
 **Avg. Block Time:** 5 minutes (288 blocks/day)
 
 # Privacy
-**Protocol:** Zerocoin (to be replaced with [Lelantus](https://lelantus.io))
+**Protocol:** Sigma (to be replaced with [Lelantus](https://lelantus.io))
 
-**Anonymity set size:** ~10,000
+**Anonymity set size:** ~15,000
 
-**Trusted setup:** Yes (based on RSA2048 factoring challenge, soon to be removed with Sigma Protocol)
+**Trusted setup:** No
 
-**Proof size:** ~25 kB
+**Proof size:** ~1.1 kB
 
-**Proof time:** 2-10 ms
+**Proof time:** ~1,200 ms
 
-**Verification time:** ~200 ms
+**Verification time:** ~236 ms
 
 ## Network-Level Privacy
 * [Dandelion](http://zcoin.io/plus-plus-privacy-zcoin-integrates-dandelion/)
