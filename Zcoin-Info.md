@@ -19,9 +19,9 @@
 
 **Proof size:** ~1.1 kB
 
-**Proof time:** ~1,200 ms
+**Proof time:** up to ~1,200 ms
 
-**Verification time:** ~236 ms
+**Verification time:** up to ~230 ms
 
 ## Network-Level Privacy
 * [Dandelion](http://zcoin.io/plus-plus-privacy-zcoin-integrates-dandelion/)
