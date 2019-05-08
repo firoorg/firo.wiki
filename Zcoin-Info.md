@@ -19,7 +19,7 @@
 
 **Proof size:** ~1.1 kB
 
-**Proof time:** up to ~1,200 ms
+**Proof time:** up to ~1.2 s
 
 **Verification time:** up to ~230 ms
 
