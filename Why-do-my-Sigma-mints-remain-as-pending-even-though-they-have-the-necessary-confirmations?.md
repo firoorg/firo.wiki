@@ -1,4 +1,4 @@
-There is a bug on those with wallets that upgraded to 13.8.1 and then 13.8.2 where Sigma mints appear as pending having more than 6 confirmations.
+There is a bug on those with wallets that upgraded to 13.8.1 and then 13.8.2 where Sigma mints appear as pending despite having more than 6 confirmations.
 
 This is due to an incorrect index being generated for mint pool database functions. This is fixed in release 13.8.3.
 
