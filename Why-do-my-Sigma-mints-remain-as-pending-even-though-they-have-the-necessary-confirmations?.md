@@ -6,4 +6,4 @@ To fix a wallet that is experiencing this bug:
 1. Open up your wallet and go to `Help > Debug Window > Console`
 2. Unlock your wallet by typing `walletpassphrase YOURPASSWORD 60`
 3. Type `regeneratemintpool`. If there is a database error, it will show `Mintpool issue corrected. Please shutdown zcoin and restart with -reindex flag.` Shutdown Zcoin.
-4. Restart Zcoin with reindex flag such as `zcoin-qt.exe -reindex` in command line or console and wait for it to complete reindex. Mints should be marked as available now.
+4. Restart Zcoin with zapwalletmints flag such as `zcoin-qt.exe -zapwalletmints` in command line or console and wait for it to complete reindex. Mints should be marked as available now.
