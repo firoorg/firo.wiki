@@ -22,7 +22,7 @@ and copy the resulting hash. Documentation about fixed and managed token creatio
 |`2`  |hard disabled       |
 |`3`  |hard enabled        |
 
-"hard" here means "irreversibly" so if you hard-disable Sigma, you will not be able to activate it at some later point in time.
+"hard" here means "irreversibly" so if you hard-disable Sigma, you will not be able to activate it at some later point in time. Note: changing Sigma activation status is currently not implemented, so choose wisely!
 
 6. To see your token among the list of all tokens, call `zcoin-cli exodus_listproperties`. You need to wait for at least one network confirmation before being able to see it there
 
