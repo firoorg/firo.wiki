@@ -1,7 +1,7 @@
-Before you start: Creating a token on mainnet incurs a fee of 10 XZC. If you want to test Exodus, feel free to use the test ecosystem on mainnet or create your token on testnet. You can get on testnet by adding `testnet=1` to your `zcoin.conf` file or launching `zcoin-qt` with the `--testnet` flag. To get testnet coins, use our [faucet](https://testexplorer.zcoin.io/faucet). 
+Before you start: Creating a token on mainnet incurs a fee of 10 XZC. If you want to test Exodus, feel free to use the test ecosystem on mainnet or create your token on testnet. You can get on testnet by adding `testnet=1` to your `zcoin.conf` file or launching `zcoin-qt` with the `-testnet` flag. To get testnet coins, use our [faucet](https://testexplorer.zcoin.io/faucet). 
 
-1. Build Zcoin Core using the instructions provided in [Readme.md](https://github.com/zcoinofficial/zcoin/blob/master/README.md) but add `—enable-exodus` to `/.configure`. As of now, Exodus is not enabled in any release versions so you need to build Zcoin Core from source using the above configure flag if you want to use Exodus.
-2. Edit your `~/.zcoin/zcoin.conf` file to include the line `exodus=1`. Create this file if it doesn’t exist.
+1. Exodus is part of our release builds. If you are, however, building Zcoin Core yourself (as described in [Readme.md](https://github.com/zcoinofficial/zcoin/blob/master/README.md)), you need to add `—enable-exodus` to `/.configure` for Exodus to be built. 
+2. Edit your `~/.zcoin/zcoin.conf` file to include the line `exodus=1`. Create this file if it doesn’t exist. Optionally you can launch `zcoind` or `zcoin-qt` with the `-exodus` flag to achieve the same outcome.
 3. Get a new address and give it a friendly name like so `zcoin-cli getnewaddress “MyToken”`. Then fund the generated address with at least 10 XZC and some dust. These funds will be used for the 10 XZC creation fee and future transaction fees of your token.
 4. `zcoin-cli listaccounts` should now show a balance similar to this 
 ```
