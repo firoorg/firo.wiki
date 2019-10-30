@@ -13,7 +13,7 @@ Before you start: Creating a token on mainnet incurs a fee of 10 XZC. If you wan
 
 ```zcoin-cli exodus_sendissuancefixed TYm2n5KeSNqj8XxNW7HYsH7iGhHn5qwix4 1 2 0 "" "" documentation_token "" "A token created while writing this documentation" 1000 1```
 
-and copy the resulting hash. Documentation about fixed and managed token creation parameters can be found in the online help for the `exodus_sendissuancefixed` and `exodus_sendissuancemanaged` respectively or [here for fixed](https://github.com/OmniLayer/omnicore/blob/master/src/omnicore/doc/rpc-api.md#omni_sendissuancefixed) and [here for managed](https://github.com/OmniLayer/omnicore/blob/master/src/omnicore/doc/rpc-api.md#omni_sendissuancemanaged). Note that we deviate from the Omni documentation in one aspect: Sigma. This is configured in the last command line argument (final `1` in the example). The parameters are as follows:
+Documentation about fixed and managed token creation parameters can be found in the online help for the `exodus_sendissuancefixed` and `exodus_sendissuancemanaged` respectively or [here for fixed](https://github.com/OmniLayer/omnicore/blob/master/src/omnicore/doc/rpc-api.md#omni_sendissuancefixed) and [here for managed](https://github.com/OmniLayer/omnicore/blob/master/src/omnicore/doc/rpc-api.md#omni_sendissuancemanaged). Note that we deviate from the Omni documentation in one aspect: Sigma. This is configured in the last command line argument (final `1` in the example). The parameters are as follows:
 
 |Value|Key                 |
 |-----|--------------------|
