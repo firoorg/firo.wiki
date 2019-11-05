@@ -9,7 +9,7 @@ Before you start: Creating a token on mainnet incurs a fee of 10 XZC. If you wan
 	“MyToken”: 11.00000000,
 }
 ```
-5. Decide if you want a fixed-supply token or if you want to be able to later manage the supply of your token. Here's an example command line for a fixed issuance token:
+5. Unlock your wallet if encrypted (using the `walletpassphrase` command) and decide whether you want a fixed-supply token or if you want to be able to later manage the supply of your token. Here's an example command line for a fixed issuance token:
 
 ```zcoin-cli exodus_sendissuancefixed TYm2n5KeSNqj8XxNW7HYsH7iGhHn5qwix4 1 2 0 "" "" documentation_token "" "A token created while writing this documentation" 1000 1```
 
