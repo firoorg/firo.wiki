@@ -1,5 +1,5 @@
 ## Verify your Znode is working correctly
-The main command to check your Znode's status is `zcoin-cli znode status`
+The main command to check your Znode's status is `./zcoin-cli znode status`
 An operational Znode will look something like this:
 ```json
 {
@@ -20,7 +20,7 @@ During startup, it will look like this for a while:
 
 ***
 
-`zcoin-cli getinfo` is another option. It provides different details
+`./zcoin-cli getinfo` is another option. It provides different details
 ```json
 {
   "version": 130609,
