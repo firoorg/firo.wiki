@@ -51,4 +51,7 @@ The steps to resolve this issue is as follows:
 
 5. Delete `zncache.dat` and `znpayments.dat` that are located in the Zcoin home directory.
 
+        rm -v ~/.zcoin/zncache.dat
+        rm -v ~/.zcoin/znpayments.dat
+
 6. Start `zcoind` again. The blockchain should start syncing again. When it is completed, you can Start Alias your Znode from the local wallet.
