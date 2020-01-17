@@ -1,8 +1,8 @@
 ## Local wallet/Znode stuck on block 220754
 
-If you missed the mandatory upgrade to v0.13.8.9 and your wallet or node(s) are stuck on block **220754**, you will need to unstuck them. Please **upgrade to v0.13.8.9 first** before continuing with this guide.
+If you missed the mandatory upgrade and your wallet or node(s) are stuck on block **220754**, you will need to unstuck them. Please **upgrade to v0.13.8.10 first** before continuing with this guide.
 
-[Download v0.13.8.9 here.](https://github.com/zcoinofficial/zcoin/releases/tag/v0.13.8.9)
+[Download latest Zcoin release](https://github.com/zcoinofficial/zcoin/releases)
 
 **zcoin-qt**
 
@@ -27,9 +27,9 @@ Close zcoin-qt or zcoind and delete `zncache.dat` and `znpayments.dat` that are 
 
 Start Zcoin again. The blocks should be syncing after some time.
 
-## Znode keeps going to EXPIRED/NEW_START_REQUIRED after updating to v0.13.8.9
+## Znode keeps going to EXPIRED/NEW_START_REQUIRED after updating
 
-With almost half the number of Znodes going down due to the required hard fork for the mandatory upgrade, there are reports of Znodes getting stucks on blocks other than 220754. This problem is expected to continue until the majority of Znodes have upgraded to v0.13.8.9.
+With almost half the number of Znodes going down due to the required hard fork for the mandatory upgrade, there are reports of Znodes getting stucks on blocks other than 220754. This problem is expected to continue until the majority of Znodes have upgraded to v0.13.8.9 and above.
 
 The steps to resolve this issue is as follows:
 
