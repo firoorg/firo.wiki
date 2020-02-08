@@ -1,0 +1,44 @@
+Install monit if not installed:
+ sudo apt install monit
+
+Edit monit control file:
+ sudo nano /etc/monit/monitrc
+
+Remove '''#''' from the front part of the following lines:
+<pre>
+  set httpd port 2812 and
+      use address localhost  # only accept connection from localhost
+      allow localhost        # allow localhost to connect to the server and
+      allow admin:monit      # require user 'admin' with password 'monit'
+</pre> 
+
+Scroll to the end of the file and add '''#''' in front of this line:
+ #include /etc/monit/conf-enabled/*
+
+Create a monit control file for zcoind.
+ sudo nano /etc/monit/conf.d/zcoind
+
+Copy and paste the following into the editor. Make sure to modify the paths to suit your installation. Once done, '''Ctrl+X''' to save and exit.
+<pre>
+check process zcoind matching "zcoind"
+        start program = "/home/username/zcoin-0.13.8/bin/zcoind -datadir=/home/username/.zcoin/"
+                as uid username and gid username
+        stop program = "/home/user/zcoin-0.13.8/bin/zcoin-cli stop"
+                as uid username and gid username
+        if failed host 127.0.0.1 port 8168 type TCP for 2 cycles then restart
+</pre>
+
+Reload monit for changes to take effect.
+ sudo monit reload
+
+Check if the control file is okay with
+ sudo monit -t
+
+Start zcoind with monit
+ sudo monit start zcoind
+
+Check monitoring status
+ sudo monit status
+
+To stop zcoind with monit
+ sudo monit stop zcoind
