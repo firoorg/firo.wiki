@@ -1,1 +1,1 @@
-Welcome to the zcoin wiki!
+Welcome to the Zcoin wiki!
