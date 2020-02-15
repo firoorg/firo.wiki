@@ -1,0 +1,13 @@
+Welcome to the Zcoin wiki!
+
+== Technical and Troubleshooting ==
+
+[[Stuck on block 220754 after upgrading to v0.13.8.9 and above]]
+
+[[Why do my Sigma mints remain as pending even though they have the necessary confirmations?]]
+
+[[Znode Diagnostics]]
+
+[[Configuring Znode with monit]]
+
+[[Configuring logrotate for Zcoin's debug.log]]
