@@ -27,7 +27,7 @@ Close zcoin-qt or zcoind and delete `zncache.dat` and `znpayments.dat` that are 
 
 Start Zcoin again. The blocks should be syncing after some time.
 
-## Znode keeps going to EXPIRED/NEW_START_REQUIRED after updating
+## Znode stuck on a block/keeps going to EXPIRED/NEW_START_REQUIRED after updating
 
 With almost half the number of Znodes going down due to the required hard fork for the mandatory upgrade, there are reports of Znodes getting stucks on blocks other than 220754. This problem is expected to continue until the majority of Znodes have upgraded to v0.13.8.9 and above.
 
