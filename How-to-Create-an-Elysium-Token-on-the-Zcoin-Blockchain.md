@@ -28,5 +28,5 @@ Documentation about fixed and managed token creation parameters can be found in 
 
 7. To get more details, take note of the `propertyid` and use it as an argument to `zcoin-cli elysium_getproperty <id>`
 
-8. To send tokens, use the `exodus_send` call like so: `zcoin-cli elysium_send <youraddress> <destinationaddress> <propertyid> <value>`
+8. To send tokens, use the `elysium_send` call like so: `zcoin-cli elysium_send <youraddress> <destinationaddress> <propertyid> <value>`
 
