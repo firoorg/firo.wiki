@@ -1,10 +1,8 @@
-## **This guide is a work in progress and will be finalized shortly before release.**
-
 Zcoin version Zcoin version 14 introduces Deterministic Znodes.
 
 ## Preparing for migration
 
-Legacy Znodes can be registered as Evo Znodes with this command:
+Legacy Znodes can be registered as Deterministic Znodes with this command:
 
 `protx register "collateralHash" collateralIndex "ipAndPort" "ownerAddress" "operatorPubKey" "votingAddress" "operatorReward" "payoutAddress" "feeSourceAddress"`
 
@@ -69,7 +67,7 @@ The Zcoin address to use for Znode reward payments. It can be your own address o
 
 ## Registering your Znode
 
-To migrate your Znode to the Evo Znode system, use the following command:
+To migrate your Znode to the Deterministic Znode system, use the following command:
 
 `protx register "collateralHash" collateralIndex "ipAndPort" "ownerAddress" "operatorPubKey" "votingAddress" "operatorReward" "payoutAddress" "feeSourceAddress"`
 
