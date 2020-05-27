@@ -1,3 +1,5 @@
+## **This guide is a work in progress and will be finalized shortly before release.**
+
 Zcoin version Zcoin version 14 introduces Deterministic Znodes.
 
 ## Preparing for migration
