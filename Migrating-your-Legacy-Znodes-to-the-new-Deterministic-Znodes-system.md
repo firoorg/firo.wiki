@@ -1,6 +1,6 @@
 ## **This guide is a work in progress and will be finalised shortly before release.**
 
-Zcoin version Zcoin v.14.0.0. introduces Deterministic Znodes.
+Zcoin v.14.0.0. introduces Deterministic Znodes.
 
 ## Preparing for migration
 
