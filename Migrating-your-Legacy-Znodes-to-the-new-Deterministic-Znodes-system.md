@@ -12,7 +12,7 @@ Legacy Znodes can be registered as Deterministic Znodes with this command:
 
 An example of how this would look like is as follows:
 
-`protx register "4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0" "0" "207.148.122.12:8168" "TRVDAxJwaZYFfmti4aTeKCByz1jbMq8Jy4" "995b3e1e2a65ce960a8cc7d305c5914b7f60e888c338c1f3317efbdcac58e82ecc110315ce03f49d9d387ff35c2796ad" "" "0" "TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw" ""`
+```protx register "4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0" "0" "207.148.122.12:8168" "TRVDAxJwaZYFfmti4aTeKCByz1jbMq8Jy4" "995b3e1e2a65ce960a8cc7d305c5914b7f60e888c338c1f3317efbdcac58e82ecc110315ce03f49d9d387ff35c2796ad" "" "0" "TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw" ""```
 
 This looks extremely complicated but don't worry! The guide will explain each field below.
 
@@ -38,7 +38,7 @@ So we have a Znode labelled **Legacy01** that we want to migrate. In the example
 
 `ipAndPort`: 207.148.122.12:8168
 
-Get all this information for each Znode entry you have.
+**Get all this information for each Znode entry you have.**
 
 ### Step 2: Generate new unused addresses to serve as `ownerAddress` for each Znode
 
@@ -46,13 +46,13 @@ Get all this information for each Znode entry you have.
 
 You will need a new, unused address for every Znode you have. You must own this address. 
 
-For example, if you have five Znodes, you need five new ownerAddress. These addresses must not contain any coins nor are they to be used for any other purpose.
+For example: if you have five Znodes, you need five new ownerAddress. These addresses must not contain any coins nor are they to be used for any other purpose.
 
 To generate a new address, you can go to Help>Debug window>Console and type `getnewaddress` or you can go to File>Receiving Addresses and click on New. Repeat this until you have a new address for every Znode you have.
 
 Your `ownerAddress` will also be used for the `votingAddress` field. They will always be the same.
 
-We do not recommend using these addresses for anything else. Do not reuse this address as your `payoutAddress`.
+**We do not recommend using these addresses for anything else. Do not use this address as your `payoutAddress`.**
 
 ### Step 3: Specify an address to be used for fees for the protx transaction
 
@@ -62,7 +62,11 @@ You will need an address with funds in it to pay the transaction fee for the Pro
 
 If this is not specified, it default to using the payout address. If the payout address does not have sufficient balance to pay the transaction fee, you will be unable to register your Znode.
 
-Make sure your wallet has enough zcoin to pay for the transaction and then go to Help>Debug window>Console and type the following command `listaddressbalances 0.01`. This command will list all the addresses that have a balance more than 0.01 XZC.
+Make sure your wallet has enough zcoin to pay for the transaction and then go to Help>Debug window>Console and type the following command:
+
+`listaddressbalances 0.01`
+
+This command will list all the addresses that have a balance more than 0.01 XZC.
 
 From that list, pick one to be used as your `feeSourceAddress`.
 
@@ -95,7 +99,7 @@ The string after `public` will be your `operatorPubKey`. The string after `secre
 
 You will use the `operatorPubKey` in your protx registration transaction.
 
-The secret or `operatorKey` is used in Znode's zcoin.conf file on your VPS. You will do this by logging into your VPS, opening zcoin.conf with your text editor and inserting a new line with `znodeblskey=operatorKey`. For example, `znodeblskey=3235bae58e1b46653ee6fd457018c3756797b3b2b5306734873b4a39d9cb8a5f`.
+The secret or `operatorKey` is used in Znode's zcoin.conf file on your VPS. You will do this by logging into your VPS, opening zcoin.conf with your text editor and inserting a new line with `znodeblskey=operatorKey`. For example, `znodeblskey=3235bae58e1b46653ee6fd457018c3756797b3b2b5306734873b4a39d9cb8a5f`
 
 During the transition period, do not delete the `znodeprivkey` line in the zcoin.conf on your VPS. A future update will take care of it.
 
