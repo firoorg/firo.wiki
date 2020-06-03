@@ -1,6 +1,6 @@
 Zcoin v.14.0.0. introduces Deterministic Znodes.
 
-You will only be able to use this guide after 278300 (Approximately June 22 2020, 12:00 UTC) whereby Znode pro-tx registrations are accepted.
+**You will only be able to use this guide after 278300 (Approximately June 22 2020, 12:00 UTC) whereby Znode pro-tx registrations are accepted.**
 
 This guide is to help those migrating their existing Znodes to the new deterministic Znodes. Unlike the previous Znode system, you will not need to 'start' your Znode. All you need to do is to register your Znode on the Zcoin blockchain via a special transaction called a Provider Registration Transaction (protx).
 
