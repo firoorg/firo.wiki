@@ -8,11 +8,11 @@ This guide is to help those migrating their existing Znodes to the new determini
 
 Legacy Znodes can be registered as Deterministic Znodes with this command:
 
-`protx register "collateralHash" collateralIndex "ipAndPort" "ownerAddress" "operatorPubKey" "votingAddress" "operatorReward" "payoutAddress" "feeSourceAddress"`
+`protx register collateralHash collateralIndex ipAndPort ownerAddress operatorPubKey votingAddress operatorReward payoutAddress feeSourceAddress`
 
 An example of how this would look like is as follows:
 
-```protx register "4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0" "0" "207.148.122.12:8168" "TRVDAxJwaZYFfmti4aTeKCByz1jbMq8Jy4" "995b3e1e2a65ce960a8cc7d305c5914b7f60e888c338c1f3317efbdcac58e82ecc110315ce03f49d9d387ff35c2796ad" "" "0" "TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw" ```
+```protx register 4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0 0 207.148.122.12:8168 TRVDAxJwaZYFfmti4aTeKCByz1jbMq8Jy4 995b3e1e2a65ce960a8cc7d305c5914b7f60e888c338c1f3317efbdcac58e82ecc110315ce03f49d9d387ff35c2796ad "" 0 TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw ```
 
 This looks extremely complicated but don't worry! The guide will explain each field below.
 
@@ -24,13 +24,13 @@ This looks extremely complicated but don't worry! The guide will explain each fi
 
 `collateralIndex`: The index of the 1000 XZC within that txid (typically 0 or 1)
 
-`ipAndPort`: The IP address and port of your VPS hosting your Znode. (for e.g. 95.210.72.33:8168)
+`ipAndPort`: The IP address and port of your VPS hosting your Znode. (e.g. 95.210.72.33:8168)
 
 If you have any existing Znodes, these information can be obtained from your `znode.conf`. Let's take a look at an example entry in `znode.conf`
 
 `Legacy01 207.148.122.12:8168 7EDVXuXszTFLiUif538HhDVvpxhw7gYkGH1w2fkXgCXUW158Wiz 4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0 0`
 
-So we have a Znode labelled **Legacy01** that we want to migrate. In the example above,
+We have a Znode labelled **Legacy01** that we want to migrate. In the example above,
 
 `collateralHash`: 4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0
 
@@ -46,9 +46,9 @@ So we have a Znode labelled **Legacy01** that we want to migrate. In the example
 
 You will need a new, unused address for every Znode you have. You must own this address. 
 
-For example: if you have five Znodes, you need five new ownerAddress. These addresses must not contain any coins nor are they to be used for any other purpose.
+For example, you will need five new ownerAddress if you have five Znodes. These addresses must not contain any coins nor are they to be used for any other purpose.
 
-To generate a new address, you can go to Help>Debug window>Console and type `getnewaddress` or you can go to File>Receiving Addresses and click on New. Repeat this until you have a new address for every Znode you have.
+To generate a new address, you can go to Help > Debug window > Console and type `getnewaddress`, or you can go to File > Receiving Addresses and click on New. Repeat this until you have a new address for every Znode you have.
 
 Your `ownerAddress` will also be used for the `votingAddress` field. They will always be the same.
 
@@ -62,7 +62,7 @@ You will need an address with funds in it to pay the transaction fee for the Pro
 
 If this is not specified, it default to using the payout address. If the payout address does not have sufficient balance to pay the transaction fee, you will be unable to register your Znode.
 
-Make sure your wallet has enough zcoin to pay for the transaction and then go to Help>Debug window>Console and type the following command:
+Make sure your wallet has enough zcoin to pay for the transaction and then go to Help > Debug window > Console and type the following command:
 
 `listaddressbalances 0.01`
 
@@ -76,13 +76,13 @@ From that list, pick one to be used as your `feeSourceAddress`.
 
 **Fields:`operatorPubKey`, `operatorKey`**
 
-If you are hosting the Znode on your own you will need to generate a BLS secret/public key pair for every Znode you have.
+If you are hosting the Znode on your own, you will need to generate a BLS secret/public key pair for every Znode you have.
 
 These keys will be used to operate your Znode or update information about your Znode (for e.g. if you want to change your VPS). They are roughly equivalent to `znodeprivkey` in the legacy Znode system. These keys do not control your funds but they do control your Znode meaning it can be stopped or the Znode IP changed.
 
 If you are using a Znode hosting provider, you will not need to generate the BLS key pairs. The Znode hosting provider will provide you with their `operatorPubKey` that you will use in your protx registration transaction. You therefore will not need to read any further on this step.
 
-If you are hosting your own Znode you can generate the BLS key pairs by typing the `bls generate` command in the Help>Debug window>Console. 
+If you are hosting your own Znode you can generate the BLS key pairs by typing the `bls generate` command in the Help > Debug window > Console. 
 
 For example:
 
@@ -99,7 +99,11 @@ The string after `public` will be your `operatorPubKey`. The string after `secre
 
 You will use the `operatorPubKey` in your protx registration transaction.
 
-The secret or `operatorKey` is used in Znode's zcoin.conf file on your VPS. You will do this by logging into your VPS, opening zcoin.conf with your text editor and inserting a new line with `znodeblskey=operatorKey`. For example, `znodeblskey=3235bae58e1b46653ee6fd457018c3756797b3b2b5306734873b4a39d9cb8a5f`
+The secret or `operatorKey` is used in Znode's zcoin.conf file on your VPS. You will do this by logging into your VPS, opening zcoin.conf with your text editor and inserting a new line with `znodeblskey=operatorKey`. For example:
+
+```
+znodeblskey=3235bae58e1b46653ee6fd457018c3756797b3b2b5306734873b4a39d9cb8a5f`
+```
 
 During the transition period, do not delete the `znodeprivkey` line in the zcoin.conf on your VPS. A future update will take care of it.
 
@@ -125,11 +129,11 @@ Pick any address in your wallet or make a new one to be used as the `payoutAddre
 
 ## Registering your Znode
 
-Once you have all the details above, you are ready to do your protx registration transaction to register your Znode on the Zcoin blockchain!
+Once you have all the details above, you are ready to do your protx registration transaction to register your Znode on the Zcoin blockchain.
 
 To migrate your Znode to the Deterministic Znode system, use the following command:
 
-`protx register "collateralHash" collateralIndex "ipAndPort" "ownerAddress" "operatorPubKey" "votingAddress" "operatorReward" "payoutAddress" "feeSourceAddress"`
+`protx register collateralHash collateralIndex ipAndPort ownerAddress operatorPubKey votingAddress operatorReward payoutAddress feeSourceAddress`
 
 Some examples are provided below:
 
@@ -169,21 +173,23 @@ protx register "67234c08bfa93b0317df14fa6d3269703bbbf1130382c6929ede2525c0d47f23
 
 ## Common protx commands
 
-Use this command to **register a Znode on the network**. You can leave the IP and port section empty ("") and update it later with the `protx update_service` command. VotingAddress is not used for Znodes so leave it empty (""):
+Arguments in brackets `( )` are optional.
 
 `protx register "collateralHash" collateralIndex "ipAndPort" "ownerAddress" "operatorPubKey" "votingAddress" operatorReward "payoutAddress" "feeSourceAddress"`
 
-Use this command to **update your IP address** or to start a PoSe-banned Znode:
+Use this command to **register a Znode on the network**. You can leave the IP and port section empty ("") and update it later with the `protx update_service` command. VotingAddress is not used for Znodes so leave it empty ("").
 
 `protx update_service "proTxHash" "ipAndPort" "operatorKey" ("operatorPayoutAddress" "feeSourceAddress" )`
 
-Use this command to **update the operator public key or payout address**. VotingAddress is not used for Znodes so leave it empty (""):
+Use this command to **update your IP address** or to start a PoSe-banned Znode.
 
 `protx update_registrar "proTxHash" "operatorPubKey" "votingAddress" "payoutAddress" ( "feeSourceAddress" )`
 
-Use this command to **revoke the operator key for the Znode**. This will set the IP address of the Znode to empty and send the Znode into PoSe-banned state. Znode hosters can use this command to stop providing service to the Znode owner:
+Use this command to **change the payout address** or change Znode hosting provider (`operatorPubKey`). VotingAddress is not used for Znodes so leave it empty (""). This command will send the Znode into PoSe-banned state unless the `operatorPubKey` address remains the same when you are changing the `payoutAddress`.
 
 `protx revoke "proTxHash" "operatorKey" ( reason "feeSourceAddress")`
+
+Use this command to **revoke the operator key for the Znode**. This will set the IP address of the Znode to empty and send the Znode into PoSe-banned state. Znode hosters can use this command to stop providing service to the Znode owner.
 
 ## FAQ
 
