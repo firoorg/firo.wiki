@@ -23,13 +23,15 @@ As the operator, add the secret part of the key into the zcoin.conf on the Znode
 
 Send the public part of the key to the Znode owner. They will need to use it in any protx commands that requires `operatorPubKey`.
 
-## Step 2: Owner performs `protx register` on his local wallet
+## Step 2: Owner performs `protx register` on their local wallet
 
-In this example, the `ipAndPort` is left empty so that the operator can specify it later. This command will **output a protx id.**
+In this example, the `ipAndPort` is left empty so that the operator can specify it later. This command will **output a protx id.** Operators can also provide the IP address to the owner, eliminating the need for step 3.
 
 ```
 protx register 4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0 0 "" TRVDAxJwaZYFfmti4aTeKCByz1jbMq8Jy4 8446344bbad6354b924e32b8432ceab32066c40524d95c52e28c1fe30990661ff72b707626339507a3ec43dc28b4e022 "" 0 TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw
 ```
+
+## Step 3: Operator performs `protx update_service` on their side
 
 The operator can then add the IP address and start the Znode with this command:
 
