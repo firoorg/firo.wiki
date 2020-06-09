@@ -1,13 +1,24 @@
 将旧版Znodes迁移到新的确定性Znodes系统
 
 Zcoin v.14.0.0部署确定性Znodes。
+
 本指南为区块高度278300处（大约2020年6月22日世界标准时间12:00），注册Znode pro-tx后的步骤。
 本指南旨在帮助用户将旧版Znodes迁移到新的确定性Znodes系统。此系统与之前的不同，用户无需“启动”Znode，只需通过称为提供商注册交易（protx）的特殊交易在Zcoin区块链上注册Znode。
-迁移准备
+
+## 迁移准备
+
 通过以下命令将旧版Znodes注册为确定性Znodes：
+
+```
 protx register "collateralHash" collateralIndex "ipAndPort" "ownerAddress" "operatorPubKey" "votingAddress" "operatorReward" "payoutAddress" "feeSourceAddress"
+```
+
 示例如下：
+
+```
 protx register "4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0" "0" "207.148.122.12:8168" "TRVDAxJwaZYFfmti4aTeKCByz1jbMq8Jy4" "995b3e1e2a65ce960a8cc7d305c5914b7f60e888c338c1f3317efbdcac58e82ecc110315ce03f49d9d387ff35c2796ad" "" "0" "TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw"
+```
+
 虽然这看起来十分复杂，但是请放心！本指南将会对这些字段进行一一解释。
 步骤1：获取1000个XZC Znode抵押品的信息
 字段：collateralHash, collateralIndex, ipAndPort
@@ -15,7 +26,11 @@ collateralHash：1000个XZC的交易id
 collateralIndex：该id内1000个XZC的索引（通常为0或1）
 ipAndPort：托管Znode的VPS的IP地址和端口。（如95.210.72.33:8168）
 如果你有旧版Znodes，这些信息都可以在znode.conf中获取。来看一下znode.conf中的示例条目
+
+```
 Legacy01 207.148.122.12:8168 7EDVXuXszTFLiUif538HhDVvpxhw7gYkGH1w2fkXgCXUW158Wiz 4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0 0
+```
+
 如上所示，我们把想要迁移的Znode标记为Legacy01。
 collateralHash：4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0
 collateralIndex：0
