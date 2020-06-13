@@ -21,9 +21,9 @@ Create a monit control file for zcoind.
 Copy and paste the following into the editor. Make sure to modify the paths to suit your installation. Once done, '''Ctrl+X''' to save and exit.
 <pre>
 check process zcoind matching "zcoind"
-        start program = "/home/username/zcoin-0.13.8/bin/zcoind -datadir=/home/username/.zcoin/"
+        start program = "/home/username/zcoin-0.14.0/bin/zcoind -datadir=/home/username/.zcoin/"
                 as uid username and gid username
-        stop program = "/home/user/zcoin-0.13.8/bin/zcoin-cli stop"
+        stop program = "/home/user/zcoin-0.14.0/bin/zcoin-cli stop"
                 as uid username and gid username
         if failed host 127.0.0.1 port 8168 type TCP for 2 cycles then restart
 </pre>
