@@ -1,3 +1,5 @@
+_This guide is for **Legacy Znodes**. It is not to be used with the new v0.14 Deterministic Znodes._
+
 ## Verify your Znode is working correctly
 The main command to check your Znode's status is `./zcoin-cli znode status`
 An operational Znode will look something like this:
