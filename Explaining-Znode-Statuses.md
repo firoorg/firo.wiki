@@ -1,3 +1,5 @@
+_This guide is for **Legacy Znodes**. It is not to be used with the new v0.14 Deterministic Znodes._
+
 If you look at the Znode list in your wallet, you will likely spot four different statuses:
 
 * `PRE_ENABLED`
