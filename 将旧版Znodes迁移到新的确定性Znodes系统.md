@@ -106,9 +106,9 @@ bls generate
 
 `operatorPubKey`用于protx注册交易。
 
-`operatorKey`用于VPS上Znode的zcoin.conf文件。你可以通过登录VPS，使用文本编辑器打开zcoin.conf，并插入新行`znodeblskey=operatorKey`来完成此操作。例如，
+`operatorKey`用于VPS上Znode的zcoin.conf文件。你可以通过登录VPS，使用文本编辑器打开zcoin.conf，并插入新行`znodeblsprivkey=operatorKey`来完成此操作。例如，
 
-`znodeblskey=3235bae58e1b46653ee6fd457018c3756797b3b2b5306734873b4a39d9cb8a5f`
+`znodeblsprivkey=3235bae58e1b46653ee6fd457018c3756797b3b2b5306734873b4a39d9cb8a5f`
 
 请勿在转换期间删除VPS上zcoin.conf中的`znodeprivkey`行。之后的更新版本将会解决此问题。
 
