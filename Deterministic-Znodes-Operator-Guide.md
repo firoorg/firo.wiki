@@ -19,7 +19,7 @@ bls generate
 
 As the operator, add the secret part of the key into the zcoin.conf on the Znode. This is also the required `operatorKey` in the protx commands.
 
-`znodeblskey=3235bae58e1b46653ee6fd457018c3756797b3b2b5306734873b4a39d9cb8a5f`
+`znodeblsprivkey=3235bae58e1b46653ee6fd457018c3756797b3b2b5306734873b4a39d9cb8a5f`
 
 Send the public part of the key to the Znode owner. They will need to use it in any protx commands that requires `operatorPubKey`.
 
