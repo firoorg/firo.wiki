@@ -86,14 +86,7 @@ If you are hosting your own Znode you can generate the BLS key pairs by typing t
 
 For example:
 
-```
-bls generate
-
-{
-  "secret": "3235bae58e1b46653ee6fd457018c3756797b3b2b5306734873b4a39d9cb8a5f",
-  "public": "8446344bbad6354b924e32b8432ceab32066c40524d95c52e28c1fe30990661ff72b707626339507a3ec43dc28b4e022"
-}
-```
+[[https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/deterministic-migration/bls-generate.PNG]]
 
 The string after `public` will be your `operatorPubKey`. The string after `secret` is your `operatorKey`.
 
