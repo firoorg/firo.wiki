@@ -1,8 +1,31 @@
-## Setup
-Before starting, go to `File -> Settings`. In the Miscellaneous tab, select your Hardware Wallet type and click on OK.
-If you are running Znode Tool with a local node, also check the connection to the local node under the Dash network tab.
+## Backup
 
-If you already have Znodes in your Znode Tool configuration, you can skip to Step 3.
+Before starting, please backup your Znode Tool v0.9.19r3/v0.9.19r4 existing configuration to a safe location. You can do this in Znode Tool by going to `File -> Export Configuration` or by backing up the `config.ini` file from the following default location:
+
+```
+Windows: C:\Users\YOURUSERNAME\.znode-tool
+Linux: ~/.znode-tool
+MacOS: ~/.znode-tool
+```
+
+
+## Setup
+
+The new Znode Tool uses a different configuration folder than the previous version. You will need to import your existing configuration into it from the previous version. To do this, go to `File -> Import configuration`, select the `config.ini` from the `.znode-tool` directory and click Open. This will also import any existing Znodes that you have previously configured.
+
+Importing the previous configuration will erase the remote nodes that comes with the new Znode Tool. Add them back in the `File -> Settings -> Dash Network` tab using the following information:
+
+```
+RPC host: xzc32615.allnodes.me / xzc22191.allnodes.me
+RPC port: 8898
+RPC username: ZtUser
+RPC password: ZtUserPassword
+SSL: On
+```
+
+Before starting, go to `File -> Settings -> Miscellaneous`, select your Hardware Wallet type and click on OK.
+
+If you have imported your Znodes into Znode Tool, you can skip to Step 3.
 
 ### Step 1
 Click on New. Leave all `User Role` checked. Fill in the name, IP address and port of the Znode.
@@ -15,13 +38,17 @@ If you already have the information above, you can fill them in manually to make
 ### Step 3
 Click on `Register Znode`.
 
-Set a payout address for this Znode. If you have filled in the Collateral Address earlier, it should appear here.
+Set a payout address for this Znode. If you have filled in the Collateral Address earlier, it should appear here. 
+
+For privacy reasons, it is not recommended to use one payout address for all your Znodes. You also might want to use a different payout address rather than reusing your collateral address as payout.
 
 Set operator reward (0% by default). If you are unsure, leave it at default as this cannot be changed later.
 
-Owner private key, operator private key, and voting private key are generated from your hardware wallet. 
+Owner private key and voting private key are generated from your hardware wallet. 
 
-If your Znode host provided you with an operator public key, click on `Use Pubkey` and enter the provided operator public key.
+**If you are hosting your own Znode**, you can use the auto-generated operator private key.
+
+**If you are using a Znode hosting provider**, your provider will provide you with a operator public key. Click on `Use Pubkey` and enter the provided key.
 
 Click on Continue.
 
