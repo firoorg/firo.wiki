@@ -1,6 +1,6 @@
 ## Backup
 
-Before starting, please backup your Znode Tool v0.9.19r3/v0.9.19r4 existing configuration to a safe location. You can do this in Znode Tool by going to `File -> Export Configuration` or by backing up the `config.ini` file from the following default location:
+Before starting, please backup your Znode Tool v0.9.19r3/v0.9.19r4 existing configuration to a safe location. You can do this in Znode Tool by going to `File -> Save Configuration` or by backing up the `config.ini` file from the following default location:
 
 ```
 Windows: C:\Users\YOURUSERNAME\.znode-tool
@@ -54,6 +54,7 @@ Click on Continue.
 
 ### Step 4
 Remote Zcoin RPC node (automatic method)
+
 Your own Zcoin-Qt wallet (manual method)
 
 Choose a method to submit the ProRegTx. If unsure, select `Remote Zcoin RPC node`. Choose the manual method if you have a Zcoin wallet running on the same machine and have sufficient Zcoin to create the transaction.
