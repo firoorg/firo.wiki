@@ -150,6 +150,7 @@ collateralHash: 4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0
 collateralIndex: 0
 ipAndPort: 207.148.122.12:8168
 ownerAddress: TRVDAxJwaZYFfmti4aTeKCByz1jbMq8Jy4
+operatorPubKey: 995b3e1e2a65ce960a8cc7d305c5914b7f60e888c338c1f3317efbdcac58e82ecc110315ce03f49d9d387ff35c2796ad 
 votingAddress: "" (defaults to ownerAddress)
 operatorReward: 0
 payoutAddress: TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw
