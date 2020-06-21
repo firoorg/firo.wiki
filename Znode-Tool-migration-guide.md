@@ -23,6 +23,8 @@ RPC password: ZtUserPassword
 SSL: On
 ```
 
+![](https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/znode-tool-migration/evozt_configuration.PNG)
+
 Before starting, go to `File -> Settings -> Miscellaneous`, select your Hardware Wallet type and click on OK.
 
 If you have imported your Znodes into Znode Tool, you can skip to Step 3.
@@ -31,11 +33,17 @@ If you have imported your Znodes into Znode Tool, you can skip to Step 3.
 Click on New. Leave all `User Role` checked. Fill in the name, IP address and port of the Znode.
 
 ### Step 2
+
+![](https://github.com/zcoinofficial/zcoinwiki/blob/master/znode-tool-migration/evozt_locate_collateral.PNG)
+
 Unlock your hardware wallet and click `Locate Collateral`, select the relevant TX and click Apply.
 The collateral address, collateral TX hash, and index should now be filled in automatically.
 If you already have the information above, you can fill them in manually to make the process faster.
 
 ### Step 3
+
+![](https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/znode-tool-migration/evozt_migration_wizard.png)
+
 Click on `Register Znode`.
 
 Set a payout address for this Znode. If you have filled in the Collateral Address earlier, it should appear here. 
@@ -53,9 +61,8 @@ Owner private key and voting private key are generated from your hardware wallet
 Click on Continue.
 
 ### Step 4
-Remote Zcoin RPC node (automatic method)
 
-Your own Zcoin-Qt wallet (manual method)
+![](https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/znode-tool-migration/evozt_node_select.PNG)
 
 Choose a method to submit the ProRegTx. If unsure, select `Remote Zcoin RPC node`. Choose the manual method if you have a Zcoin wallet running on the same machine and have sufficient Zcoin to create the transaction.
 
@@ -67,18 +74,26 @@ Wait until `Preparing a ProRegTx transaction on a remote node` says Success. Aft
 
 #### 4.2 Local/manual
 
-On your Zcoin wallet, open the Debug Console and enter `listaddressbalances 0.01`. Choose an address with Zcoin in it to fund the ProRegTx. Copy the address to Section 1 'Enter funding address' box.
+![](https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/znode-tool-migration/evozt_local_02.PNG)
 
-Some text will appear in the Section 2. Copy the command to the wallet's Debug Console and press Enter.
+On your Zcoin wallet, open the Debug Console and enter `listaddressbalances 0.01`. Choose an address with Zcoin in it to fund the ProRegTx. Paste the address to **Section 1's** box.
 
-Now copy the output of the above command from the wallet's Debug Console to the text box in Section 3. Make sure that everything from the first `{` to the `}` is copied. Click on the 'Sign message with hardware wallet' and confirm the transaction on your hardware wallet.
+Some text will appear in the **Section 2**. Copy the command to the wallet's Debug Console and press Enter.
 
-Once the above is done, new text will appear in the Section 4 box. Copy it to the wallet's Debug Console and execute. 
+Now copy the output of the above command from the wallet's Debug Console to the text box in **Section 3**. Make sure that everything from the first `{` to the `}` is copied. Click on the 'Sign message with hardware wallet' and confirm the transaction on your hardware wallet.
+
+Once the above is done, new text will appear in the **Section 4** box. Copy it to the wallet's Debug Console and press Enter. 
 
 A transaction ID will result from the above command. Copy and paste it into the text box in Section 5 and click on Continue.
 
 ### Step 5
 
+![](https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/znode-tool-migration/evozt_success.PNG)
+
 Congratulations, you have registered your deterministic Znode. If you set the operator private key yourself, you will be prompted to add it to the zcoin.conf on the Znode. Click on Close to close the window and return to the main Znode Tool window.
 
 Click on the Save icon to save your Znode information. Click on New to add and register another Znode.
+
+![](https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/znode-tool-migration/evozt_get_status.PNG)
+
+To check your Znode's status, select your Znode from the dropdown menu and click on the `Get Status` button.
