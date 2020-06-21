@@ -84,7 +84,7 @@ Now copy the output of the above command from the wallet's Debug Console to the 
 
 Once the above is done, new text will appear in the **Section 4** box. Copy it to the wallet's Debug Console and press Enter. 
 
-A transaction ID will result from the above command. Copy and paste it into the text box in Section 5 and click on Continue.
+A transaction ID will result from the above command. Copy and paste it into the text box in **Section 5** and click on Continue.
 
 ### Step 5
 
