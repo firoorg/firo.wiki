@@ -4,6 +4,8 @@ Welcome to the Zcoin wiki!
 
 [[Migrating your Legacy Znodes to the new Deterministic Znodes system]]
 
+[[Znode Tool migration guide]]
+
 [[Deterministic Znodes Operator Guide]]
 
 == Technical and Troubleshooting ==
