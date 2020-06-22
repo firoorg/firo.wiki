@@ -124,7 +124,11 @@ Pick any address in your wallet or make a new one to be used as the `payoutAddre
 
 Once you have all the details above, you are ready to do your protx registration transaction to register your Znode on the Zcoin blockchain.
 
-To migrate your Znode to the Deterministic Znode system, use the following command:
+First of all you need to unlock your wallet:
+`walletpassphrase YOURPASSWORD 60`
+This command will unlock your wallet for 60 seconds.
+
+Once your wallet is unlocked, to migrate your Znode to the Deterministic Znode system, use the following command:
 
 `protx register collateralHash collateralIndex ipAndPort ownerAddress operatorPubKey votingAddress operatorReward payoutAddress feeSourceAddress`
 
