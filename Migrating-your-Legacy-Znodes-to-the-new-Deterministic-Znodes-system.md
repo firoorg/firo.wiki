@@ -158,7 +158,7 @@ operatorPubKey: 995b3e1e2a65ce960a8cc7d305c5914b7f60e888c338c1f3317efbdcac58e82e
 votingAddress: "" (defaults to ownerAddress)
 operatorReward: 0
 payoutAddress: TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw
-feeSourceAddress: "" (defaults to taking the fee from the payout address)
+feeSourceAddress: (defaults to taking the fee from the payout address)
 ```
 
 ### Example 2: Znode on a hosting service
