@@ -52,7 +52,7 @@ For privacy reasons, it is not recommended to use one payout address for all you
 
 Set operator reward (0% by default). If you are unsure, leave it at default as this cannot be changed later.
 
-Owner private key and voting private key are generated from your hardware wallet. 
+Owner private key and voting private key are generated from your hardware wallet. **Make sure both fields are the same.**
 
 **If you are hosting your own Znode**, you can use the auto-generated operator private key.
 
