@@ -95,7 +95,7 @@ You will use the `operatorPubKey` in your protx registration transaction.
 The secret or `operatorKey` is used in Znode's zcoin.conf file on your VPS. You will do this by logging into your VPS, opening zcoin.conf with your text editor and inserting a new line with `znodeblsprivkey=operatorKey`. For example:
 
 ```
-znodeblsprivkey=3235bae58e1b46653ee6fd457018c3756797b3b2b5306734873b4a39d9cb8a5f`
+znodeblsprivkey=3235bae58e1b46653ee6fd457018c3756797b3b2b5306734873b4a39d9cb8a5f
 ```
 
 During the transition period, do not delete the `znodeprivkey` line in the zcoin.conf on your VPS. A future update will take care of it.
