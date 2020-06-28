@@ -92,11 +92,13 @@ The string after `public` will be your `operatorPubKey`. The string after `secre
 
 You will use the `operatorPubKey` in your protx registration transaction.
 
-The secret or `operatorKey` is used in Znode's zcoin.conf file on your VPS. You will do this by logging into your VPS, opening zcoin.conf with your text editor and inserting a new line with `znodeblsprivkey=operatorKey`. For example:
+The secret or `operatorKey` is used in Znode's zcoin.conf file on your VPS, by default located in `~/.zcoin/zcoin.conf`. You will do this by logging into your VPS, opening zcoin.conf with your text editor and inserting a new line with `znodeblsprivkey=operatorKey`. For example:
 
 ```
 znodeblsprivkey=3235bae58e1b46653ee6fd457018c3756797b3b2b5306734873b4a39d9cb8a5f
 ```
+
+You will need to stop and start zcoind after making changes to zcoin.conf
 
 During the transition period, do not delete the `znodeprivkey` line in the zcoin.conf on your VPS. A future update will take care of it.
 
@@ -124,15 +126,15 @@ Pick any address in your wallet or make a new one to be used as the `payoutAddre
 
 Once you have all the details above, you are ready to do your protx registration transaction to register your Znode on the Zcoin blockchain.
 
-First of all you need to unlock your wallet:
+To migrate your Znode to the Deterministic Znode system, use the following command:
+
+`protx register collateralHash collateralIndex ipAndPort ownerAddress operatorPubKey votingAddress operatorReward payoutAddress feeSourceAddress
+
+Before you are able to enter the command, you must first unlock your wallet:
 
 `walletpassphrase YOURPASSWORD 60`
 
 This command will unlock your wallet for 60 seconds and returns a `(null)` message when successfully executed.
-
-Once your wallet is unlocked, to migrate your Znode to the Deterministic Znode system, use the following command:
-
-`protx register collateralHash collateralIndex ipAndPort ownerAddress operatorPubKey votingAddress operatorReward payoutAddress feeSourceAddress`
 
 Some examples are provided below:
 
@@ -146,7 +148,7 @@ Legacy01 207.148.122.12:8168 7EDVXuXszTFLiUif538HhDVvpxhw7gYkGH1w2fkXgCXUW158Wiz
 We can migrate the self-hosted Znode in the above znode.conf to a Deterministic Znode with **zero `operatorReward`** and the **transaction fee taken from `payoutAddress`** using the following command:
 
 ```
-protx register 4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0 0 207.148.122.12:8168 TRVDAxJwaZYFfmti4aTeKCByz1jbMq8Jy4 995b3e1e2a65ce960a8cc7d305c5914b7f60e888c338c1f3317efbdcac58e82ecc110315ce03f49d9d387ff35c2796ad "" 0 TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw
+protx register 4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0 0 207.148.122.12:8168 TRVDAxJwaZYFfmti4aTeKCByz1jbMq8Jy4 995b3e1e2a65ce960a8cc7d305c5914b7f60e888c338c1f3317efbdcac58e82ecc110315ce03f49d9d387ff35c2796ad "" 0 TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw TQGmCxUQHK2xKGYNyeqGdSYQqfEAB2hjtd
 ```
 
 where
@@ -160,7 +162,7 @@ operatorPubKey: 995b3e1e2a65ce960a8cc7d305c5914b7f60e888c338c1f3317efbdcac58e82e
 votingAddress: "" (defaults to ownerAddress)
 operatorReward: 0
 payoutAddress: TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw
-feeSourceAddress: (defaults to taking the fee from the payout address)
+feeSourceAddress: TQGmCxUQHK2xKGYNyeqGdSYQqfEAB2hjtd
 ```
 
 ### Example 2: Znode on a hosting service
@@ -170,6 +172,14 @@ We can use a similar command to register a Znode that is being hosted by a Znode
 ```
 protx register 67234c08bfa93b0317df14fa6d3269703bbbf1130382c6929ede2525c0d47f23 "0" "" TTPMVZEpucRkc6bEuQAQenbeVnkA2zF8nY 8ddd4aa99b6f766059c4653d3cee2a6a75b4888cb23e1cc34af0a16e479d5b16df695a2042478d155ac23aa9c9bc4bcd "" 0 TX7Wgd9b7TuHBnDS3j9isUKcmrANgL2qP2
 ```
+
+## Checking registration status
+
+The `protx register` command will output a transaction ID after successfully executed.
+
+Registration is successful once the transaction containing your registration is mined and is included in a block. To check, copy the transaction ID and enter it here: [explorer.zcoin.io](https://explorer.zcoin.io/)
+
+Once the transaction is mined, the nodes you just registered should appear in the Znodes tab in the wallet. Congratulations!
 
 ## Common protx commands
 
