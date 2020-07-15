@@ -17,6 +17,8 @@ _(This list is non-exhaustive. Your Znode might be facing a problem that is not 
 * Running out of disk space
 * Problems with the datacenter
 
+It is a good idea to start with `./zcoin-cli evoznode status`
+
 ## Restarting your PoSe Banned Znode
 
 After you have ensured that everything is correct, bring back your PoSe banned Znode to Enabled with this command:
