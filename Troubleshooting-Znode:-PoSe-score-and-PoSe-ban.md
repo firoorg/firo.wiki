@@ -1,0 +1,37 @@
+Everytime a quorum is formed, the network checks for your Znode's availability. If it is found that your Znode is not available, the Znode will gain a PoSe score which is given by `66% x number of Enabled Znodes` or `100`, whichever is greater.
+
+The PoSe score decreases by 1 for every block mined. A Znode with a PoSe score of 3000 therefore requires 3000 blocks to be mined before its score is zeroed.
+
+Once the PoSe score reaches more than the total number of Enabled Znodes, it changes status to PoSe Banned and needs to be restarted with `protx update_service` after any problems on the Znode is fixed.
+
+## Troubleshooting
+
+_(This list is non-exhaustive. Your Znode might be facing a problem that is not listed here.)_
+
+* Wrong/missing znodeblsprivkey in `zcoin.conf`
+* Not restarting zcoind after modifying `zcoin.conf`
+* IP used when registering Znode is not the same as the IP the Znode is running on
+* zcoind not running
+* Running out of disk space
+* Problems with the datacenter
+
+## Restarting your PoSe Banned Znode
+
+After you have ensured that everything is correct, bring back your PoSe banned Znode to Enabled with this command:
+
+`protx update_service proTxHash ipAndPort operatorKey operatorPayoutAddress feeSourceAddress`
+
+`proTxHash` = original output of `protx register` command. In Znodes tab, right-click on the banned node and choose 'Copy Protx hash'.
+
+`ipAndPort` = ipAndPort of banned Znode
+
+`operatorKey` = znodeblsprivkey of the Znode
+
+`operatorPayoutAddress` = "" (if you set your operatorReward to 0)
+
+`feeSourceAddress` = an address in wallet that has a balance to fund the transaction
+
+This command will output a transaction ID which can then be checked at [[https://explorer.zcoin.io]]. Your node will return to Enabled after the transaction is mined.
+
+**WARNING:** Do not change `operatorKey` if you are only reviving the banned Znode.
+
