@@ -1,4 +1,6 @@
-Everytime a quorum is formed, the network checks for your Znode's availability. If it is found that your Znode is not available, the Znode will gain a PoSe score which is given by `66% x number of Enabled Znodes` or `100`, whichever is greater.
+Quorums form at certain block heights. When reaching such height, a subset of currently enabled Znodes is selected for participation in the quorum. This subset is chosen deterministically, meaning every peer on the network chooses exactly the same subset. A series of messages are then sent between quorum members to generate cryptographic keys. 
+
+Only Znodes that are configured correctly and running at the time of quorum formation can participate in key generation. If the Znode is elected for quorum but is misconfigured or not running, it will be penalised. The Znode will gain a PoSe score which is given by `66% x number of Enabled Znodes` or `100`, whichever is greater.
 
 The PoSe score decreases by 1 for every block mined. A Znode with a PoSe score of 3000 therefore requires 3000 blocks to be mined before its score is zeroed.
 
