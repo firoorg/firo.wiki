@@ -2,6 +2,8 @@ Welcome to the Zcoin wiki!
 
 == Deterministic Znode ==
 
+[[Troubleshooting Znode: PoSe score and PoSe ban]]
+
 [[Migrating your Legacy Znodes to the new Deterministic Znodes system]]
 
 [[Znode Tool migration guide]]
