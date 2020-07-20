@@ -13,6 +13,7 @@ _(This list is non-exhaustive. Your Znode might be facing a problem that is not 
 * Wrong/missing `znodeblsprivkey` in `zcoin.conf`
 * `znodeblsprivkey=` is wrongly typed as `znodeblskey=` etc
 * Not restarting zcoind after modifying `zcoin.conf`
+* Stuck on a block
 * IP used when registering Znode is not the same as the IP the Znode is running on
 * zcoind not running
 * Running out of disk space
