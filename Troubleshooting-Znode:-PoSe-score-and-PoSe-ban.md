@@ -15,11 +15,22 @@ _(This list is non-exhaustive. Your Znode might be facing a problem that is not 
 * Not restarting zcoind after modifying `zcoin.conf`
 * Stuck on a block
 * IP used when registering Znode is not the same as the IP the Znode is running on
+* IPv4/IPv6 interface related problems
 * zcoind not running
 * Running out of disk space
 * Problems with the datacenter
 
-It is a good idea to start with `./zcoin-cli evoznode status`
+When everything is configured correctly, `./zcoin-cli evoznode status` will return
+```
+  "state": "READY",
+  "status": "Ready"
+```
+along with other Znode-related status if ENABLED, or
+```
+  "state": "POSE_BANNED",
+  "status": "Znode was PoSe banned"
+```
+if the Znode is POSE_BANNED.
 
 ## Restarting your PoSe Banned Znode
 
