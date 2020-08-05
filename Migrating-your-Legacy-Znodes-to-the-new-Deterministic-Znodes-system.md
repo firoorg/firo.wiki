@@ -12,7 +12,7 @@ Legacy Znodes can be registered as Deterministic Znodes with this command:
 
 An example of how this would look like is as follows:
 
-```protx register 4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0 0 207.148.122.12:8168 TRVDAxJwaZYFfmti4aTeKCByz1jbMq8Jy4 995b3e1e2a65ce960a8cc7d305c5914b7f60e888c338c1f3317efbdcac58e82ecc110315ce03f49d9d387ff35c2796ad "" 0 TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw ```
+```protx register 4950f88867b69760d3cd7c1f53531340f6723eb8f7d7f00730abfa12c5fe10e0 0 207.148.122.12:8168 TRVDAxJwaZYFfmti4aTeKCByz1jbMq8Jy4 995b3e1e2a65ce960a8cc7d305c5914b7f60e888c338c1f3317efbdcac58e82ecc110315ce03f49d9d387ff35c2796ad "" 0 TEZ8M8Fgp8h4HvUjXtjz3krYraRtySiXdw TQGmCxUQHK2xKGYNyeqGdSYQqfEAB2hjtd```
 
 This looks extremely complicated but don't worry! The guide will explain each field below.
 
@@ -179,27 +179,33 @@ The `protx register` command will output a transaction ID after successfully exe
 
 Registration is successful once the transaction containing your registration is mined and is included in a block. To check, copy the transaction ID and enter it here: [explorer.zcoin.io](https://explorer.zcoin.io/)
 
-Once the transaction is mined, the nodes you just registered should appear in the Znodes tab in the wallet. Congratulations!
+Once the transaction is mined, the nodes you just registered should appear in the Znodes tab in the wallet. 
+
+To check your Znode's status on the Znode itself, do `./zcoin-cli evoznode status`. If everything was setup correctly, you should see your Znode's details along with these two lines at the bottom:
+```
+"state": "READY",
+"status": "Ready
+```
+
+Congratulations, your Znode has been successfully migrated.
 
 ## Common protx commands
 
-Arguments in brackets `( )` are optional.
-
 `protx register "collateralHash" collateralIndex "ipAndPort" "ownerAddress" "operatorPubKey" "votingAddress" operatorReward "payoutAddress" "feeSourceAddress"`
 
-Use this command to **register a Znode on the network**. You can leave the IP and port section empty ("") and update it later with the `protx update_service` command. VotingAddress is not used for Znodes so leave it empty ("").
+Use the `protx register` command to **register a Znode on the network**. You can leave the IP and port section empty ("") and update it later with the `protx update_service` command. VotingAddress is not used for Znodes so leave it empty ("").
 
-`protx update_service "proTxHash" "ipAndPort" "operatorKey" ("operatorPayoutAddress" "feeSourceAddress" )`
+`protx update_service "proTxHash" "ipAndPort" "operatorKey" "operatorPayoutAddress" "feeSourceAddress"`
 
-Use this command to **update your IP address** or to start a PoSe-banned Znode.
+Use the `protx update_service` command to **update your IP address** or to start a PoSe-banned Znode.
 
-`protx update_registrar "proTxHash" "operatorPubKey" "votingAddress" "payoutAddress" ( "feeSourceAddress" )`
+`protx update_registrar "proTxHash" "operatorPubKey" "votingAddress" "payoutAddress" "feeSourceAddress"`
 
-Use this command to **change the payout address** or change Znode hosting provider (`operatorPubKey`). VotingAddress is not used for Znodes so leave it empty (""). This command will send the Znode into PoSe-banned state unless the `operatorPubKey` address remains the same when you are changing the `payoutAddress`.
+Use the `protx update_registrar` command to **change the payout address** or change Znode hosting provider (`operatorPubKey`). VotingAddress is not used for Znodes so leave it empty (""). This command will send the Znode into PoSe-banned state unless the `operatorPubKey` address remains the same when you are changing the `payoutAddress`.
 
-`protx revoke "proTxHash" "operatorKey" ( reason "feeSourceAddress")`
+`protx revoke "proTxHash" "operatorKey" reason "feeSourceAddress"`
 
-Use this command to **revoke the operator key for the Znode**. This will set the IP address of the Znode to empty and send the Znode into PoSe-banned state. Znode hosters can use this command to stop providing service to the Znode owner.
+Use the `protx revoke` command to **revoke the operator key for the Znode**. This will set the IP address of the Znode to empty and send the Znode into PoSe-banned state. Znode hosters can use this command to stop providing service to the Znode owner.
 
 ## FAQ
 
