@@ -11,6 +11,8 @@ MacOS: ~/.znode-tool
 
 ## Setup
 
+Znode Tool Evo can be downloaded here: [https://github.com/zcoinofficial/znode-tool-evo](https://github.com/zcoinofficial/znode-tool-evo)
+
 The new Znode Tool uses a different configuration folder than the previous version. You will need to import your existing configuration into it from the previous version. To do this, go to `File -> Import configuration`, select the `config.ini` from the `.znode-tool` directory and click Open. This will also import any existing Znodes that you have previously configured.
 
 Importing the previous configuration will erase the remote nodes that comes with the new Znode Tool. Add them back in the `File -> Settings -> Dash Network` tab using the following information:
@@ -97,3 +99,9 @@ Click on the Save icon to save your Znode information. Click on New to add and r
 ![](https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/znode-tool-migration/evozt_get_status.PNG)
 
 To check your Znode's status, select your Znode from the dropdown menu and click on the `Get Status` button.
+
+To check your Znode's status on the Znode itself, do `./zcoin-cli evoznode status`. If everything was setup correctly, you should see your Znode's details along with these two lines at the bottom:
+```
+"state": "READY",
+"status": "Ready
+```
