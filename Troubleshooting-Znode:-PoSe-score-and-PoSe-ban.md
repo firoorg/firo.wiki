@@ -4,7 +4,7 @@ Only Znodes that are configured correctly and running at the time of quorum form
 
 The PoSe score decreases by 1 for every block mined. A Znode with a PoSe score of 3000 therefore requires 3000 blocks to be mined before its score is zeroed.
 
-Once the PoSe score reaches more than the total number of Enabled Znodes, it changes status to PoSe Banned and needs to be restarted with `protx update_service` after any problems on the Znode is fixed.
+Once the PoSe score reaches more than the total number of Znodes, it changes status to PoSe Banned and needs to be restarted with `protx update_service` after any problems on the Znode is fixed.
 
 ## Troubleshooting
 
