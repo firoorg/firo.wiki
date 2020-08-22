@@ -40,7 +40,7 @@ After you have ensured that everything is correct, bring back your PoSe banned Z
 
 Before you are able to enter the command, you must first unlock your wallet:
 
-`walletpassphrase YOURPASSWORD 60`
+`walletpassphrase "YOUR PASSWORD" 60`
 
 This command will unlock your wallet for 60 seconds and returns a `(null)` message when successfully executed.
 
