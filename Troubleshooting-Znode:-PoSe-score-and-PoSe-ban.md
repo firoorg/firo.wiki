@@ -38,6 +38,12 @@ After you have ensured that everything is correct, bring back your PoSe banned Z
 
 `protx update_service proTxHash ipAndPort operatorKey operatorPayoutAddress feeSourceAddress`
 
+Before you are able to enter the command, you must first unlock your wallet:
+
+`walletpassphrase YOURPASSWORD 60`
+
+This command will unlock your wallet for 60 seconds and returns a `(null)` message when successfully executed.
+
 `proTxHash`: original output of `protx register` command. In Znodes tab, right-click on the banned node and choose 'Copy Protx hash'.
 
 `ipAndPort`: ipAndPort of banned Znode
