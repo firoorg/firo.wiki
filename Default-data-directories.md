@@ -24,4 +24,4 @@ MacOS: ~/.znode-tool
 
 ### Accessing the default data directory on MacOS
 
-Open Finder, press Shift ⇧ + cmd ⌘ + G and enter /Users/YOURUSERNAME/Library/Application Support/zcoin
+Open Finder, press Shift ⇧ + cmd ⌘ + G and enter `/Users/YOURUSERNAME/Library/Application Support/zcoin`
