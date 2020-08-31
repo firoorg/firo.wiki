@@ -1,3 +1,5 @@
+# Do not use for v0.14
+
 ## Local wallet/Znode stuck on block 220754
 
 If you missed the mandatory upgrade and your wallet or node(s) are stuck on block **220754**, you will need to unstuck them. Please **upgrade to v0.13.8.10 first** before continuing with this guide.
