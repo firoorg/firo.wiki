@@ -1,17 +1,17 @@
-This is a short tutorial on how to setup logrotate to rotate Zcoin's debug.log. Logrotate is useful to keep the size of debug.log manageable.
+This is a short tutorial on how to setup logrotate to rotate Firo's debug.log. Logrotate is useful to keep the size of debug.log manageable.
 
-This assumes that '''Zcoin data directory is in the default location''' and you are using Ubuntu/Debian. Please modify accordingly.
+This assumes that '''Firo data directory is in the default location''' and you are using Ubuntu/Debian. Please modify accordingly.
 
-By default, the debug.log file is stored here together with the blockchain data and zcoin.conf:
- /home/username/.zcoin/debug.log
+By default, the debug.log file is stored here together with the blockchain data and firo.conf:
+ /home/username/.firo/debug.log
 
 Create the logrotate file with
- sudo nano /etc/logrotate.d/zcoin
+ sudo nano /etc/logrotate.d/firo
 
 After you have created the file, copy and paste the following lines into it. Press '''Ctrl+X''' to save the file and exit nano.
 
 <pre>
-/home/username/.zcoin/debug.log {
+/home/username/.firo/debug.log {
 daily
 missingok
 rotate 28
