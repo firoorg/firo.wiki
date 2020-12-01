@@ -2,19 +2,19 @@ Quorums form at certain block heights. When reaching such height, a subset of cu
 
 Only Znodes that are configured correctly and running at the time of quorum formation can participate in key generation. If the Znode is elected for quorum but is misconfigured or not running, it will be penalised. The Znode will gain a PoSe score which is given by `66% x number of Enabled Znodes` or `100`, whichever is greater.
 
-The PoSe score decreases by 1 for every block mined. A Znode with a PoSe score of 3000 therefore requires 3000 blocks to be mined before its score is zeroed.
+The PoSe score decreases by 1 for every block mined. A masternode with a PoSe score of 3000 therefore requires 3000 blocks to be mined before its score is zeroed.
 
-Once the PoSe score reaches more than the total number of Znodes, it changes status to PoSe Banned and needs to be restarted with `protx update_service` after any problems on the Znode is fixed.
+Once the PoSe score reaches more than the total number of masternodes, it changes status to PoSe Banned and needs to be restarted with `protx update_service` after any problems on the masternode is fixed.
 
 ## Troubleshooting
 
-_(This list is non-exhaustive. Your Znode might be facing a problem that is not listed here.)_
+_(This list is non-exhaustive. Your masternode might be facing a problem that is not listed here.)_
 
 * Wrong/missing `znodeblsprivkey` in `zcoin.conf`
 * `znodeblsprivkey=` is wrongly typed as `znodeblskey=` etc
 * Not restarting zcoind after modifying `zcoin.conf`
 * Stuck on a block
-* IP used when registering Znode is not the same as the IP the Znode is running on
+* IP used when registering masternode is not the same as the IP the masternode is running on
 * IPv4/IPv6 interface related problems
 * zcoind not running
 * Running out of disk space
@@ -25,16 +25,16 @@ When everything is configured correctly, `./zcoin-cli evoznode status` will retu
   "state": "READY",
   "status": "Ready"
 ```
-along with other Znode-related status if ENABLED, or
+along with other masternode-related status if ENABLED, or
 ```
   "state": "POSE_BANNED",
   "status": "Znode was PoSe banned"
 ```
-if the Znode is POSE_BANNED.
+if the masternode is POSE_BANNED.
 
-## Restarting your PoSe Banned Znode
+## Restarting your PoSe Banned masternode
 
-After you have ensured that everything is correct, bring back your PoSe banned Znode to Enabled with this command:
+After you have ensured that everything is correct, bring back your PoSe banned masternode to Enabled with this command:
 
 `protx update_service proTxHash ipAndPort operatorKey operatorPayoutAddress feeSourceAddress`
 
@@ -44,11 +44,11 @@ Before you are able to enter the command, you must first unlock your wallet:
 
 This command will unlock your wallet for 60 seconds and returns a `(null)` message when successfully executed.
 
-`proTxHash`: original output of `protx register` command. In Znodes tab, right-click on the banned node and choose 'Copy Protx hash'.
+`proTxHash`: original output of `protx register` command. In masternodes tab, right-click on the banned node and choose 'Copy Protx hash'.
 
-`ipAndPort`: ipAndPort of banned Znode
+`ipAndPort`: ipAndPort of banned masternode
 
-`operatorKey`: znodeblsprivkey of the Znode
+`operatorKey`: znodeblsprivkey of the masternode
 
 `operatorPayoutAddress`: "" (if you set your operatorReward to 0)
 
@@ -56,5 +56,5 @@ This command will unlock your wallet for 60 seconds and returns a `(null)` messa
 
 This command will output a transaction ID which can then be checked at [[https://explorer.zcoin.io]]. Your node will return to Enabled after the transaction is mined.
 
-**WARNING:** Do not change `operatorKey` if you are only reviving the banned Znode.
+**WARNING:** Do not change `operatorKey` if you are only reviving the banned masternode.
 
