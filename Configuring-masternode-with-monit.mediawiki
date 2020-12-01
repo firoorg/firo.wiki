@@ -15,15 +15,15 @@ Remove '''#''' from the front part of the following lines:
 Scroll to the end of the file and add '''#''' in front of this line:
  #include /etc/monit/conf-enabled/*
 
-Create a monit control file for zcoind.
- sudo nano /etc/monit/conf.d/zcoind
+Create a monit control file for firod.
+ sudo nano /etc/monit/conf.d/firod
 
 Copy and paste the following into the editor. Make sure to modify the paths to suit your installation. Once done, '''Ctrl+X''' to save and exit.
 <pre>
-check process zcoind matching "zcoind"
-        start program = "/home/username/zcoin-0.14.0/bin/zcoind -datadir=/home/username/.zcoin/"
+check process firod matching "firod"
+        start program = "/home/username/firo-0.14.1/bin/firod -daemon -datadir=/home/username/.firo/"
                 as uid username and gid username
-        stop program = "/home/user/zcoin-0.14.0/bin/zcoin-cli stop"
+        stop program = "/home/user/firo-0.14.1/bin/firo-cli stop"
                 as uid username and gid username
         if failed host 127.0.0.1 port 8168 type TCP for 2 cycles then restart
 </pre>
@@ -34,11 +34,11 @@ Reload monit for changes to take effect.
 Check if the control file is okay with
  sudo monit -t
 
-Start zcoind with monit
- sudo monit start zcoind
+Start firod with monit
+ sudo monit start firod
 
 Check monitoring status
  sudo monit status
 
-To stop zcoind with monit
- sudo monit stop zcoind
+To stop firod with monit
+ sudo monit stop firod
