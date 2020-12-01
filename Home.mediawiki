@@ -2,13 +2,13 @@ Welcome to the Zcoin wiki!
 
 == Deterministic Znode ==
 
-[[Troubleshooting Znode: PoSe score and PoSe ban]]
+[[Troubleshooting masternode: PoSe score and PoSe ban]]
 
-[[Migrating your Legacy Znodes to the new Deterministic Znodes system]]
+[[Migrating your Legacy masternode to the new Deterministic masternode system]]
 
-[[Znode Tool migration guide]]
+[[Masternode Tool migration guide]]
 
-[[Deterministic Znodes Operator Guide]]
+[[Deterministic masternode Operator Guide]]
 
 == Technical and Troubleshooting ==
 
@@ -16,6 +16,6 @@ Welcome to the Zcoin wiki!
 
 [[Why do my Sigma mints remain as pending even though they have the necessary confirmations?]]
 
-[[Configuring Znode with monit]]
+[[Configuring masternode with monit]]
 
-[[Configuring logrotate for Zcoin's debug.log]]
+[[Configuring logrotate for Firo's debug.log]]
