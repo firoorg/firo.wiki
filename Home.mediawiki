@@ -1,4 +1,4 @@
-Welcome to the Zcoin wiki!
+Welcome to the Firo wiki!
 
 == Deterministic Znode ==
 
