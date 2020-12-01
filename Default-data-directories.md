@@ -1,9 +1,9 @@
-## Zcoin-QT/zcoind/zcoin-client
+## Firo-QT/firod/firo-client
 
 ```
-Windows: C:\Users\YOURUSERNAME\AppData\Zcoin
-Linux: ~/.zcoin
-MacOS:  ~/Library/Application\ Support/zcoin/
+Windows: C:\Users\YOURUSERNAME\AppData\firo
+Linux: ~/.firo
+MacOS:  ~/Library/Application\ Support/firo/
 ```
 
 ## Electrum-XZC
@@ -24,4 +24,4 @@ MacOS: ~/.znode-tool
 
 ### Accessing the default data directory on MacOS
 
-Open Finder, press Shift ⇧ + cmd ⌘ + G and enter `/Users/YOURUSERNAME/Library/Application Support/zcoin`
+Open Finder, press Shift ⇧ + cmd ⌘ + G and enter `/Users/YOURUSERNAME/Library/Application Support/firo`
