@@ -10,14 +10,15 @@ Once the PoSe score reaches more than the total number of masternodes, it change
 
 _(This list is non-exhaustive. Your masternode might be facing a problem that is not listed here.)_
 
+* Running out of disk space
+* zcoind not running
+* Insufficient number of connections to other masternodes
 * Wrong/missing `znodeblsprivkey` in `zcoin.conf`
 * `znodeblsprivkey=` is wrongly typed as `znodeblskey=` etc
 * Not restarting zcoind after modifying `zcoin.conf`
 * Stuck on a block
 * IP used when registering masternode is not the same as the IP the masternode is running on
 * IPv4/IPv6 interface related problems
-* zcoind not running
-* Running out of disk space
 * Problems with the datacenter
 
 When everything is configured correctly, `./zcoin-cli evoznode status` will return
