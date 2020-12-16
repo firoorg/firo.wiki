@@ -18,7 +18,7 @@ The new Znode Tool uses a different configuration folder than the previous versi
 Importing the previous configuration will erase the remote nodes that comes with the new Znode Tool. Add them back in the `File -> Settings -> Dash Network` tab using the following information:
 
 ```
-RPC host: xzc32615.allnodes.me / xzc22191.allnodes.me
+RPC host: firo32615.allnodes.me / firo22191.allnodes.me
 RPC port: 8898
 RPC username: ZtUser
 RPC password: ZtUserPassword
