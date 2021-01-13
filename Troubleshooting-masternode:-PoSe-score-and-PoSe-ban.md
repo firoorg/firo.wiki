@@ -55,7 +55,7 @@ This command will unlock your wallet for 60 seconds and returns a `(null)` messa
 
 `feeSourceAddress`: an address in wallet that has a balance to fund the transaction
 
-This command will output a transaction ID which can then be checked at [[https://explorer.zcoin.io]]. Your node will return to Enabled after the transaction is mined.
+This command will output a transaction ID which can then be checked at [[https://explorer.firo.org]]. Your node will return to Enabled after the transaction is mined.
 
 **WARNING:** Do not change `operatorKey` if you are only reviving the banned masternode.
 
