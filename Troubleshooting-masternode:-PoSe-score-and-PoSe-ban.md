@@ -35,6 +35,8 @@ if the masternode is POSE_BANNED.
 
 ## Restarting your PoSe Banned masternode
 
+**The following commands must be performed on your wallet. Performing it on your masternode will not work as there is no balance to cover the transaction fee.**
+
 After you have ensured that everything is correct, bring back your PoSe banned masternode to Enabled with this command:
 
 `protx update_service proTxHash ipAndPort operatorKey operatorPayoutAddress feeSourceAddress`
