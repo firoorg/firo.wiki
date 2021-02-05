@@ -1,6 +1,6 @@
-Quorums form at certain block heights. When reaching such height, a subset of currently enabled Znodes is selected for participation in the quorum. This subset is chosen deterministically, meaning every peer on the network chooses exactly the same subset. A series of messages are then sent between quorum members to generate cryptographic keys. 
+Quorums form at certain block heights. When reaching such height, a subset of currently enabled masternodes is selected for participation in the quorum. This subset is chosen deterministically, meaning every peer on the network chooses exactly the same subset. A series of messages are then sent between quorum members to generate cryptographic keys. 
 
-Only Znodes that are configured correctly and running at the time of quorum formation can participate in key generation. If the Znode is elected for quorum but is misconfigured or not running, it will be penalised. The Znode will gain a PoSe score which is given by `66% x number of Enabled Znodes` or `100`, whichever is greater.
+Only masternodes that are configured correctly and running at the time of quorum formation can participate in key generation. If the masternode is elected for quorum but is misconfigured or not running, it will be penalised. The masternode will gain a PoSe score which is given by `66% x number of Enabled masternodes` or `100`, whichever is greater.
 
 The PoSe score decreases by 1 for every block mined. A masternode with a PoSe score of 3000 therefore requires 3000 blocks to be mined before its score is zeroed.
 
@@ -11,17 +11,17 @@ Once the PoSe score reaches more than the total number of masternodes, it change
 _(This list is non-exhaustive. Your masternode might be facing a problem that is not listed here.)_
 
 * Running out of disk space
-* zcoind not running
+* firod not running
 * Insufficient number of connections to other masternodes
-* Wrong/missing `znodeblsprivkey` in `zcoin.conf`
+* Wrong/missing `znodeblsprivkey` in `firo.conf`
 * `znodeblsprivkey=` is wrongly typed as `znodeblskey=` etc
-* Not restarting zcoind after modifying `zcoin.conf`
+* Not restarting firod after modifying `firo.conf`
 * Stuck on a block
 * IP used when registering masternode is not the same as the IP the masternode is running on
 * IPv4/IPv6 interface related problems
 * Problems with the datacenter
 
-When everything is configured correctly, `./zcoin-cli evoznode status` will return
+When everything is configured correctly, `./firo-cli evoznode status` will return
 ```
   "state": "READY",
   "status": "Ready"
@@ -60,4 +60,3 @@ This command will unlock your wallet for 60 seconds and returns a `(null)` messa
 This command will output a transaction ID which can then be checked at [[https://explorer.firo.org]]. Your node will return to Enabled after the transaction is mined.
 
 **WARNING:** Do not change `operatorKey` if you are only reviving the banned masternode.
-
