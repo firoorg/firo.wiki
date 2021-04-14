@@ -6,6 +6,13 @@ Linux: ~/.firo
 MacOS:  ~/Library/Application\ Support/firo/
 ```
 
+## Electrum-Firo
+```
+Windows: C:\Users\YOURUSERNAME\AppData\Roaming\Electrum-FIRO
+Linux: ~/.electrum-firo
+MacOS: ~/.electrum-firo
+```
+
 ## Electrum-XZC
 
 ```
