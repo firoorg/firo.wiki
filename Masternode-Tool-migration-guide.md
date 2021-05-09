@@ -1,21 +1,20 @@
 ## Backup
 
-Before starting, please backup your Znode Tool v0.9.19r3/v0.9.19r4 existing configuration to a safe location. You can do this in Znode Tool by going to `File -> Save Configuration` or by backing up the `config.ini` file from the following default location:
+Before starting, please backup your Znode Tool Evo v1.0.3 existing configuration to a safe location. You can do this in Znode Tool Evo by going to `File -> Save Configuration` or by backing up the `config.ini` file from the following default location:
 
 ```
-Windows: C:\Users\YOURUSERNAME\.znode-tool
-Linux: ~/.znode-tool
-MacOS: ~/.znode-tool
+Windows: C:\Users\YOURUSERNAME\.znode-tool-v5
+Linux: ~/.znode-tool-v5
+MacOS: ~/.znode-tool-v5
 ```
-
 
 ## Setup
 
-Znode Tool Evo can be downloaded here: [https://github.com/zcoinofficial/znode-tool-evo](https://github.com/zcoinofficial/znode-tool-evo)
+Firo Masternode Tool can be downloaded here: [https://github.com/firoorg/firo-masternode-tool/releases](https://github.com/firoorg/firo-masternode-tool/releases)
 
-The new Znode Tool uses a different configuration folder than the previous version. You will need to import your existing configuration into it from the previous version. To do this, go to `File -> Import configuration`, select the `config.ini` from the `.znode-tool` directory and click Open. This will also import any existing Znodes that you have previously configured.
+The new Firo Masternode Tool uses a different configuration folder than the previous version. You will need to import your existing configuration into it from the previous version. To do this, go to `File -> Import configuration`, select the `config.ini` from the `.znode-tool-v5` directory and click Open. This will also import any existing masternodes that you have previously configured.
 
-Importing the previous configuration will erase the remote nodes that comes with the new Znode Tool. Add them back in the `File -> Settings -> Dash Network` tab using the following information:
+Importing the previous configuration will erase the remote nodes that comes with the new Firo Masternode Tool. Add them back in the `File -> Settings -> Dash Network` tab using the following information:
 
 ```
 RPC host: firo32615.allnodes.me / firo22191.allnodes.me
@@ -29,10 +28,10 @@ SSL: On
 
 Before starting, go to `File -> Settings -> Miscellaneous`, select your Hardware Wallet type and click on OK.
 
-If you have imported your Znodes into Znode Tool, you can skip to Step 3.
+If you have imported your masternodes into Firo Masternode Tool, you can skip to Step 3.
 
 ### Step 1
-Click on New. Leave all `User Role` checked. Fill in the name, IP address and port of the Znode.
+Click on New. Leave all `User Role` checked. Fill in the name, IP address and port of the Masternode.
 
 ### Step 2
 
@@ -46,19 +45,19 @@ If you already have the information above, you can fill them in manually to make
 
 ![](https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/znode-tool-migration/evozt_migration_wizard.png)
 
-Click on `Register Znode`.
+Click on `Register Masternode`.
 
-Set a payout address for this Znode. If you have filled in the Collateral Address earlier, it should appear here. 
+Set a payout address for this Masternode. If you have filled in the Collateral Address earlier, it should appear here. 
 
-For privacy reasons, it is not recommended to use one payout address for all your Znodes. You also might want to use a different payout address rather than reusing your collateral address as payout.
+For privacy reasons, it is not recommended to use one payout address for all your masternodes. You also might want to use a different payout address rather than reusing your collateral address as payout.
 
 Set operator reward (0% by default). If you are unsure, leave it at default as this cannot be changed later.
 
 Owner private key and voting private key are generated from your hardware wallet. **Make sure both fields are the same.**
 
-**If you are hosting your own Znode**, you can use the auto-generated operator private key.
+**If you are hosting your own Masternode**, you can use the auto-generated operator private key.
 
-**If you are using a Znode hosting provider**, your provider will provide you with a operator public key. Click on `Use Pubkey` and enter the provided key.
+**If you are using a Masternode hosting provider**, your provider will provide you with a operator public key. Click on `Use Pubkey` and enter the provided key.
 
 Click on Continue.
 
@@ -66,7 +65,7 @@ Click on Continue.
 
 ![](https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/znode-tool-migration/evozt_node_select.PNG)
 
-Choose a method to submit the ProRegTx. If unsure, select `Remote Zcoin RPC node`. Choose the manual method if you have a Zcoin wallet running on the same machine and have sufficient Zcoin to create the transaction.
+Choose a method to submit the ProRegTx. If unsure, select `Remote Zcoin RPC node`. Choose the manual method if you have a Firo wallet running on the same machine and have sufficient Firo to create the transaction.
 
 Once you have made your selection, click on Continue.
 
@@ -78,7 +77,7 @@ Wait until `Preparing a ProRegTx transaction on a remote node` says Success. Aft
 
 ![](https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/znode-tool-migration/evozt_local_02.PNG)
 
-On your Zcoin wallet, open the Debug Console and enter `listaddressbalances 0.01`. Choose an address with Zcoin in it to fund the ProRegTx. Paste the address to **Section 1's** box.
+On your Firo wallet, open the Debug Console and enter `listaddressbalances 0.01`. Choose an address with Firo in it to fund the ProRegTx. Paste the address to **Section 1's** box.
 
 Some text will appear in the **Section 2**. Copy the command to the wallet's Debug Console and press Enter.
 
@@ -92,15 +91,15 @@ A transaction ID will result from the above command. Copy and paste it into the 
 
 ![](https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/znode-tool-migration/evozt_success.PNG)
 
-Congratulations, you have registered your deterministic Znode. If you set the operator private key yourself, you will be prompted to add it to the zcoin.conf on the Znode. Click on Close to close the window and return to the main Znode Tool window.
+Congratulations, you have registered your deterministic Znode. If you set the operator private key yourself, you will be prompted to add it to the firo.conf on the Masternode. Click on Close to close the window and return to the main Firo Masternode Tool window.
 
-Click on the Save icon to save your Znode information. Click on New to add and register another Znode.
+Click on the Save icon to save your Master information. Click on New to add and register another Masternode.
 
 ![](https://raw.githubusercontent.com/zcoinofficial/zcoinwiki/master/znode-tool-migration/evozt_get_status.PNG)
 
-To check your Znode's status, select your Znode from the dropdown menu and click on the `Get Status` button.
+To check your masternode's status, select your masternode from the dropdown menu and click on the `Get Status` button.
 
-To check your Znode's status on the Znode itself, do `./zcoin-cli evoznode status`. If everything was setup correctly, you should see your Znode's details along with these two lines at the bottom:
+To check your masternode's status on the masternode itself, do `./firo-cli evoznode status`. If everything was setup correctly, you should see your Znode's details along with these two lines at the bottom:
 ```
 "state": "READY",
 "status": "Ready
