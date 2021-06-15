@@ -18,4 +18,6 @@ Welcome to the Firo wiki!
 
 [[Configuring masternode with monit]]
 
+[[Configuring masternode with systemd]]
+
 [[Configuring logrotate for Firo's debug.log]]
