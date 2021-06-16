@@ -12,9 +12,7 @@ Welcome to the Firo wiki!
 
 == Technical and Troubleshooting ==
 
-[[Stuck on block 220754 after upgrading to v0.13.8.9 and above]]
-
-[[Why do my Sigma mints remain as pending even though they have the necessary confirmations?]]
+[[Default data directories]]
 
 [[Configuring masternode with monit]]
 
