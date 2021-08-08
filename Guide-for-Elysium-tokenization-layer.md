@@ -32,6 +32,7 @@ There are two requirements to make Lelantus feature work on Elysium
 We start with generating an address and generating some blocks first.
 
 # generate an address and assign to variable ADDR1
+
 `ADDR1=$(firo-cli -regtest getnewaddress)`
 
 We would call it addr1 and would use it as the token owner and creator.
@@ -57,9 +58,13 @@ If there is no other tokens created on the regtest network. Token id should be 3
 Run command below to create a Lelantus mint and then check that mint is pending.
 
 `# Create a lelantus elysium mint transaction`
+
 `firo-cli -regtest elysium_sendlelantusmint $ADDR1 3 10# list pending lelantus mints`
+
 `firo-cli -regtest elysium_listpendinglelantusmints# mine some block to make the transaction is confirmed.`
+
 `firo-cli -regtest generate 1# list confirmed mints`
+
 `firo-cli -regtest elysium_listlelantusmints`
 
 You should find a confirmed mint in elysium_listlelantusmints result.
@@ -67,7 +72,9 @@ You should find a confirmed mint in elysium_listlelantusmints result.
 But only one coin in a group could not be spend. Then we should create one more mints
 
 `firo-cli -regtest elysium_sendlelantusmint <addr1> 3 10`
+
 `firo-cli -regtest generate 1# should there are 2 mints in list`
+
 `firo-cli -regtest elysium_listlelantusmints`
 
 ## Spend token
@@ -77,20 +84,28 @@ Imagine we spend a private coin on token layer but at base layer we use transpar
 Then we would create some Lelantus mint on base layer
 
 `firo-cli -regtest lelantusmint 1# create one more to make it spendable`
+
+
 `firo-cli -regtest lelantusmint 1# mine some blocks`
+
 `firo-cli -regtest generate 10`
 
 Then we could spend token.
 
 `# generate an address to spend token to`
+
 `ADDR2=$(firo-cli -regtest getnewaddress)# spend 1 token to ADDR2`
+
 `firo-cli -regtest elysium_sendlelantusspend $ADDR2 3 '1'# mine spend transaction`
+
 `firo-cli -regtest generate 1`
 
 Make sure token is transferred to ADDR2
 
 # check balance of ADDR2
+
 `firo-cli -regtest elysium_getbalance $ADDR2 3# should there is a new mint.`
+
 `firo-cli -regtest elysium_listlelantusmints`
 
 ## To enable/disable Lelantus
