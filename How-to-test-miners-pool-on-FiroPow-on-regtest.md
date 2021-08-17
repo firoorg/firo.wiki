@@ -1,4 +1,4 @@
-To test miners/pool on FiroPow on regtest
+To test miners/pool on FiroPow on regtest prior to FiroPow testnet being up
 
 Pull from this branch https://github.com/firoorg/firo/tree/progpow
 
