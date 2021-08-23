@@ -1,3 +1,5 @@
+_This is a **legacy article.** It may no longer be accurate or up to date._
+
 Assuming you’re on Ubuntu Xenial
 
 You need to add the following entry in /etc/apt/sources.list or a new file in **/etc/apt/sources.list.d/**:
