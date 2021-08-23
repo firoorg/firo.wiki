@@ -1,3 +1,5 @@
+_This is a **legacy article.** It may no longer be accurate or up to date._
+
 In order to use the Zerocoin feature, you have to mint from ZCoin to Zerocoin first with CLI command `mintzerocoin <1,10,25,50>` or with the `Mint Zerocoin` button in the GUI (the GUI wallet only supports minting one Zerocoin at a time right now).  
 
 Mint Zerocoin with the CLI:  
