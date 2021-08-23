@@ -1,3 +1,5 @@
+_This is a **legacy article.** It may no longer be accurate or up to date._
+
 Zcoin uses RSA 2048 parameters generated 25 years ago from the [RSA Factoring Challenge](https://en.wikipedia.org/wiki/RSA_Factoring_Challenge). These parameters are basically two large primes N=pq where p and q need to be destroyed.
 
 At projected computing capacity, it will be safe to use for many more decades. By then, Zcoin can port its parameters to a new cryptographic scheme. 
