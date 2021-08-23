@@ -1,3 +1,5 @@
+_This is a **legacy article.** It may no longer be accurate or up to date._
+
 # 1. They created Zerovert coin back in late 2014 and just when it hit some major exchanges, they dumped their huge premine and the devs never replied in that thread ever again. 
 
 ## Proof that the Premine was not Dumped
