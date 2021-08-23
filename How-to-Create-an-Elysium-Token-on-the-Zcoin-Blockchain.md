@@ -1,3 +1,5 @@
+_This is a **legacy article.** It may no longer be accurate or up to date._
+
 Before you start: Creating a token on mainnet incurs a fee of 10 XZC. If you want to test Elysium, feel free to use the test ecosystem on mainnet or create your token on testnet. You can get on testnet by adding `testnet=1` to your `zcoin.conf` file or launching `zcoin-qt` with the `-testnet` flag. To get testnet coins, use our [faucet](https://testexplorer.zcoin.io/faucet). 
 
 1. Elysium is part of our release builds. If you are, however, building Zcoin Core yourself (as described in [Readme.md](https://github.com/zcoinofficial/zcoin/blob/master/README.md)), you need to add `—enable-elysium` to `/.configure` for Elysium to be built. 
