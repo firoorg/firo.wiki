@@ -1,3 +1,5 @@
+_This is a **legacy article.** It may no longer be accurate or up to date._
+
 If you do have any legacy Zerocoin mints, a "Remint" tab will show in your wallet. Here you can easily convert your Zerocoin mints to new spendable Sigma mints. The wallet checks your Zerocoin mints against the blockchain so if you do not have any, the Remint tab will not show. 
 
 If you expected to have any Zerocoin mints, you have likely tried to mint Zerocoin when it was already disabled on a consensus level. These mints never made it to the blockchain but your wallet might still consider the funds minted. To get back your correct balance, please launch the wallet with the parameter `-zapwallettxes=2`. You can learn [here](https://zcoin.io/reindex-zcoin-wallet/) how to launch your wallet with a parameter. In this case just replace `-reindex` with `-zapwallettxes=2`. When the wallet launches, it will do a rescan. When this is done, you should have your correct balance again.
