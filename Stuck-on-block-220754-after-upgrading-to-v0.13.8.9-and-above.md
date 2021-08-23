@@ -1,3 +1,5 @@
+_This is a **legacy article.** It may no longer be accurate or up to date._
+
 # Do not use for v0.14
 
 ## Local wallet/Znode stuck on block 220754
