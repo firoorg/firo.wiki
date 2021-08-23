@@ -1,3 +1,5 @@
+_This is a **legacy article.** It may no longer be accurate or up to date._
+
 This Wiki is to publish the submissions to the MTP Audit and Implementation Bounty.
 
 Further details on this bounty can be found on our [blog post](https://zcoin.io/mtp-audit-and-implementation-bounty/)
