@@ -1,3 +1,5 @@
+_This is a **legacy article.** It may no longer be accurate or up to date._
+
 **Note: As of Dec 10th 2018 we have switched our Proof-of-Work algorithm to MTP**
 
 In ZCoin, we use [Lyra2](https://en.wikipedia.org/wiki/Lyra2) with T=2, R=8192 and C=256 though we will be changing this to MTP (Merkle Tree Proof) in the near future. This implementation is different from other coins that use Lyra2 mixed with different algorithms and different parameters such as T=1, R=8, C=8 or T=1, R=4, C=4.
