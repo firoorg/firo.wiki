@@ -1,1 +1,0 @@
-See [this post](https://zcoin.io/zcoins-privacy-technology-compares-competition/) on the Zcoin blog.
