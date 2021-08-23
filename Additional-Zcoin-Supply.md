@@ -1,3 +1,5 @@
+_This is a **legacy article.** It may no longer be accurate or up to date._
+
 This wiki page documents all the additional supply in Zcoin created from Zerocoin forgeries:
 
 There is a total of 446,667 additional Zcoins created (~2% of total supply). Do note that some blocks had Znode payments excluded or had miners burning their fees and therefore the Znode reward / fees were effectively burnt. The total of this burn is 4,178.6702221 coins.
