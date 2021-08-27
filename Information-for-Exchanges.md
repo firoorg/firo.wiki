@@ -6,7 +6,7 @@ Currency Name: Firo
 
 Block Time: 5 mins (average)
 
-Proof-of-Work Algorithm: MTP
+Proof-of-Work Algorithm: MTP (switching to ProgPoW soon)
 
 # DNS Seed Nodes 
 * amsterdam.firo.org
@@ -32,8 +32,25 @@ A current list of seed nodes can be found in [chainparams.cpp](https://github.co
 - Regtest: 28168
 
 # Privacy
+
+- Protocol: Lelantus
+- Anonymity set size: 65536
+- Trusted setup: No
+
 # Network-Level Privacy
+
+- Dandelion
+- Tor
+
 # Economics
+
+* Supply: 21.4 million
+* Block reward: 12.5 FIRO
+  * Miners: 6.25 FIRO
+  * Masternodes: 4.375 FIRO
+  * Development: 1.875 FIRO
+* Reward halving: Every 4 years
+* First halving: September 2020
 
 # Explorers 
 - https://explorer.firo.org
