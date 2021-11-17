@@ -1,7 +1,7 @@
 ## Firo-QT/firod/firo-client
 
 ```
-Windows: C:\Users\YOURUSERNAME\AppData\firo
+Windows: C:\Users\YOURUSERNAME\AppData\Roaming\firo
 Linux: ~/.firo
 MacOS:  ~/Library/Application\ Support/firo/
 ```
