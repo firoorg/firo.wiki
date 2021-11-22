@@ -242,7 +242,6 @@ Regular
 ### Usual issues
 </details>
 
-<!--
 ## Firo Masternode Tool
 <details> <summary>Click to expand</summary>
 
@@ -258,4 +257,4 @@ See the `contrib/nginx` dir
 ### Usual issues
 I may run out of funds for the ProRegTx sending. 
 </details>
--->
+
