@@ -232,7 +232,7 @@ net - the parameters to pass to firod. Maybe "-testnet", "-disablesafemode" or a
 <details> <summary>Click to expand</summary>
 
 ### Brief description
-It is a service that constantly monitors the blockchain state and report to a Matrix channel on events like too fast growth of the circulation. It uses Jenkins to manage the jobs and relblocks to provide the stats data
+This is a service that constantly monitors the blockchain state and report to a Matrix channel on events like too fast growth of the circulation. It uses Jenkins to manage the jobs and relblocks to provide the stats data
 ### Entry point 
 [wd.zcoin.io/jenkins](wd.zcoin.io/jenkins)
 ### Installation
@@ -241,3 +241,21 @@ Regular Jenkins installation and PgAdmin5 installation
 Regular 
 ### Usual issues
 </details>
+
+<!--
+## Firo Masternode Tool
+<details> <summary>Click to expand</summary>
+
+### Brief description
+Firo masternode tool is a python project which allows for creation and management of Firo masternodes as well as it provides very simple wallet functionality. 
+As it is impossible to sign a ProRegTx-like transaction with a hardware keystore, it uses an outstanding dedicated RPC service to sign such txs. The service description and the installation guidelines are in `contrib/nginx` dir.
+### Entry point 
+https://github.com/firoorg/firo-masternode-tool
+### Build Process
+The build is neatly dome by the Github actions.
+### Configuration
+See the `contrib/nginx` dir
+### Usual issues
+I may run out of funds for the ProRegTx sending. 
+</details>
+-->
