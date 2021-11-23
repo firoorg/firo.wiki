@@ -19,6 +19,7 @@ This is an AngularJS WebUI project, which uses firod as the backend and the main
 [bitcore-node-zcoin](https://github.com/firoorg/bitcore-node-zcoin)
 ### Installation
 The Quick Start guide provides access to a simple installation script which can be used as a base for more advanced scripting
+For the testnet faucet one should start with the testnet_utils branch of bitcore-node-zcoin rather than master.
 
 ### Configuration
 The Insight configuration file is `bitcore-node-zcoin.json` which is generated and placed inside the installation dir. Here is an example:
@@ -47,7 +48,7 @@ The Insight configuration file is `bitcore-node-zcoin.json` which is generated a
         "host": "localhost",
         "database": "relblocks",
         "user": "relblocks_ro",
-        "password": "relblocks"
+        "password": "PASSWORD"
       }
     }    
   }
@@ -216,7 +217,7 @@ Deploying the DB schema: executing scripts/database/init_db.sh as root
 ### Configuration
 ```
 {
-  "connection_string": "dbname=relblocks user=relblocks password=relblocks host=localhost",
+  "connection_string": "dbname=relblocks user=relblocks password=PASSWORD host=localhost",
   "path": "/usr/local/bin/",
   "net": ""
 }
