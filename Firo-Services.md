@@ -259,3 +259,114 @@ See the `contrib/nginx` dir
 I may run out of funds for the ProRegTx sending. 
 </details>
 
+## Gitian builder script
+<details> <summary>Click to expand</summary>
+
+### Brief description
+```
+#!/usr/bin/env bash
+
+set -e
+set -x
+
+branch="master"
+targets="${targets:-lwm}"
+
+readonly GITIAN_BUILDER="gitian_builder"
+readonly NCPU="${ncpu:-$(nproc)}"
+readonly WD=$(pwd -P)
+
+
+if [ ! -d "${GITIAN_BUILDER}" ] ;
+then
+    git clone https://github.com/firoorg/gitian-builder.git ${GITIAN_BUILDER}
+fi
+
+mkdir -p ${GITIAN_BUILDER}/inputs
+
+pushd ${GITIAN_BUILDER}/inputs
+
+if [ ! -d "firo" ] ;
+then
+    git clone -b $branch git@github.com:firoorg/firo.git firo
+fi
+
+curl -LO https://bitcoincore.org/cfields/osslsigncode-Backports-to-1.7.1.patch
+curl -LO http://downloads.sourceforge.net/project/osslsigncode/osslsigncode/osslsigncode-1.7.1.tar.gz
+echo "Getting Dependencies"
+cd ..
+make -C inputs/firo/depends download SOURCES_PATH=$(pwd)/cache/common
+rm -rf firo-binaries
+mkdir firo-binaries
+bin/make-base-vm --distro ubuntu --suite bionic --arch amd64 --docker
+popd
+
+if [ ! -d "${GITIAN_BUILDER}_WIN" ] ;
+then
+    cp -r ${GITIAN_BUILDER} ${GITIAN_BUILDER}_WIN
+fi
+
+if [ ! -d "${GITIAN_BUILDER}_OSX" ] ;
+then
+    cp -r ${GITIAN_BUILDER} ${GITIAN_BUILDER}_OSX
+fi
+
+export USE_DOCKER=1
+
+if [[ $targets == *"l"* ]]; 
+then
+    (
+    pushd ${GITIAN_BUILDER}
+    bin/gbuild -j ${NCPU} --commit firo=$branch inputs/firo/contrib/gitian-descriptors/gitian-linux.yml
+    mv build/out/firo-*.tar.gz build/out/src/firo-*.tar.gz firo-binaries 
+    popd
+    ) &
+    linux_pid=$!
+else 
+    echo "Not building Linux"
+    linux_pid=$!
+fi
+
+if [[ $targets == *"w"* ]];
+then
+    (
+    pushd ${GITIAN_BUILDER}_WIN
+    export gitian_target="gitian-target-win"
+    bin/gbuild -j ${NCPU} --commit firo=$branch inputs/firo/contrib/gitian-descriptors/gitian-win.yml
+    mv build/out/firo-*.zip build/out/firo-*.exe firo-binaries &
+    popd
+    ) &
+    win_pid=$!
+else
+    echo "Not building Windows"
+    win_pid=$!
+fi
+
+if [[ $targets == *"m"* ]];
+then
+    (
+    pushd ${GITIAN_BUILDER}_OSX
+    export gitian_target="gitian-target-osx"
+    curl -L -o inputs/MacOSX10.14.sdk.tar.gz https://bitcoincore.org/depends-sources/sdks/MacOSX10.14.sdk.tar.gz
+    bin/gbuild -j ${NCPU} --commit firo=$branch inputs/firo/contrib/gitian-descriptors/gitian-osx.yml
+    mv build/out/firo-*.tar.gz build/out/firo-*.dmg firo-binaries &
+    popd
+    ) &
+    osx_pid=$!
+else
+    echo "Not building macos"
+    osx_pid=$!
+fi
+
+wait $linux_pid
+wait $win_pid
+wait $osx_pid
+
+```
+### Configuration
+`branch="master"` specifies the branch to be built.
+`targets` can be specified to change the OS set it is built for.
+### Usual issues
+Local code changes will be checked out with what was originally in the branch.
+</details>
+
