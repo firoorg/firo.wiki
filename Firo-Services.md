@@ -259,7 +259,7 @@ See the `contrib/nginx` dir
 I may run out of funds for the ProRegTx sending. 
 </details>
 
-## Gitian builder script
+## Gitian Build Script
 <details> <summary>Click to expand</summary>
 
 ### Brief description
