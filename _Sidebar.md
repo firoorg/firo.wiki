@@ -1,4 +1,4 @@
-![](https://firo.org/img/firo-logo.svg)
+![](https://firo.org/img/firo-logo.svg#gh-light-mode-only)
 * [Home](https://github.com/firoorg/firo/wiki)
 * [Information for exchanges](https://github.com/firoorg/firo/wiki/Information-for-Exchanges)
 * Technical and Troubleshooting
