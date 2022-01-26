@@ -6,7 +6,7 @@ Currency Name: Firo
 
 Block Time: 5 mins (average)
 
-Proof-of-Work Algorithm: MTP (switching to ProgPoW soon)
+Proof-of-Work Algorithm: FiroPoW, a ProgPoW variant
 
 # DNS Seed Nodes 
 * amsterdam.firo.org
@@ -54,6 +54,7 @@ A current list of seed nodes can be found in [chainparams.cpp](https://github.co
 
 # Explorers 
 - https://explorer.firo.org
+- https://blockbook.firo.org
 
 # Exchanges 
 * [See up-to-date list on firo.org](https://firo.org/get-firo/buy-firo/)
@@ -61,3 +62,4 @@ A current list of seed nodes can be found in [chainparams.cpp](https://github.co
 # Contact Info
 - poramin@firo.org
 - reuben@firo.org
+- anwar@firo.org
