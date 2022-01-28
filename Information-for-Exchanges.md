@@ -62,4 +62,3 @@ A current list of seed nodes can be found in [chainparams.cpp](https://github.co
 # Contact Info
 - poramin@firo.org
 - reuben@firo.org
-- anwar@firo.org
