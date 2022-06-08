@@ -1,5 +1,5 @@
 ## Firo-QT/firod/firo-client
-
+Blockchain and **wallet.dat** are stored here.
 ```
 Windows: C:\Users\YOURUSERNAME\AppData\Roaming\firo
 Linux: ~/.firo
