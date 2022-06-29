@@ -4,7 +4,7 @@ Currency Code: FIRO
 
 Currency Name: Firo
 
-Block Time: 5 mins (average)
+Block Time: 2.5 minutes (average)
 
 Proof-of-Work Algorithm: FiroPoW, a ProgPoW variant
 
@@ -45,10 +45,11 @@ A current list of seed nodes can be found in [chainparams.cpp](https://github.co
 # Economics
 
 * Supply: 21.4 million
-* Block reward: 12.5 FIRO
-  * Miners: 6.25 FIRO
-  * Masternodes: 4.375 FIRO
-  * Development: 1.875 FIRO
+* Block reward: 6.25 FIRO
+  * Miners: 1.5625 FIRO
+  * Masternodes: 3.125 FIRO
+  * Community Fund: 0.9375 FIRO
+  * Development: 0.625 FIRO
 * Reward halving: Every 4 years
 * First halving: September 2020
 
