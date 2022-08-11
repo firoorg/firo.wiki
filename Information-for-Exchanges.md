@@ -19,7 +19,7 @@ Proof-of-Work Algorithm: FiroPoW, a ProgPoW variant
 * london.firo.org
 * singapore.firo.org
 
-A current list of seed nodes can be found in [chainparams.cpp](https://github.com/firoorg/firo/blob/4fcc47ecef85da295c2cd3a7e293143c1b651eee/src/chainparams.cpp#L199)
+A current list of seed nodes can be found in [chainparams.cpp](https://github.com/firoorg/firo/blob/master/src/chainparams.cpp#L345-L353)
 
 # Default RPC Ports 
 - Mainnet: 8888
