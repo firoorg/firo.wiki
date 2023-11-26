@@ -1,4 +1,4 @@
-Exchange addresses are intended for **use only by exchanges**. They are not meant for use by regular users nor should they be creating exchange addresses. 
+Exchange addresses are intended for **use only by exchanges**. They are not meant for use by regular users nor should users be creating exchange addresses. 
 
 These addresses are **unable to accept Lelantus or Lelantus Spark spends.**
 
