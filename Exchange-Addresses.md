@@ -1,6 +1,6 @@
 Exchange addresses are intended for **use only by exchanges** that have additional compliance requirements. They are not meant for use by regular users nor should users be creating exchange addresses. 
 
-These addresses are **unable to accept Lelantus, Lelantus Spark spends, coinbase transactions and masternode rewards** directly.
+These addresses are **unable to accept Lelantus, Lelantus Spark spends, coinbase transactions and masternode rewards** directly. Exchange addresses can only directly receive funds from other transparent addresses or exchange addresses.
 
 # Generating a new exchange address
 `getnewexchangeaddress`
