@@ -1,16 +1,17 @@
-Quorums form at certain block heights. When reaching such height, a subset of currently enabled masternodes is selected for participation in the quorum. This subset is chosen deterministically, meaning every peer on the network chooses exactly the same subset. A series of messages are then sent between quorum members to generate cryptographic keys. 
+Masternode quorums form at certain block heights. When reaching such height, a subset of currently enabled masternodes is selected for participation in the quorum. This subset is chosen deterministically, meaning every peer on the network chooses exactly the same subset. A series of messages are then sent between quorum members to generate cryptographic keys. 
 
-Only masternodes that are configured correctly and running at the time of quorum formation can participate in key generation. If the masternode is elected for quorum but is misconfigured or not running, it will be penalised. The masternode will gain a PoSe score which is given by `66% x number of Enabled masternodes` or `100`, whichever is greater.
+Only masternodes that are configured correctly and running at the time of quorum formation can participate in key generation. If the masternode is selected for quorum but is misconfigured, not running or did not participate, it will be penalised. The masternode will gain a PoSe score which is given by `66% x number of Enabled masternodes` or `100`, whichever is greater.
 
 The PoSe score decreases by 1 for every block mined. A masternode with a PoSe score of 3000 therefore requires 3000 blocks to be mined before its score is zeroed.
 
-Once the PoSe score reaches more than the total number of masternodes, it changes status to PoSe Banned and needs to be restarted with `protx update_service` after any problems on the masternode is fixed.
+Once the PoSe score reaches **more than the total number of masternodes,** it changes status to PoSe Banned and needs to be restarted with `protx update_service` after any problems on the masternode is fixed.
 
 ## Troubleshooting
 
 _(This list is non-exhaustive. Your masternode might be facing a problem that is not listed here.)_
 
 * Running out of disk space
+* Running out of swap space
 * firod not running
 * Insufficient number of connections to other masternodes
 * Wrong/missing `znodeblsprivkey` in `firo.conf`
@@ -21,12 +22,12 @@ _(This list is non-exhaustive. Your masternode might be facing a problem that is
 * IPv4/IPv6 interface related problems
 * Problems with the datacenter
 
-When everything is configured correctly, `./firo-cli evoznode status` will return
+When everything is configured correctly, `./firo-cli evoznode status` and ``./firo-cli getinfo` will return
 ```
   "state": "READY",
   "status": "Ready"
 ```
-along with other masternode-related status if ENABLED, or
+and the **[current block number](https://explorer.firo.org/)** along with other masternode-related status if ENABLED, or
 ```
   "state": "POSE_BANNED",
   "status": "Znode was PoSe banned"
