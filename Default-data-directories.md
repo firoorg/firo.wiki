@@ -13,20 +13,12 @@ Linux: ~/.electrum-firo
 MacOS: ~/.electrum-firo
 ```
 
-## Electrum-XZC
+## Firo Masternode Tool
 
 ```
-Windows: C:\Users\YOURUSERNAME\AppData\Roaming\Electrum-XZC
-Linux: ~/.electrum-xzc
-MacOS: ~/.electrum-xzc
-```
-
-## Znode-Tool
-
-```
-Windows: C:\Users\YOURUSERNAME\.znode-tool
-Linux: ~/.znode-tool
-MacOS: ~/.znode-tool
+Windows: C:\Users\YOURUSERNAME\.firo-masternode-tool-v5
+Linux: ~/.firo-masternode-tool-v5
+MacOS: ~/.firo-masternode-tool-v5
 ```
 
 ### Accessing the default data directory on MacOS
