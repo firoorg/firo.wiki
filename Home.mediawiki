@@ -1,15 +1,5 @@
 Welcome to the Firo wiki!
 
-== Deterministic Znode ==
-
-[[Troubleshooting masternode: PoSe score and PoSe ban]]
-
-[[Migrating your Legacy masternode to the new Deterministic masternode system]]
-
-[[Masternode Tool migration guide]]
-
-[[Deterministic masternode Operator Guide]]
-
 == Technical and Troubleshooting ==
 
 [[Default data directories]]
@@ -19,3 +9,25 @@ Welcome to the Firo wiki!
 [[Configuring masternode with systemd]]
 
 [[Configuring logrotate for Firo's debug.log]]
+
+== Deterministic Masternode ==
+
+[[Troubleshooting masternode: PoSe score and PoSe ban]]
+
+[[Migrating your Legacy masternode to the new Deterministic masternode system]]
+
+[[Masternode Tool migration guide]]
+
+[[Deterministic masternode Operator Guide]]
+
+== Exchange and partners ==
+
+[[Information for Exchanges]]
+
+[[Exchange Addresses]]
+
+[[Lelantus transaction proof of ownership]]
+
+[[RPC commands|List of RPC commands]]
+
+[[Spark RPC Commands|List of Spark RPC Commands]]
