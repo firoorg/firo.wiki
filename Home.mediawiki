@@ -20,7 +20,7 @@ Welcome to the Firo wiki!
 
 [[Deterministic masternode Operator Guide]]
 
-== Exchange and partners ==
+== Exchanges and partners ==
 
 [[Information for Exchanges]]
 
