@@ -12,6 +12,10 @@
   * [Configuring masternode with monit](https://github.com/firoorg/firo/wiki/Configuring-masternode-with-monit)
   * [Configuring masternode with systemd](https://github.com/firoorg/firo/wiki/Configuring-masternode-with-systemd)
   * [Configuring logrotate for Firo's debug.log](https://github.com/firoorg/firo/wiki/Configuring-logrotate-for-Firo%27s-debug.log)
-* Development
-  * [Guide for Elysium tokenization layer](https://github.com/firoorg/firo/wiki/Guide-for-Elysium-tokenization-layer)
+* Exchanges and Partners 
+  * [[Information for Exchanges]]
+  * [[Exchange Addresses]]
+  * [[Lelantus transaction proof of ownership]]
+  * [List of RPC commands](https://github.com/firoorg/firo/wiki/RPC-commands)
+  * [List of Spark RPC Commands](https://github.com/firoorg/firo/wiki/Spark-RPC-Commands)
 * [Vulnerability bounty program](https://github.com/firoorg/firo/wiki/Firo-Vulnerability-Bounty-Program)
