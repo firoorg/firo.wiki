@@ -1,1 +1,0 @@
-The latest version of this guide can be [found on the Firo website.](https://firo.org/guide/troubleshooting-masternode.html)
