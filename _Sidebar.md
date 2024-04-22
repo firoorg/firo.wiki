@@ -2,8 +2,6 @@
 * [Home](https://github.com/firoorg/firo/wiki)
 * [Information for exchanges](https://github.com/firoorg/firo/wiki/Information-for-Exchanges)
 * Technical and Troubleshooting
-  * [Troubleshooting masternode: PoSe score and PoSe ban
-](https://github.com/firoorg/firo/wiki/Troubleshooting-masternode%3A-PoSe-score-and-PoSe-ban)
   * [Migrating your legacy masternode to the new deterministic masternode system](https://github.com/firoorg/firo/wiki/Migrating-your-Legacy-masternode-to-the-new-Deterministic-masternode-system)
   * [Masternode Tool migration guide](https://github.com/firoorg/firo/wiki/Masternode-Tool-migration-guide)
   * [Deterministic masternode operator guide](https://github.com/firoorg/firo/wiki/Deterministic-Masternode-Operator-Guide)
