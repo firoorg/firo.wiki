@@ -12,8 +12,6 @@ Welcome to the Firo wiki!
 
 == Deterministic Masternode ==
 
-[[Troubleshooting masternode: PoSe score and PoSe ban]]
-
 [[Migrating your Legacy masternode to the new Deterministic masternode system]]
 
 [[Masternode Tool migration guide]]
