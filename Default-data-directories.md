@@ -6,6 +6,12 @@ Linux: ~/.firo
 MacOS:  ~/Library/Application\ Support/firo/
 ```
 
+## Flatpak (Linux only)
+Blockchain and **wallet.dat** are stored here.
+```
+~/.var/app/org.firo.firo-qt/data
+```
+
 ## Electrum-Firo
 ```
 Windows: C:\Users\YOURUSERNAME\AppData\Roaming\Electrum-FIRO
