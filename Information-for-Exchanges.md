@@ -1,5 +1,7 @@
 Integration guide for **FIRO on the native Firo network**. All address types below use the same coin and blockchain.
 
+The examples use Firo Core wallet RPCs. An exchange can accept transparent/EX deposits and support Spark withdrawals without implementing Spark deposits.
+
 Checked **23 September 2026** against **Firo Core v0.14.18.0**. Use the [latest stable release](https://github.com/firoorg/firo/releases/latest) and verify its checksums/signature. v0.14.18.0 is required for the Spark upgrade at mainnet block **1,371,000**; existing Spark funds need no migration.
 
 ## Network parameters
@@ -37,6 +39,14 @@ prune=0
 
 Keep RPC private. Authenticate locally with the RPC cookie, or configure [rpcauth](https://github.com/firoorg/firo/tree/v0.14.18.0/share/rpcuser). Retaining blocks and the transaction index supports historical lookups and wallet rescans.
 
+Applications call the same methods by HTTP POST to `http://127.0.0.1:8888/` (mainnet), using HTTP Basic authentication with the cookie's username/password or configured RPC credentials. Example request body:
+
+```json
+{"jsonrpc":"1.0","id":"exchange","method":"getblockchaininfo","params":[]}
+```
+
+Check the response's `error` before consuming `result`; `id` correlates the response with the request.
+
 ```sh
 firod -daemon
 firo-cli getnetworkinfo
@@ -44,7 +54,7 @@ firo-cli getblockchaininfo
 firo-cli getwalletinfo
 ```
 
-Check version, peers, block/header progress and tip freshness before enabling service. Back up the wallet and customer/address mappings; test recovery. See [data directories](https://github.com/firoorg/firo/wiki/Default-data-directories).
+Check version, peers, block/header progress and tip freshness before enabling service. Back up the wallet with `backupwallet` and preserve customer/address mappings separately; test recovery. For encrypted wallets, use `walletpassphrase` with a bounded timeout and `walletlock` to relock. See [data directories](https://github.com/firoorg/firo/wiki/Default-data-directories).
 
 ## Address types and prefixes
 
@@ -113,6 +123,8 @@ On the intended network, accept a supported destination only when **`isvalid == 
 
 **Spark:** scan with the receiving wallet. `listsparkmints` includes received coins, even after spending, identified by `lTagHash` and `txid`. `getsparkcoinaddr "<TXID>"` returns wallet-recognized addresses, memos and amounts; its array order is not an output identifier. Account for multiple outputs and exclude change/internal transfers. Check chain inclusion before crediting. `listsparkmints` requires an unlocked wallet; balances or unspent-only lists are insufficient deposit ledgers.
 
+Private spends do not expose a conventional sender address. For refunds, obtain and validate a customer-provided address rather than inferring one from transaction inputs.
+
 ### RPC amount units
 
 | Results | Unit |
@@ -145,7 +157,7 @@ Choose according to deposit size, exposure and risk appetite. ChainLocks address
 
 ## Withdrawals
 
-Spending requires an unlocked wallet. Keep enough funds for fees and validate the destination first. These examples use FIRO amounts and placeholder addresses.
+Spending requires an unlocked wallet. `getbalance` reports transparent funds; `getsparkbalance` reports Spark funds. Fund the pool used by the selected RPC, let Core calculate transaction fees, and validate the destination first. These examples use FIRO amounts and placeholder addresses.
 
 From transparent funds to a transparent or EX address:
 
@@ -165,9 +177,11 @@ From Spark funds to Spark or an ordinary transparent address (unshielding):
 firo-cli spendspark '{"<SPARK_OR_ORDINARY_TRANSPARENT_ADDRESS>":{"amount":"1.0","subtractFee":false}}'
 ```
 
-`sendtoaddress` and `spendspark` return a transaction ID; `mintspark` returns an **array of IDs**. Record every ID and track broadcast/confirmation. `subtractFee` is case-sensitive and required by `spendspark`; `false` pays fees separately. Never send directly from Spark to EX. Transparent-to-Spark mint amounts and Spark-to-transparent unshielded amounts are public.
+In these examples, `sendtoaddress` and `spendspark` return a transaction ID; `mintspark` returns an **array of IDs**. The JSON batch form of `sendtoaddress` can also return an array. Record every ID and track broadcast/confirmation. `subtractFee` is case-sensitive and required by `spendspark`; `false` pays fees separately, so reserve enough for them. Never send directly from Spark to EX. Transparent-to-Spark mint amounts and Spark-to-transparent unshielded amounts are public.
 
 Reconcile an RPC timeout before retrying: payment RPCs are not idempotent. See the [Spark RPC reference](https://github.com/firoorg/firo/wiki/Spark-RPC-Commands) and [release implementation](https://github.com/firoorg/firo/blob/v0.14.18.0/src/wallet/rpcwallet.cpp).
+
+Before launch, test deposit → credit → sweep → withdrawal for every supported address type, including restart recovery and ambiguous RPC outcomes. Arrange test funds and review your confirmation policy with the integration contacts below.
 
 ## Economics
 
@@ -184,4 +198,4 @@ The [2024 tokenomics change](https://firo.org/2024/09/01/finalized-tokenomics-20
 
 - Explorers: [Firo Explorer](https://explorer.firo.org), [Blockbook](https://blockbook.firo.org). Spark addresses/private payment amounts are not publicly searchable.
 - [Current exchanges and swap services](https://firo.org/get-firo/buy-firo/).
-- Integration, test funds and upgrade coordination: **reuben@firo.org** / **poramin@firo.org**.
+- Integration, test funds and upgrade coordination: **reuben@firo.org** / **anwar@firo.org**.
