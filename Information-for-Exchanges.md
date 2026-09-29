@@ -1,4 +1,4 @@
-Integration guide for **FIRO on the native Firo network**. All address types below use the same coin and blockchain.
+Integration guide for **FIRO on the native Firo network**. Transparent, EX and Spark addresses use the same coin and blockchain. For rsFIRO tokens on Ethereum and BNB Smart Chain, see the [separate rsFIRO section below](#rsfiro-on-ethereum-and-bnb-smart-chain).
 
 Firo supports transparent transactions and optional private transactions through Lelantus Spark. **Firo's transparent addresses work like Bitcoin addresses**, with publicly visible balances and transaction histories. Transparent transfers record their inputs, outputs and amounts on the blockchain. An exchange can accept deposits, hold funds and process withdrawals entirely through Firo's transparent transaction system, without offering Spark deposits or withdrawals.
 
@@ -197,6 +197,23 @@ The [2024 tokenomics change](https://firo.org/2024/09/01/finalized-tokenomics-20
 | Miners | 5% | 0.3125 |
 | Development | 15% | 0.9375 |
 | Community | 10% | 0.625 |
+
+## rsFIRO on Ethereum and BNB Smart Chain
+
+**rsFIRO (Rosen-wrapped FIRO)** is a bridged representation of native FIRO on Ethereum and BNB Smart Chain (BSC). When FIRO is bridged through [Rosen Bridge](https://app.rosen.tech/), native FIRO is held in the bridge's reserves and rsFIRO is received on the destination network after applicable fees. Holders can redeem rsFIRO through the bridge for native FIRO.
+
+rsFIRO is a standard ERC-20 token on both networks. Its transfers, amounts and balances are public, and it does not include Spark privacy functionality. Exchanges can support rsFIRO using their EVM token infrastructure for each network. Backing and redemption depend on Rosen Bridge and its Guard federation.
+
+Mainnet token details, checked **29 September 2026** against [Rosen's official FIRO token map](https://github.com/rosen-bridge/contract/blob/dev/tokensMap/FIRO.mainnet-public-launch.json) and the [Firo launch announcement](https://firo.org/2026/09/15/rsfiro-live.html):
+
+| Network | Token contract and explorer | Decimals | Gas currency |
+| --- | --- | ---: | --- |
+| Ethereum mainnet | [0x2744ea5ac9b11cb5e3cd63d3a88e858336aeddc2](https://etherscan.io/token/0x2744ea5ac9b11cb5e3cd63d3a88e858336aeddc2) | 8 | ETH |
+| BNB Smart Chain mainnet | [0x13cDb5F7f398F6AF2CC3B34EB04476af3488853f](https://bscscan.com/token/0x13cDb5F7f398F6AF2CC3B34EB04476af3488853f) | 8 | BNB |
+
+**Native FIRO and rsFIRO require separate network support.** The Firo Core RPCs and EX addresses in this guide apply to native FIRO. Supporting native FIRO does not automatically enable rsFIRO deposits. Match rsFIRO deposits to the correct network and token contract; the contract addresses above are not customer deposit addresses.
+
+Use the [official bridge](https://app.rosen.tech/) and [bridging instructions](https://firo.org/2026/09/15/rsfiro-live.html#bridging-firo-to-ethereumbnb-chain), and check the current route, fees and receiving amount before transferring.
 
 ## Support
 

@@ -6,6 +6,8 @@ These addresses are **unable to accept Lelantus, Lelantus Spark spends, coinbase
 
 EX addresses can be derived from existing transparent P2PKH addresses, simplifying migration by allowing exchanges to retain their existing private keys and customer associations. See the example below and the [exchange integration guide](https://github.com/firoorg/firo/wiki/Information-for-Exchanges).
 
+EX addresses are **native Firo addresses**. For rsFIRO tokens on Ethereum and BNB Smart Chain, see [rsFIRO network and integration details](https://github.com/firoorg/firo/wiki/Information-for-Exchanges#rsfiro-on-ethereum-and-bnb-smart-chain).
+
 This address type was developed together after discussion with exchanges who were subject to MiCA rules and/or US regulatory pressure.
 
 # Generating a new exchange address
