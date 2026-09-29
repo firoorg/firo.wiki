@@ -1,6 +1,10 @@
-Exchange Addresses are intended for **use only by exchanges** that have additional compliance requirements. They are not meant for use by regular users nor should users be creating exchange addresses.
+Firo supports transparent transactions and optional private transactions through Lelantus Spark. Like Bitcoin, Firo's transparent transactions use a public ledger of transaction inputs, outputs and amounts. An exchange can accept deposits, hold funds and process withdrawals entirely through Firo's transparent transaction system, without offering Spark deposits or withdrawals.
 
-These addresses are **unable to accept Lelantus, Lelantus Spark spends, coinbase transactions and masternode rewards** directly. Exchange addresses can only directly receive funds from other transparent addresses or exchange addresses.
+Exchange Addresses (EX addresses) are transparent addresses intended for **use only by exchanges** that require deposits funded by transparent inputs. They serve a similar purpose to [Zcash's TEX addresses](https://zips.z.cash/zip-0320). For deposits to EX addresses, **the deposit amount, destination and funding outputs are publicly inspectable on the blockchain**. They are not meant for use by regular users nor should users be creating exchange addresses.
+
+These addresses are **unable to accept Lelantus, Lelantus Spark spends, coinbase transactions and masternode rewards** directly. Exchange addresses can only directly receive funds from other transparent addresses or exchange addresses. Firo's network validation rules prevent direct Spark payments to EX addresses.
+
+EX addresses can be derived from existing transparent P2PKH addresses, simplifying migration by allowing exchanges to retain their existing private keys and customer associations. See the example below and the [exchange integration guide](https://github.com/firoorg/firo/wiki/Information-for-Exchanges).
 
 This address type was developed together after discussion with exchanges who were subject to MiCA rules and/or US regulatory pressure.
 
@@ -11,7 +15,7 @@ Returns a new, unused exchange address.
 
 # Generating an exchange address for an existing transparent address
 
-If you would like to derive an exchange address from an existing transparent address, you can generate the equivalent exchange address for an existing transparent address. Note that this will share the same private key as the transparent address and does not prevent a user from still sending to the old address.
+To derive an EX address from an existing transparent P2PKH address, pass that address to `getnewexchangeaddress`. The EX address shares the same private key, so an exchange that controls the existing key can use it for the new EX address. This does not prevent a user from still sending to the old address.
 
 Example:
 

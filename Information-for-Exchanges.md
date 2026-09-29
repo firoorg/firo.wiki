@@ -1,6 +1,10 @@
 Integration guide for **FIRO on the native Firo network**. All address types below use the same coin and blockchain.
 
-The examples use Firo Core wallet RPCs. An exchange can accept transparent/EX deposits and support Spark withdrawals without implementing Spark deposits.
+Firo supports transparent transactions and optional private transactions through Lelantus Spark. Like Bitcoin, Firo's transparent transactions use a public ledger of transaction inputs, outputs and amounts. An exchange can accept deposits, hold funds and process withdrawals entirely through Firo's transparent transaction system, without offering Spark deposits or withdrawals.
+
+Exchanges requiring deposits funded by transparent inputs can issue [Exchange Addresses (EX addresses)](https://github.com/firoorg/firo/wiki/Exchange-Addresses), which serve a similar purpose to [Zcash's TEX addresses](https://zips.z.cash/zip-0320). Firo's network validation rules prevent direct Spark payments to EX addresses. The deposit amount, destination and funding outputs are publicly inspectable. EX addresses can be derived from existing transparent P2PKH addresses, simplifying migration by allowing exchanges to retain their existing private keys and customer associations.
+
+The examples use Firo Core wallet RPCs. Spark support is optional; an exchange can also accept transparent/EX deposits and support Spark withdrawals without implementing Spark deposits.
 
 Checked **23 September 2026** against **Firo Core v0.14.18.0**. Use the [latest stable release](https://github.com/firoorg/firo/releases/latest) and verify its checksums/signature. v0.14.18.0 is required for the Spark upgrade at mainnet block **1,371,000**; existing Spark funds need no migration.
 
